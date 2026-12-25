@@ -136,6 +136,8 @@
     .journey-tab.is-active .journey-tab-label,.journey-tab.is-complete .journey-tab-label{color:#D7F0F1}
     .journey-hint{display:flex;justify-content:flex-end;gap:6px;margin-top:16px;font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.09em;color:rgba(255,255,255,.38)}
     .journey-hint span{color:#83D2DA}
+    .journey-stage{animation:journeyPanelEnter .38s var(--ease) both}
+    @keyframes journeyPanelEnter{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
     .journey-stage{display:grid;grid-template-columns:minmax(0,1fr) 142px;gap:20px;align-items:center;min-height:175px;padding:22px 0 20px;border-top:1px solid var(--dark-line);border-bottom:1px solid var(--dark-line)}
     .journey-stage-copy{min-width:0;animation:journeyReveal .38s var(--ease) both}
     .journey-stage-kicker{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#8BD7DE}
