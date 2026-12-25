@@ -1,0 +1,17 @@
+{
+  "name": "CrownOS",
+  "short_name": "CrownOS",
+  "start_url": "/CrownOs/",
+  "scope": "/CrownOs/",
+  "display": "standalone",
+  "background_color": "#13192c",
+  "theme_color": "#13192c",
+  "icons": [
+    {
+      "src": "/CrownOs/crownos.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
