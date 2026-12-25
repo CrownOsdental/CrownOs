@@ -4,12 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CrownOs | The Operating System for Dental Clinics</title>
-<meta name="description" content="CrownOs runs the back office of a dental clinic: billing, WhatsApp automation, treatment-plan follow-through, patient reactivation, and a branded patient app.">
-</head>
+<meta name="description" content="CrownOs helps dental clinics run appointments, billing, patient communication and follow-ups in one connected system.">
+<meta name="description" content="CrownOs helps dental clinics run appointments, billing, patient communication and follow-ups in one connected system.">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CrownOs">
+<meta property="og:title" content="CrownOs | More efficient dental clinic operations">
+<meta property="og:description" content="Bring appointments, billing, patient communication and follow-ups into one connected workspace.">
+<meta property="og:url" content="https://crownosdental.github.io/CrownOs/">
+<meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
+<meta property="og:image:alt" content="CrownOs dental clinic management platform">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CrownOs | More efficient dental clinic operations">
+<meta name="twitter:description" content="One connected workspace for dental clinic operations.">
+<meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="icon" type="image/png" href="https://crownosdental.github.io/CrownOs/crownos.png">
     <link rel="apple-touch-icon" href="https://crownosdental.github.io/CrownOs/crownos.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"CrownOs","url":"https://yourdomain.com","logo":"https://yourdomain.com/favicon.png","sameAs":["https://www.instagram.com/crownos.in"]}
+{"@context":"https://schema.org","@type":"Organization","name":"CrownOs","url":"https://crownosdental.github.io/CrownOs/","logo":"https://crownosdental.github.io/CrownOs/crownos.png","sameAs":["https://www.instagram.com/crownos.in"]}
 </script>
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,6 +95,68 @@ a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-off
 .social-float:hover{transform:scale(1.08) translateY(-2px);}
 
 .tick{font-variant-numeric:tabular-nums;}
+
+/* CrownOs visual system refinement */
+:root{
+  --coral:#08798C;
+  --mint:#0C8599;
+  --amber:#42A2B1;
+  --teal-glow:rgba(12,133,153,.18);
+  --surface-shadow:0 18px 48px -30px rgba(7,94,107,.34);
+}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;overflow-x:clip}
+body{overflow-x:clip;min-width:320px}
+img,svg,video,canvas{max-width:100%}
+.hero-section{min-height:100svh;display:flex;align-items:center;padding-top:7.5rem}
+.hero-section>.max-w-7xl{width:100%}
+.hero-title{font-size:clamp(2.65rem,5.5vw,4.8rem);letter-spacing:-.045em;line-height:1.02;max-width:13ch;text-wrap:balance}
+.hero-section p{max-width:39rem}
+.hero-cta{align-items:stretch;flex-wrap:wrap}
+.hero-cta a{white-space:nowrap;min-height:3.35rem;box-shadow:0 8px 24px -18px rgba(7,94,107,.45)}
+.hero-cta a:first-child{background:linear-gradient(135deg,#10151C 0%,#18313A 100%)!important}
+.hero-cta a:hover{transform:translateY(-2px);box-shadow:0 14px 28px -18px rgba(7,94,107,.6)}
+.ledger{box-shadow:0 32px 76px -34px rgba(7,94,107,.55),0 12px 28px -20px rgba(16,21,28,.35);border:1px solid rgba(255,255,255,.08)}
+.ledger-tag{font-size:.72rem;letter-spacing:.045em}
+.pulse-dot,.pulse-dot::after{background:var(--teal)}
+.phone-frame{box-shadow:0 30px 70px -30px rgba(7,94,107,.48)}
+.tab-btn{white-space:nowrap;min-height:2.75rem}
+.feature-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;max-width:100%;box-shadow:var(--surface-shadow)}
+.feature-tabs-wrap{max-width:100%;overflow:visible}
+a,button{touch-action:manipulation}
+button,a,[role="button"]{transition:color .2s ease,background-color .2s ease,border-color .2s ease,box-shadow .25s ease,transform .25s cubic-bezier(.2,.7,.2,1)}
+:focus-visible{outline:3px solid var(--teal)!important;outline-offset:3px!important;box-shadow:0 0 0 5px rgba(12,133,153,.16)}
+.text-xs,.text-\[11px\],small{font-size:max(.78rem, .78em);line-height:1.45}
+.text-white\/30,.text-white\/35,.text-white\/40,.text-white\/50{color:rgba(255,255,255,.62)!important}
+[style*="color:var(--ink-soft)"]{color:#424B59!important}
+.font-mono,.tick,code,pre{font-variant-numeric:tabular-nums slashed-zero}
+strong{font-weight:800;color:var(--ink)}
+mark{background:linear-gradient(transparent 55%,rgba(12,133,153,.2) 55%);color:inherit;padding:0 .12em}
+blockquote{position:relative;padding-inline:1.5rem}
+blockquote::before,blockquote::after{position:absolute;font-family:'Fraunces',serif;font-size:3.2rem;line-height:1;color:var(--teal);opacity:.7}
+blockquote::before{content:'“';left:0;top:-.35rem}
+blockquote::after{content:'”';right:0;bottom:-1.1rem}
+.card,.shadow-sm,.shadow-lg,.shadow-xl{box-shadow:var(--surface-shadow)}
+@media(max-width:767px){
+ .hero-section{min-height:100svh;padding-top:6.5rem;padding-bottom:3.5rem}
+ .hero-section>.max-w-7xl{gap:2.5rem}
+ .hero-title{font-size:clamp(2.55rem,11vw,3.65rem);max-width:12ch}
+ .hero-cta{display:flex;flex-direction:row;flex-wrap:wrap;gap:.65rem}
+ .hero-cta a{flex:1 1 100%;white-space:normal}
+ .ledger{border-radius:16px}
+ .ledger .grid-cols-3>div{padding:.8rem .65rem}
+ .ledger .text-2xl{font-size:1.15rem}
+ .ledger .text-xs{font-size:.72rem}
+ .feature-tabs{width:100%;border-radius:14px}
+ .tab-btn{flex:1 1 auto;padding:.65rem .75rem;font-size:.8rem}
+ #custom-app .phone-frame{max-width:min(320px,90vw)}
+ .social-float{padding:.8rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-section .fade-up{animation-duration:.85s}
+ .ledger,.phone-frame,.feature-tabs{transition:box-shadow .35s ease,transform .35s ease}
+ .ledger:hover{transform:translateY(-3px)}
+}
+
 </style>
 </head>
 <body class="antialiased">
@@ -110,24 +185,24 @@ a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-off
 </nav>
 
 <!-- HERO -->
-<section class="pt-32 pb-20 overflow-hidden">
+<section class="hero-section pt-32 pb-20 overflow-hidden">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
     <div class="fade-up">
       <div class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-6" style="background:var(--paper-2); color:var(--teal-deep)">
         <span class="w-2 h-2 rounded-full mr-2" style="background:var(--teal)"></span>
         Operating system for dental clinics
       </div>
-      <h1 class="font-display text-5xl lg:text-6xl font-semibold leading-[1.05] mb-6">
+      <h1 class="hero-title font-display text-5xl lg:text-6xl font-semibold leading-[1.05] mb-6">
         Simplify clinic operations.<br>Improve your team’s<br><span style="color:var(--teal)">efficiency.</span>
       </h1>
       <p class="text-lg leading-relaxed mb-8 max-w-xl" style="color:var(--ink-soft)">
         CrownOs replaces the register, the WhatsApp forwards, and the sticky notes with one system: billing, treatment-plan follow-through, patient reactivation, and a clinic app that carries your name — not ours.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4">
+      <div class="hero-cta flex flex-col sm:flex-row gap-4">
         <a href="#custom-app" class="px-8 py-4 text-white font-bold rounded-xl transition flex items-center justify-center" style="background:var(--ink)">
           See your branded app <i data-lucide="arrow-down" class="ml-2 w-4 h-4"></i>
         </a>
-        <a href="https://youtu.be/FlCVi_g_LgU="px-8 py-4 bg-white border font-bold rounded-xl transition flex items-center justify-center shadow-sm hairline" style="color:var(--ink)">
+        <a href="https://youtu.be/FlCVi_g_LgU" class="px-8 py-4 bg-white border font-bold rounded-xl transition flex items-center justify-center shadow-sm hairline" style="color:var(--ink)">
           <i data-lucide="play-circle" class="mr-2 w-5 h-5" style="color:var(--teal)"></i> Watch a real clinic run it
         </a>
       </div>
@@ -307,8 +382,8 @@ a:focus-visible, button:focus-visible{outline:2px solid var(--teal); outline-off
       <p class="mt-2" style="color:var(--ink-soft)">Switch tabs to explore the ecosystem.</p>
     </div>
 
-    <div class="flex justify-center mb-10 overflow-x-auto">
-      <div class="bg-white p-1 rounded-xl shadow-sm border hairline inline-flex">
+    <div class="feature-tabs-wrap flex justify-center mb-10">
+      <div class="feature-tabs bg-white p-1 rounded-xl shadow-sm border hairline inline-flex">
         <button onclick="switchTab('billing')" class="tab-btn active px-6 py-2.5 rounded-lg text-sm font-bold transition border border-transparent" style="color:var(--ink-soft)">Billing &amp; Finance</button>
         <button onclick="switchTab('comms')" class="tab-btn px-6 py-2.5 rounded-lg text-sm font-bold transition border border-transparent" style="color:var(--ink-soft)">Communication</button>
         <button onclick="switchTab('clinical')" class="tab-btn px-6 py-2.5 rounded-lg text-sm font-bold transition border border-transparent" style="color:var(--ink-soft)">Clinical &amp; History</button>
