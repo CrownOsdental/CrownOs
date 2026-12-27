@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee">
   <meta name="robots" content="index, follow">
-  <meta name="description" content="CrownOS is dental clinic management software that brings appointments, patient records, treatment plans, billing and follow-ups into one connected workspace.">
+  <meta name="description" content="CrownOS brings dental appointments, patient records, voice-enabled record updates, X-ray access, treatment, billing and follow-ups into one clinic workspace.">
   <title>CrownOS | Dental Clinic Management Software</title>
   <link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
   <link rel="icon" type="image/png" sizes="512x512" href="https://crownosdental.github.io/CrownOs/crownos.png">
@@ -16,13 +16,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CrownOS">
   <meta property="og:title" content="CrownOS | Dental Clinic Management Software">
-  <meta property="og:description" content="Manage dental appointments, patient records, treatment plans, billing and patient follow-ups in one connected workspace with CrownOS.">
+  <meta property="og:description" content="Manage dental appointments, voice-enabled patient record updates, dental X-rays, treatment, billing and follow-ups with CrownOS.">
   <meta property="og:url" content="https://crownosdental.github.io/CrownOs/">
   <meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <meta property="og:image:alt" content="CrownOS dental clinic software">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CrownOS | Dental Clinic Management Software">
-  <meta name="twitter:description" content="Dental appointments, patient records, treatment plans, billing and follow-ups in one connected workspace.">
+  <meta name="twitter:description" content="Dental appointments, voice-enabled record updates, X-ray access, treatment, billing and follow-ups in one workspace.">
   <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
     "name":"CrownOS",
     "applicationCategory":"BusinessApplication",
     "operatingSystem":"Web",
-    "description":"Dental clinic operations software for appointments, patient records, treatment plans, billing and follow-ups.",
+    "description":"Dental clinic operations software with appointments, patient records, voice-enabled record updates, X-ray access, treatment plans, billing and follow-ups.",
     "url":"https://crownosdental.github.io/CrownOs/"
   }
   </script>
@@ -224,6 +224,53 @@
     .preview-bar{height:7px;border-radius:99px;background:#E1E6E2;overflow:hidden;margin-top:8px}
     .preview-bar span{display:block;height:100%;width:68%;border-radius:99px;background:linear-gradient(90deg,#087F91,#58B6C0)}
     .workflow-note{font-size:10px;color:#7B8589;text-align:right;padding:0 20px 16px}
+    .signature-section{background:#FFFEFA}
+    .signature-intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:end;margin-bottom:24px}
+    .signature-intro .section-heading h2{margin-bottom:0}
+    .signature-intro>p{font-size:14px;line-height:1.8;color:var(--muted);max-width:490px;margin:0 0 5px}
+    .signature-feature-row{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:72px;align-items:center;padding:55px 0;border-top:1px solid var(--line)}
+    .signature-feature-row.reverse .feature-copy{order:2}
+    .signature-feature-row.reverse .feature-visual{order:1}
+    .feature-kicker{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+    .feature-copy h3{font:500 clamp(31px,3.4vw,43px)/1.08 'Fraunces',serif;letter-spacing:-.035em;margin:14px 0}
+    .feature-copy p{font-size:14px;line-height:1.8;color:var(--muted);margin:0;max-width:470px}
+    .feature-points{display:grid;gap:12px;margin-top:23px}
+    .feature-point{display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.6;color:#35444D}
+    .feature-point:before{content:"";width:7px;height:7px;flex:none;margin-top:5px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(8,127,145,.1)}
+    .feature-visual{min-width:0}
+    .feature-demo{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:23px;background:linear-gradient(145deg,#192832,#101820 72%,#0B3038);color:#fff;box-shadow:0 28px 65px -42px rgba(7,55,64,.7)}
+    .feature-demo:before{content:"";position:absolute;right:-85px;top:-110px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(20,145,160,.22),transparent 68%);pointer-events:none}
+    .feature-demo-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--dark-line)}
+    .feature-demo-label{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.13em;color:#A7DDE1}
+    .feature-demo-status{display:inline-flex;align-items:center;gap:7px;font:500 9px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.6)}
+    .feature-demo-status i{width:6px;height:6px;border-radius:50%;background:#7BD3B5;box-shadow:0 0 10px rgba(123,211,181,.6)}
+    .voice-command{position:relative;margin-top:18px;padding:17px;border:1px solid rgba(132,211,218,.2);border-radius:14px;background:rgba(8,127,145,.11)}
+    .voice-command-label{font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#91D5DB}
+    .voice-command blockquote{margin:10px 0 0;font:500 19px/1.35 'Fraunces',serif;color:#F4FFFF;letter-spacing:-.015em}
+    .voice-wave{height:49px;display:flex;align-items:center;justify-content:center;gap:5px;margin:17px 0 15px}
+    .voice-wave span{display:block;width:4px;height:var(--bar,15px);border-radius:99px;background:linear-gradient(180deg,#A4E4E8,#278F9A);opacity:.86}
+    .voice-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .voice-flow-item{padding:10px 9px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:rgba(255,255,255,.045)}
+    .voice-flow-item strong{display:block;font-size:10px;color:#F1FAFA}
+    .voice-flow-item span{display:block;margin-top:5px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.48)}
+    .feature-preview-note{position:relative;margin:12px 2px 0;text-align:right;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.42);letter-spacing:.04em}
+    .xray-file{position:relative;margin-top:17px;display:grid;grid-template-columns:145px minmax(0,1fr);gap:13px;align-items:stretch}
+    .xray-file-side{padding:13px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.045)}
+    .xray-file-kicker{font:500 8px 'IBM Plex Mono',monospace;color:#91D5DB;letter-spacing:.09em}
+    .xray-file-title{font-size:12px;font-weight:800;margin-top:8px}
+    .xray-file-sub{font-size:9px;line-height:1.55;color:rgba(255,255,255,.5);margin-top:5px}
+    .xray-file-line{height:1px;background:rgba(255,255,255,.12);margin:13px 0 10px}
+    .xray-file-tag{display:inline-block;border:1px solid rgba(132,211,218,.24);border-radius:99px;padding:5px 7px;font:500 8px 'IBM Plex Mono',monospace;color:#B9E8EA}
+    .xray-screen{min-width:0;padding:11px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:#0A1218}
+    .xray-screen-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.55);letter-spacing:.06em}
+    .xray-image{position:relative;min-height:145px;display:flex;align-items:center;justify-content:center;gap:4px;overflow:hidden;border:1px solid rgba(186,226,231,.16);border-radius:8px;background:radial-gradient(ellipse at 50% 48%,rgba(190,225,229,.19),transparent 58%),linear-gradient(135deg,#202C32,#0D171D)}
+    .xray-image:before{content:"";position:absolute;inset:12px 7%;border:1px solid rgba(209,238,240,.13);border-radius:50%;transform:scaleY(.72)}
+    .xray-tooth{position:relative;z-index:1;width:17px;height:39px;border:1px solid rgba(226,246,247,.64);border-radius:7px 7px 8px 8px;background:linear-gradient(180deg,rgba(224,246,247,.16),rgba(224,246,247,.025));box-shadow:0 0 13px rgba(186,226,231,.1);transform:rotate(var(--tilt,0deg))}
+    .xray-tooth:nth-child(2n){height:46px;transform:translateY(-3px) rotate(var(--tilt,0deg))}
+    .xray-tooth:nth-child(3n){height:34px;transform:translateY(3px) rotate(var(--tilt,0deg))}
+    .xray-tooth:after{content:"";position:absolute;left:4px;right:4px;bottom:-12px;height:15px;border-left:1px solid rgba(226,246,247,.55);border-right:1px solid rgba(226,246,247,.55);border-radius:0 0 4px 4px}
+    .xray-image-label{position:absolute;left:9px;bottom:8px;font:500 7px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.42);letter-spacing:.06em}
+    .xray-screen-foot{display:flex;justify-content:space-between;gap:8px;padding-top:9px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.46)}
     .demo-section{background:var(--ink);color:#fff;position:relative;overflow:hidden}
     .demo-section:before{content:"";position:absolute;width:580px;height:580px;right:-190px;top:-240px;border-radius:50%;background:radial-gradient(circle,rgba(8,127,145,.32),transparent 68%);pointer-events:none}
     .demo-grid{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:75px;align-items:center}
@@ -327,6 +374,8 @@
       .product-explorer{grid-template-columns:1fr}
       .product-tabs{display:grid;grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}
       .product-content{grid-template-columns:1fr 1fr}
+      .signature-intro{grid-template-columns:1fr;gap:18px}
+      .signature-feature-row{gap:38px;grid-template-columns:.9fr 1.1fr;padding:42px 0}
       .demo-grid{grid-template-columns:1fr;gap:30px}
       .demo-grid .section-heading{max-width:700px}
       .people-grid{grid-template-columns:1fr;gap:38px}
@@ -380,6 +429,20 @@
       .tab-label{font-size:11px}
       .tab-small{font-size:9px}
       .product-content{grid-template-columns:1fr;padding:24px 18px;gap:25px}
+      .signature-feature-row,.signature-feature-row.reverse{grid-template-columns:1fr;gap:23px;padding:34px 0}
+      .signature-feature-row.reverse .feature-copy,.signature-feature-row.reverse .feature-visual{order:initial}
+      .feature-copy h3{font-size:34px}
+      .feature-demo{padding:17px}
+      .xray-file{grid-template-columns:112px minmax(0,1fr);gap:8px}
+      .xray-file-side{padding:10px}
+      .xray-image{min-height:128px;gap:3px}
+      .xray-tooth{width:13px;height:34px}
+      .xray-tooth:nth-child(2n){height:39px}
+      .xray-tooth:nth-child(3n){height:29px}
+      .voice-command blockquote{font-size:17px}
+      .voice-flow{gap:5px}
+      .voice-flow-item{padding:9px 7px}
+      .voice-flow-item strong{font-size:9px}
       .product-copy h3{font-size:34px}
       .product-copy p{font-size:13px}
       .preview-body{padding:17px}
@@ -423,6 +486,7 @@
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
         <a href="#workflow">How it works</a>
         <a href="#product">Platform</a>
+        <a href="#key-features">Key features</a>
         <a href="#demo">Watch demo</a>
         <a href="#team">For your team</a>
       </nav>
@@ -647,6 +711,91 @@
                 <div class="preview-row"><div><div class="preview-main">Patient re-engagement</div><div class="preview-sub">Reach out to patients who need a check-in</div></div><span class="preview-pill">FOLLOW UP</span></div>
               </div>
               <div class="workflow-note">Illustrative workflow preview — not a live patient record.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section signature-section" id="key-features">
+      <div class="wrap">
+        <div class="signature-intro reveal">
+          <div class="section-heading">
+            <div class="eyebrow">Two workflows worth seeing</div>
+            <h2 class="display">Less typing. Imaging right beside the patient.</h2>
+          </div>
+          <p>Some clinic tasks should take fewer steps. CrownOS brings voice-enabled record updates and dental imaging into the same patient workflow.</p>
+        </div>
+
+        <div class="signature-feature-row">
+          <div class="feature-copy reveal">
+            <div class="feature-kicker">01 / Voice-enabled records</div>
+            <h3>Speak to create and update patient records.</h3>
+            <p>Use the CrownOS voice assistant to add information to patient records without stopping to type every detail manually.</p>
+            <div class="feature-points">
+              <div class="feature-point">Create patient records using voice input.</div>
+              <div class="feature-point">Add or update information hands-free.</div>
+              <div class="feature-point">Keep the record workflow moving while you work.</div>
+            </div>
+          </div>
+          <div class="feature-visual reveal">
+            <div class="feature-demo">
+              <div class="feature-demo-head">
+                <span class="feature-demo-label">CROWNOS / VOICE ASSISTANT</span>
+                <span class="feature-demo-status"><i></i> VOICE INPUT</span>
+              </div>
+              <div class="voice-command">
+                <div class="voice-command-label">EXAMPLE SPOKEN INSTRUCTION</div>
+                <blockquote>“Create a patient record and add today's visit details.”</blockquote>
+              </div>
+              <div class="voice-wave" aria-hidden="true">
+                <span style="--bar:10px"></span><span style="--bar:19px"></span><span style="--bar:28px"></span><span style="--bar:15px"></span><span style="--bar:36px"></span><span style="--bar:23px"></span><span style="--bar:42px"></span><span style="--bar:26px"></span><span style="--bar:15px"></span><span style="--bar:34px"></span><span style="--bar:20px"></span><span style="--bar:40px"></span><span style="--bar:17px"></span><span style="--bar:30px"></span><span style="--bar:12px"></span><span style="--bar:23px"></span><span style="--bar:35px"></span><span style="--bar:16px"></span><span style="--bar:27px"></span>
+              </div>
+              <div class="voice-flow">
+                <div class="voice-flow-item"><strong>Speak</strong><span>Voice input</span></div>
+                <div class="voice-flow-item"><strong>Update</strong><span>Patient details</span></div>
+                <div class="voice-flow-item"><strong>Save</strong><span>Patient record</span></div>
+              </div>
+              <div class="feature-preview-note">Illustrative feature view — not a live recording.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="signature-feature-row reverse">
+          <div class="feature-copy reveal">
+            <div class="feature-kicker">02 / Dental X-ray workflow</div>
+            <h3>Open dental X-rays alongside the patient record.</h3>
+            <p>Access a patient's dental imaging from within CrownOS, with the images kept close to the clinical history and visit information.</p>
+            <div class="feature-points">
+              <div class="feature-point">Find imaging in the context of the patient file.</div>
+              <div class="feature-point">Open X-rays without searching through separate folders.</div>
+              <div class="feature-point">Keep imaging and patient information together.</div>
+            </div>
+          </div>
+          <div class="feature-visual reveal">
+            <div class="feature-demo">
+              <div class="feature-demo-head">
+                <span class="feature-demo-label">CROWNOS / PATIENT FILE</span>
+                <span class="feature-demo-status"><i></i> IMAGING</span>
+              </div>
+              <div class="xray-file">
+                <div class="xray-file-side">
+                  <div class="xray-file-kicker">PATIENT RECORD</div>
+                  <div class="xray-file-title">Clinical file</div>
+                  <div class="xray-file-sub">Visit history<br>Clinical notes<br>Dental imaging</div>
+                  <div class="xray-file-line"></div>
+                  <span class="xray-file-tag">X-RAY OPEN</span>
+                </div>
+                <div class="xray-screen">
+                  <div class="xray-screen-head"><span>DENTAL IMAGING</span><span>VIEW</span></div>
+                  <div class="xray-image" role="img" aria-label="Illustrative dental X-ray viewer graphic">
+                    <span class="xray-tooth" style="--tilt:-8deg"></span><span class="xray-tooth" style="--tilt:-5deg"></span><span class="xray-tooth" style="--tilt:-2deg"></span><span class="xray-tooth"></span><span class="xray-tooth" style="--tilt:2deg"></span><span class="xray-tooth" style="--tilt:5deg"></span><span class="xray-tooth" style="--tilt:8deg"></span>
+                    <span class="xray-image-label">ILLUSTRATIVE IMAGING VIEW</span>
+                  </div>
+                  <div class="xray-screen-foot"><span>Patient imaging</span><span>Open in record ↗</span></div>
+                </div>
+              </div>
+              <div class="feature-preview-note">Illustrative feature view — not an actual patient image.</div>
             </div>
           </div>
         </div>
