@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee">
-  <meta name="description" content="CrownOS brings dental appointments, patient records, treatment plans, billing and follow-ups into one connected workspace.">
-  <title>CrownOS — Keep every part of the patient journey moving</title>
+  <meta name="description" content="Dental clinic management software for appointments, patient records, treatment plans, billing and follow-ups. Explore CrownOS for your clinic.">
+  <title>Dental Clinic Management Software India | CrownOS</title>
   <link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
   <link rel="icon" type="image/png" sizes="512x512" href="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="icon" type="image/x-icon" href="https://crownosdental.github.io/CrownOs/favicon.ico">
@@ -14,14 +14,14 @@
   <link rel="manifest" href="https://crownosdental.github.io/CrownOs/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CrownOS">
-  <meta property="og:title" content="CrownOS — Keep every part of the patient journey moving">
-  <meta property="og:description" content="Appointments, patient records, treatment plans, billing and follow-ups in one connected workspace for dental clinics.">
+  <meta property="og:title" content="Dental Clinic Management Software India | CrownOS">
+  <meta property="og:description" content="Manage dental appointments, patient records, treatment plans, billing and follow-ups in one connected workspace.">
   <meta property="og:url" content="https://crownosdental.github.io/CrownOs/">
   <meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <meta property="og:image:alt" content="CrownOS dental clinic software">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="CrownOS — Dental clinic operations, connected">
-  <meta name="twitter:description" content="Keep appointments, patient records, billing and follow-ups moving together.">
+  <meta name="twitter:title" content="Dental Clinic Management Software India | CrownOS">
+  <meta name="twitter:description" content="Manage dental appointments, patient records, treatment plans, billing and follow-ups in one connected workspace.">
   <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +34,7 @@
     "name":"CrownOS",
     "applicationCategory":"BusinessApplication",
     "operatingSystem":"Web",
-    "description":"Dental clinic operations software for appointments, patient records, treatment plans, billing and follow-ups.",
+    "description":"Dental clinic management software for appointments, patient records, treatment plans, billing and patient follow-ups.",
     "url":"https://crownosdental.github.io/CrownOs/"
   }
   </script>
@@ -243,6 +243,7 @@
     .reveal-group .reveal:nth-child(4){transition-delay:.24s}
     .reveal-group .reveal:nth-child(5){transition-delay:.32s}
     @media(max-width:1080px){
+      .feature-guides-grid{gap:24px}
       .hero-grid{gap:42px;grid-template-columns:minmax(0,1fr) minmax(370px,.92fr)}
       .hero h1{font-size:clamp(48px,5.8vw,66px)}
       .friction-grid,.faq-grid{gap:55px}
@@ -272,6 +273,9 @@
       .friction-grid,.faq-grid{grid-template-columns:1fr;gap:35px}
       .product-head{display:block}
       .product-head .section-heading{margin-bottom:20px}
+      .feature-guides-head{margin-bottom:25px}
+      .feature-guides-grid{grid-template-columns:1fr;gap:0}
+      .feature-guide{padding:22px 0}
       .product-explorer{grid-template-columns:1fr}
       .product-tabs{display:grid;grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}
       .product-content{grid-template-columns:1fr 1fr}
@@ -308,6 +312,8 @@
       .cap-item{font-size:10px;gap:9px}
       .section{padding:72px 0}
       .section-heading h2{font-size:clamp(34px,10vw,46px);margin:16px 0 14px}
+      .feature-guide h3{font-size:24px}
+      .feature-guide p{font-size:13px}
       .section-heading p{font-size:14px}
       .friction-item{grid-template-columns:32px 1fr;gap:11px;padding:18px 0}
       .friction-item h3{font-size:14px}
@@ -349,6 +355,17 @@
       *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
       .js .reveal{opacity:1;transform:none}
     }
+
+    .feature-guides{background:var(--white)}
+    .feature-guides-head{max-width:760px;margin-bottom:34px}
+    .feature-guides-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;border-top:1px solid var(--line)}
+    .feature-guide{display:block;padding:27px 0 25px;border-bottom:1px solid var(--line);transition:transform .25s var(--ease)}
+    .feature-guide:hover{transform:translateY(-3px)}
+    .feature-guide-kicker{font:600 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.1em;color:var(--teal-deep)}
+    .feature-guide h3{font:500 27px/1.15 'Fraunces',serif;letter-spacing:-.025em;margin:13px 0 10px}
+    .feature-guide p{font-size:14px;line-height:1.75;color:var(--muted);max-width:490px;margin:0 0 18px}
+    .feature-guide-link{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:800;color:var(--teal-deep)}
+    .feature-guide:hover .feature-guide-link{color:var(--teal)}
   </style>
 </head>
 <body>
@@ -365,7 +382,7 @@
         <a href="#team">For your team</a>
       </nav>
       <div class="nav-actions">
-        <a class="button button-primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%27d%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
+        <a class="button button-primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20CrownOS%20homepage%20and%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
@@ -377,12 +394,12 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow">Dental clinic operations, connected</div>
-          <h1 class="display">Keep every part of the patient journey <em>moving.</em></h1>
-          <p class="hero-lead">Appointments, patient records, treatment plans, billing and follow-ups — brought together in one workspace built around how dental clinics work.</p>
+          <div class="eyebrow">Dental clinic management software · Built around daily clinic work</div>
+          <h1 class="display">Dental clinic management software that keeps every patient journey <em>moving.</em></h1>
+          <p class="hero-lead">Bring appointments, patient records, treatment plans, billing and follow-ups into one connected workspace built around the daily work of Indian dental clinics.</p>
           <div class="hero-actions">
             <button class="button button-primary js-play-demo" type="button">Watch the demo <span class="arrow">▶</span></button>
-            <a class="button button-secondary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%27d%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
+            <a class="button button-secondary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20CrownOS%20homepage%20and%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
           </div>
           <div class="hero-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
@@ -576,6 +593,33 @@
       </div>
     </section>
 
+
+    <section class="section feature-guides" aria-labelledby="feature-guides-title">
+      <div class="wrap">
+        <div class="feature-guides-head reveal">
+          <div class="section-heading">
+            <div class="eyebrow">Explore the workflows</div>
+            <h2 class="display" id="feature-guides-title">A closer look at the work behind each visit.</h2>
+            <p>See how CrownOS brings patient billing and patient information into the same day-to-day workflow.</p>
+          </div>
+        </div>
+        <div class="feature-guides-grid">
+          <a class="feature-guide reveal" href="dental-billing/">
+            <span class="feature-guide-kicker">01 / BILLING</span>
+            <h3>Dental billing and pending payments</h3>
+            <p>Keep treatment plans, invoices and payment status connected to the patient record.</p>
+            <span class="feature-guide-link">Explore billing workflow <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="feature-guide reveal" href="patient-management/">
+            <span class="feature-guide-kicker">02 / PATIENT MANAGEMENT</span>
+            <h3>Patient records and follow-up context</h3>
+            <p>Keep patient details, visit history and the next touchpoint easier to find.</p>
+            <span class="feature-guide-link">Explore patient management <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="section demo-section" id="demo">
       <div class="wrap demo-grid">
         <div class="section-heading reveal">
@@ -651,7 +695,7 @@
           <h2>Give your team one clearer way to run the day.</h2>
           <p>See how CrownOS could fit the way your clinic works.</p>
         </div>
-        <a class="button" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%27d%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
+        <a class="button" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20CrownOS%20homepage%20and%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
       </div>
     </section>
   </main>
@@ -662,6 +706,8 @@
       <div class="footer-meta">© 2026 CrownOS. All rights reserved.</div>
       <div class="footer-links">
         <a href="mailto:crownos.dental@gmail.com">Email</a>
+        <a href="dental-billing/">Dental billing</a>
+        <a href="patient-management/">Patient management</a>
         <a href="https://www.instagram.com/crownos.in/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://wa.me/919264248108" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>

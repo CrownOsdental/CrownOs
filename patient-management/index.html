@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="Keep dental patient profiles, visit history, clinical records and follow-up context connected. Explore CrownOS patient management for dental clinics.">
+  <title>Dental Patient Management Software | CrownOS</title>
+  <link rel="canonical" href="https://crownosdental.github.io/CrownOs/patient-management/">
+  <link rel="icon" type="image/png" sizes="512x512" href="../crownos.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CrownOS">
+  <meta property="og:title" content="Dental Patient Management Software | CrownOS">
+  <meta property="og:description" content="Keep dental patient profiles, visit history, clinical records and follow-up context connected.">
+  <meta property="og:url" content="https://crownosdental.github.io/CrownOs/patient-management/">
+  <meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Dental Patient Management Software | CrownOS">
+  <meta name="twitter:description" content="Keep dental patient information and follow-up context connected.">
+  <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebPage",
+        "name":"Dental Patient Management Software | CrownOS",
+        "url":"https://crownosdental.github.io/CrownOs/patient-management/",
+        "description":"CrownOS connects patient profiles, visit history, clinical records and follow-up workflows.",
+        "isPartOf":{"@type":"WebSite","name":"CrownOS","url":"https://crownosdental.github.io/CrownOs/"}
+      },
+      {
+        "@type":"BreadcrumbList",
+        "itemListElement":[
+          {"@type":"ListItem","position":1,"name":"Home","item":"https://crownosdental.github.io/CrownOs/"},
+          {"@type":"ListItem","position":2,"name":"Patient management","item":"https://crownosdental.github.io/CrownOs/patient-management/"}
+        ]
+      },
+      {
+        "@type":"FAQPage",
+        "mainEntity":[
+          {"@type":"Question","name":"What patient information can CrownOS help keep together?","acceptedAnswer":{"@type":"Answer","text":"CrownOS brings patient profiles, visit history, digital clinical information, treatment context and follow-up workflows together."}},
+          {"@type":"Question","name":"Can dental imaging be accessed with the patient record?","acceptedAnswer":{"@type":"Answer","text":"CrownOS describes relevant dental imaging as accessible alongside the patient record. A walkthrough can show the current supported workflow."}},
+          {"@type":"Question","name":"Does CrownOS make clinical treatment decisions?","acceptedAnswer":{"@type":"Answer","text":"No. CrownOS supports clinic records and operational workflows. Clinical assessment and treatment decisions remain with the treating dental professional."}}
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root{--paper:#F6F4EE;--white:#FFFEFA;--ink:#101820;--muted:#58636B;--teal:#087F91;--teal-deep:#075D69;--line:#DAD7CD;--dark:#111D25;--ease:cubic-bezier(.2,.72,.2,1);--content:1140px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+    .wrap{width:min(calc(100% - 48px),var(--content));margin-inline:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(246,244,238,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(16,24,32,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:20px;font-weight:800;letter-spacing:-.06em}
+    .brand img{width:37px;height:37px;object-fit:contain}
+    .brand span span{color:var(--teal)}
+    .nav-links{display:flex;align-items:center;gap:24px;font-size:12px;font-weight:700;color:#3E4A52}
+    .nav-links a:hover{color:var(--teal)}
+    .button{min-height:48px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:12px;font-weight:800;transition:transform .2s var(--ease),background .2s ease}
+    .button:hover{transform:translateY(-2px)}
+    .primary{background:var(--teal);color:white}
+    .primary:hover{background:var(--teal-deep)}
+    .secondary{border:1px solid var(--line);background:rgba(255,255,255,.55)}
+    .eyebrow{font:600 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--teal-deep)}
+    .display{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.045em}
+    .hero{padding:78px 0 82px}
+    .breadcrumbs{font:500 11px 'IBM Plex Mono',monospace;color:var(--muted);margin-bottom:32px}
+    .breadcrumbs a{color:var(--teal-deep)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:64px;align-items:center}
+    h1{font-size:clamp(46px,6vw,72px);line-height:1.02;margin:17px 0 21px;text-wrap:balance}
+    h1 em{font-style:normal;color:var(--teal)}
+    .lead{font-size:16px;line-height:1.85;color:#4C5962;max-width:650px;margin:0}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+    .micro{font-size:11px;color:var(--muted);margin-top:17px;line-height:1.7}
+    .workflow-card{background:linear-gradient(145deg,#17242C,#101820 75%,#0B3038);color:white;border-radius:24px;padding:26px;box-shadow:0 32px 75px -45px rgba(7,55,64,.7)}
+    .card-head{display:flex;justify-content:space-between;gap:16px;align-items:center;padding-bottom:19px;border-bottom:1px solid rgba(255,255,255,.13)}
+    .card-title{font-size:13px;font-weight:800}
+    .card-kicker{font:500 10px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.55);letter-spacing:.1em;margin-top:5px}
+    .mark{width:36px;height:36px;border:1px solid rgba(108,204,214,.3);border-radius:12px;display:grid;place-items:center;color:#86D4DD}
+    .flow{padding-top:8px}
+    .flow-row{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .flow-row:last-child{border-bottom:0}
+    .num{width:30px;height:30px;border:1px solid rgba(105,202,212,.4);border-radius:50%;display:grid;place-items:center;color:#9BE2E8;font:500 10px 'IBM Plex Mono',monospace}
+    .flow-row strong{font-size:13px;display:block}
+    .flow-row span{font-size:11px;line-height:1.6;color:rgba(255,255,255,.58);display:block;margin-top:4px}
+    .card-foot{border-top:1px solid rgba(255,255,255,.13);padding-top:16px;font:500 10px/1.6 'IBM Plex Mono',monospace;color:#B9DDE0}
+    .strip{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .strip-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:21px 0}
+    .strip-item{font-size:11px;font-weight:800;color:#35444D;display:flex;align-items:center;gap:10px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);flex:none;box-shadow:0 0 0 5px rgba(8,127,145,.09)}
+    .section{padding:92px 0}
+    .section-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+    h2{font:500 clamp(34px,4vw,52px)/1.08 'Fraunces',serif;letter-spacing:-.04em;margin:15px 0}
+    .section-intro{font-size:14px;line-height:1.8;color:var(--muted);margin:0;max-width:430px}
+    .details-list{border-top:1px solid var(--line)}
+    .detail{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+    .detail-num{font:500 11px 'IBM Plex Mono',monospace;color:var(--teal);padding-top:3px}
+    .detail h3{font-size:15px;margin:0 0 7px;font-weight:800;letter-spacing:-.02em}
+    .detail p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+    .steps-section{background:var(--white)}
+    .steps-head{max-width:710px;margin-bottom:36px}
+    .steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .step{padding:24px 23px 26px 0;border-right:1px solid var(--line);margin-right:23px}
+    .step:last-child{border-right:0;margin-right:0}
+    .step small{font:500 11px 'IBM Plex Mono',monospace;color:var(--teal)}
+    .step h3{font-size:15px;margin:13px 0 8px}
+    .step p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}
+    .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+    .faq-list{border-top:1px solid var(--line)}
+    details{border-bottom:1px solid var(--line);padding:18px 0}
+    summary{cursor:pointer;font-size:13px;font-weight:800;list-style:none;position:relative;padding-right:30px}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";position:absolute;right:3px;top:-4px;font:400 23px 'Fraunces',serif;color:var(--teal)}
+    details[open] summary:after{content:"−"}
+    details p{font-size:12px;line-height:1.8;color:var(--muted);margin:13px 30px 0 0}
+    .related{background:var(--white);padding:42px 0;border-top:1px solid var(--line)}
+    .related-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+    .related a{padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .related small{font:500 10px 'IBM Plex Mono',monospace;color:var(--teal)}
+    .related strong{display:block;font:500 24px 'Fraunces',serif;margin:10px 0}
+    .related span{font-size:11px;font-weight:800;color:var(--teal-deep)}
+    .closing{padding:62px 0;background:var(--dark);color:white}
+    .closing-inner{display:flex;justify-content:space-between;align-items:center;gap:34px}
+    .closing h2{max-width:680px;margin:12px 0 8px}
+    .closing p{font-size:13px;color:rgba(255,255,255,.65);margin:0}
+    .footer{padding:23px 0;background:#0B151C;color:rgba(255,255,255,.62)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:10px}
+    .footer-links{display:flex;gap:18px}
+    .footer a:hover{color:white}
+    @media(max-width:900px){
+      .hero-grid{grid-template-columns:1fr;gap:42px}
+      .workflow-card{max-width:620px}
+      .section-grid,.faq{grid-template-columns:1fr;gap:28px}
+      .steps-grid{grid-template-columns:repeat(2,1fr);row-gap:22px}
+      .step:nth-child(2){border-right:0;margin-right:0}
+      .step:nth-child(3){padding-top:22px}
+    }
+    @media(max-width:600px){
+      .wrap{width:min(calc(100% - 32px),var(--content))}
+      .nav{height:66px}
+      .nav-links{gap:11px;font-size:10px}
+      .nav-links a:nth-child(2){display:none}
+      .nav .button{display:none}
+      .hero{padding:52px 0 58px}
+      h1{font-size:clamp(42px,12vw,58px)}
+      .lead{font-size:14px}
+      .workflow-card{padding:20px;border-radius:18px}
+      .strip-inner{grid-template-columns:1fr;gap:12px;padding:17px 0}
+      .section{padding:66px 0}
+      .detail{grid-template-columns:29px 1fr;gap:11px}
+      .steps-grid{grid-template-columns:1fr}
+      .step,.step:nth-child(2),.step:nth-child(3){border-right:0;border-bottom:1px solid var(--line);margin:0;padding:20px 0}
+      .step:last-child{border-bottom:0}
+      .related-grid{grid-template-columns:1fr;gap:5px}
+      .closing-inner{display:block}
+      .closing .button{margin-top:22px}
+      .footer-inner{align-items:flex-start;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="../" aria-label="CrownOS home"><img src="../crownos.png" alt=""><span>Crown<span>OS</span></span></a>
+      <nav class="nav-links" aria-label="Page navigation">
+        <a href="../">Home</a><a href="../dental-billing/">Dental billing</a>
+      </nav>
+      <a class="button primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20patient%20management%20page%20and%20would%20like%20to%20book%20a%20walkthrough." target="_blank" rel="noopener">Book a walkthrough ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="breadcrumbs"><a href="../">CrownOS</a> / Patient management</div>
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Dental patient management</div>
+            <h1 class="display">Dental patient management software for connected records and <em>follow-ups.</em></h1>
+            <p class="lead">Keep patient profiles, visit history, digital clinical information and the next follow-up in one connected workflow. CrownOS helps the team find the patient context they need without treating every visit as a fresh start.</p>
+            <div class="actions">
+              <a class="button primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20patient%20management%20page%20and%20would%20like%20to%20book%20a%20walkthrough." target="_blank" rel="noopener">See patient management ↗</a>
+              <a class="button secondary" href="../#demo">Watch product demo</a>
+            </div>
+            <p class="micro">A product walkthrough can show how patient details, visit context and follow-up activity are handled in the current app.</p>
+          </div>
+          <aside class="workflow-card" aria-label="Patient management workflow">
+            <div class="card-head"><div><div class="card-title">The patient record</div><div class="card-kicker">Context around each visit</div></div><div class="mark" aria-hidden="true">+</div></div>
+            <div class="flow">
+              <div class="flow-row"><span class="num">01</span><div><strong>Patient profile</strong><span>Keep core patient details together.</span></div></div>
+              <div class="flow-row"><span class="num">02</span><div><strong>Visit and clinical history</strong><span>Keep relevant records close to the patient.</span></div></div>
+              <div class="flow-row"><span class="num">03</span><div><strong>Treatment context</strong><span>See the care plan and related billing workflow.</span></div></div>
+              <div class="flow-row"><span class="num">04</span><div><strong>Next touchpoint</strong><span>Keep reminders and follow-ups in view.</span></div></div>
+            </div>
+            <div class="card-foot">An example of the patient workflow CrownOS is designed to support.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip"><div class="wrap strip-inner">
+      <div class="strip-item"><i class="dot"></i>Patient profiles and visit history</div>
+      <div class="strip-item"><i class="dot"></i>Digital clinical information</div>
+      <div class="strip-item"><i class="dot"></i>Follow-up context</div>
+    </div></div>
+
+    <section class="section">
+      <div class="wrap section-grid">
+        <div>
+          <div class="eyebrow">Patient context</div>
+          <h2 class="display">A useful record should help the team understand what happened and what comes next.</h2>
+          <p class="section-intro">CrownOS connects patient information with appointment, treatment and communication workflows, so the team can return to the patient's context as care continues.</p>
+        </div>
+        <div class="details-list">
+          <article class="detail"><span class="detail-num">01 /</span><div><h3>Patient profiles</h3><p>Keep core patient details and the information the clinic uses to identify and manage each patient.</p></div></article>
+          <article class="detail"><span class="detail-num">02 /</span><div><h3>Visit and clinical history</h3><p>Keep digital clinical information and previous visit context close to the current workflow.</p></div></article>
+          <article class="detail"><span class="detail-num">03 /</span><div><h3>Treatment and billing context</h3><p>Connect the patient's treatment plan with relevant invoices and paid or pending amounts.</p></div></article>
+          <article class="detail"><span class="detail-num">04 /</span><div><h3>Dental imaging context</h3><p>Access relevant dental imaging alongside the patient record where the current workflow supports it.</p></div></article>
+          <article class="detail"><span class="detail-num">05 /</span><div><h3>Patient communication and follow-ups</h3><p>Keep reminders and the next patient touchpoint connected to the appointment and treatment journey.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section steps-section">
+      <div class="wrap">
+        <div class="steps-head"><div class="eyebrow">A connected record workflow</div><h2 class="display">From patient details to the next visit.</h2><p class="section-intro">A practical way to think about the information a dental team returns to through a patient's care journey.</p></div>
+        <div class="steps-grid">
+          <article class="step"><small>01 / IDENTIFY</small><h3>Open the patient profile</h3><p>Start with the right patient and their core details.</p></article>
+          <article class="step"><small>02 / REVIEW</small><h3>Check the history</h3><p>Review relevant clinical and visit context.</p></article>
+          <article class="step"><small>03 / PLAN</small><h3>Keep treatment in context</h3><p>Connect the treatment plan and related billing information.</p></article>
+          <article class="step"><small>04 / FOLLOW UP</small><h3>Plan the next touchpoint</h3><p>Keep reminders and patient communication visible to the team.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap faq">
+        <div><div class="eyebrow">Useful details</div><h2 class="display">Before you look at patient management.</h2><p class="section-intro">A few questions worth covering in a product walkthrough.</p></div>
+        <div class="faq-list">
+          <details><summary>What patient information can CrownOS help keep together?</summary><p>CrownOS brings patient profiles, visit history, digital clinical information, treatment context and follow-up workflows together.</p></details>
+          <details><summary>Can dental imaging be accessed with the patient record?</summary><p>CrownOS describes relevant dental imaging as accessible alongside the patient record. A walkthrough can show the current supported workflow.</p></details>
+          <details><summary>Does CrownOS make clinical treatment decisions?</summary><p>No. CrownOS supports clinic records and operational workflows. Clinical assessment and treatment decisions remain with the treating dental professional.</p></details>
+          <details><summary>How do I see whether it fits my clinic?</summary><p>Book a walkthrough and show the team how your clinic currently records patient details, visit history and follow-up tasks.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="related"><div class="wrap related-grid">
+      <a href="../dental-billing/"><small>RELATED WORKFLOW</small><strong>Dental billing and payment status</strong><span>Explore billing workflow ↗</span></a>
+      <a href="../"><small>THE FULL PLATFORM</small><strong>See the connected clinic workflow</strong><span>Back to CrownOS ↗</span></a>
+    </div></section>
+
+    <section class="closing"><div class="wrap closing-inner">
+      <div><div class="eyebrow">See it with your workflow</div><h2 class="display">Keep the patient's story connected.</h2><p>Talk through the way your team manages patient information with CrownOS.</p></div>
+      <a class="button primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20patient%20management%20page%20and%20would%20like%20to%20book%20a%20walkthrough." target="_blank" rel="noopener">Book a walkthrough ↗</a>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner">
+    <a class="brand" href="../" aria-label="CrownOS home"><img src="../crownos.png" alt=""><span>Crown<span>OS</span></span></a>
+    <div>© 2026 CrownOS</div>
+    <div class="footer-links"><a href="../">Home</a><a href="../dental-billing/">Dental billing</a><a href="mailto:crownos.dental@gmail.com">Email</a><a href="https://www.instagram.com/crownos.in/" target="_blank" rel="noopener">Instagram</a></div>
+  </div></footer>
+</body>
+</html>
