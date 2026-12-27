@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee">
-  <meta name="description" content="CrownOS brings dental appointments, patient records, treatment plans, billing and follow-ups into one connected workspace.">
-  <title>CrownOS — Keep every part of the patient journey moving</title>
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="CrownOS brings dental appointments, patient records, voice-enabled record updates, X-ray access, treatment, billing and follow-ups into one clinic workspace.">
+  <title>CrownOS | Dental Clinic Management Software</title>
   <link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
   <link rel="icon" type="image/png" sizes="512x512" href="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="icon" type="image/x-icon" href="https://crownosdental.github.io/CrownOs/favicon.ico">
@@ -14,14 +15,14 @@
   <link rel="manifest" href="https://crownosdental.github.io/CrownOs/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CrownOS">
-  <meta property="og:title" content="CrownOS — Keep every part of the patient journey moving">
-  <meta property="og:description" content="Appointments, patient records, treatment plans, billing and follow-ups in one connected workspace for dental clinics.">
+  <meta property="og:title" content="CrownOS | Dental Clinic Management Software">
+  <meta property="og:description" content="Manage dental appointments, voice-enabled patient record updates, dental X-rays, treatment, billing and follow-ups with CrownOS.">
   <meta property="og:url" content="https://crownosdental.github.io/CrownOs/">
   <meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <meta property="og:image:alt" content="CrownOS dental clinic software">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="CrownOS — Dental clinic operations, connected">
-  <meta name="twitter:description" content="Keep appointments, patient records, billing and follow-ups moving together.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CrownOS | Dental Clinic Management Software">
+  <meta name="twitter:description" content="Dental appointments, voice-enabled record updates, X-ray access, treatment, billing and follow-ups in one workspace.">
   <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +35,16 @@
     "name":"CrownOS",
     "applicationCategory":"BusinessApplication",
     "operatingSystem":"Web",
-    "description":"Dental clinic operations software for appointments, patient records, treatment plans, billing and follow-ups.",
+    "description":"Dental clinic operations software with appointments, patient records, voice-enabled record updates, X-ray access, treatment plans, billing and follow-ups.",
+    "url":"https://crownosdental.github.io/CrownOs/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"CrownOS",
+    "alternateName":"CrownOS Dental",
     "url":"https://crownosdental.github.io/CrownOs/"
   }
   </script>
@@ -105,6 +115,48 @@
     .orbit:after{inset:64px}
     .journey-board{position:relative;max-width:540px;margin-left:auto;padding:26px;border:1px solid rgba(255,255,255,.1);border-radius:25px;background:linear-gradient(145deg,#17242C 0%,#101820 72%,#0B3038 100%);color:#fff;box-shadow:0 38px 90px -45px rgba(7,55,64,.75),0 14px 30px -22px rgba(8,127,145,.65);overflow:hidden}
     .journey-board:before{content:"";position:absolute;inset:-50% -10% auto auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(20,145,160,.28),transparent 68%);pointer-events:none}
+    .journey-explorer{padding:27px 27px 22px}
+    .journey-explorer-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--dark-line)}
+    .journey-board-eyebrow{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.14em;color:#89D5DC}
+    .journey-board-title{font:500 23px/1.15 'Fraunces',serif;letter-spacing:-.025em;color:#fff;margin-top:9px}
+    .journey-counter{display:flex;align-items:baseline;gap:4px;font:500 11px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.45);white-space:nowrap}
+    .journey-counter strong{font-size:20px;color:#A4E2E6;font-weight:500}
+    .journey-track-wrap{padding:25px 0 17px}
+    .journey-track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+    .journey-track-line,.journey-track-progress{position:absolute;left:16px;top:16px;height:2px;border-radius:5px;pointer-events:none}
+    .journey-track-line{right:16px;background:rgba(255,255,255,.13)}
+    .journey-track-progress{width:calc((100% - 32px) * var(--journey-progress,0));background:linear-gradient(90deg,#42AAB5,#A0E0E5);transition:width .55s var(--ease)}
+    .journey-tab{position:relative;z-index:1;display:grid;justify-items:center;gap:9px;min-width:0;padding:0 2px;border:0;background:none;color:rgba(255,255,255,.46);cursor:pointer}
+    .journey-node{width:33px;height:33px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#17242C;color:rgba(255,255,255,.58);font:500 10px 'IBM Plex Mono',monospace;transition:background .3s ease,border-color .3s ease,color .3s ease,transform .3s var(--ease),box-shadow .3s ease}
+    .journey-tab-label{font-size:10px;line-height:1.2;font-weight:700;text-align:center;white-space:nowrap;transition:color .25s ease}
+    .journey-tab:hover .journey-node{border-color:#78CBD3;color:#C6F1F3;transform:translateY(-2px)}
+    .journey-tab.is-active{color:#fff}
+    .journey-tab.is-active .journey-node{background:var(--teal);border-color:#8AD7DE;color:#fff;box-shadow:0 0 0 5px rgba(8,127,145,.16),0 0 24px rgba(8,127,145,.28);transform:scale(1.06)}
+    .journey-tab.is-complete .journey-node{background:#24434A;border-color:#4E9FA8;color:#A7E2E6}
+    .journey-tab.is-active .journey-tab-label,.journey-tab.is-complete .journey-tab-label{color:#D7F0F1}
+    .journey-hint{display:flex;justify-content:flex-end;gap:6px;margin-top:16px;font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.09em;color:rgba(255,255,255,.38)}
+    .journey-hint span{color:#83D2DA}
+    .journey-stage{animation:journeyPanelEnter .38s var(--ease) both}
+    @keyframes journeyPanelEnter{from{opacity:.55;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+    .journey-stage{display:grid;grid-template-columns:minmax(0,1fr) 142px;gap:20px;align-items:center;min-height:175px;padding:22px 0 20px;border-top:1px solid var(--dark-line);border-bottom:1px solid var(--dark-line)}
+    .journey-stage-copy{min-width:0;animation:journeyReveal .38s var(--ease) both}
+    .journey-stage-kicker{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#8BD7DE}
+    .journey-stage h3{font:500 25px/1.08 'Fraunces',serif;letter-spacing:-.03em;color:#fff;margin:10px 0 9px;max-width:360px}
+    .journey-stage p{font-size:11px;line-height:1.65;color:rgba(255,255,255,.62);margin:0;max-width:370px}
+    .journey-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+    .journey-tags span{font:500 9px 'IBM Plex Mono',monospace;color:#C4E9EB;border:1px solid rgba(121,207,215,.25);background:rgba(8,127,145,.12);padding:6px 8px;border-radius:999px}
+    .journey-stage-visual{display:grid;justify-items:center;gap:10px}
+    .journey-stage-orbit{position:relative;width:91px;height:91px;display:grid;place-items:center;border:1px solid rgba(119,204,213,.28);border-radius:50%;box-shadow:0 0 0 11px rgba(8,127,145,.055),0 0 0 23px rgba(8,127,145,.035)}
+    .journey-stage-orbit:before,.journey-stage-orbit:after{content:"";position:absolute;border:1px solid rgba(119,204,213,.18);border-radius:50%;inset:12px}
+    .journey-stage-orbit:after{inset:25px;border-color:rgba(119,204,213,.3)}
+    .journey-stage-orbit span{position:relative;z-index:1;font:500 25px 'IBM Plex Mono',monospace;color:#A4E2E6}
+    .journey-stage-orbit i{position:absolute;z-index:2;right:8px;top:8px;width:9px;height:9px;background:#80D4DC;border:2px solid #14252E;border-radius:50%;box-shadow:0 0 12px rgba(128,212,220,.7)}
+    .journey-stage-note{max-width:138px;text-align:center;color:rgba(255,255,255,.48);font-size:9px;line-height:1.5}
+    .journey-explorer-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px}
+    .journey-explorer-foot>span{font:500 9px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.42)}
+    .journey-next{display:inline-flex;align-items:center;gap:9px;border:0;background:transparent;color:#A8E3E7;font-size:11px;font-weight:800;cursor:pointer;padding:7px 0 7px 10px;transition:gap .2s ease,color .2s ease}
+    .journey-next:hover{gap:14px;color:#fff}
+    @keyframes journeyReveal{from{opacity:.25;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
     .board-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:22px;border-bottom:1px solid var(--dark-line)}
     .board-title{font-size:13px;font-weight:800;letter-spacing:.01em}
     .board-kicker{margin-top:5px;font:500 11px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.55);letter-spacing:.08em;text-transform:uppercase}
@@ -172,6 +224,53 @@
     .preview-bar{height:7px;border-radius:99px;background:#E1E6E2;overflow:hidden;margin-top:8px}
     .preview-bar span{display:block;height:100%;width:68%;border-radius:99px;background:linear-gradient(90deg,#087F91,#58B6C0)}
     .workflow-note{font-size:10px;color:#7B8589;text-align:right;padding:0 20px 16px}
+    .signature-section{background:#FFFEFA}
+    .signature-intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:end;margin-bottom:24px}
+    .signature-intro .section-heading h2{margin-bottom:0}
+    .signature-intro>p{font-size:14px;line-height:1.8;color:var(--muted);max-width:490px;margin:0 0 5px}
+    .signature-feature-row{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:72px;align-items:center;padding:55px 0;border-top:1px solid var(--line)}
+    .signature-feature-row.reverse .feature-copy{order:2}
+    .signature-feature-row.reverse .feature-visual{order:1}
+    .feature-kicker{font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
+    .feature-copy h3{font:500 clamp(31px,3.4vw,43px)/1.08 'Fraunces',serif;letter-spacing:-.035em;margin:14px 0}
+    .feature-copy p{font-size:14px;line-height:1.8;color:var(--muted);margin:0;max-width:470px}
+    .feature-points{display:grid;gap:12px;margin-top:23px}
+    .feature-point{display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.6;color:#35444D}
+    .feature-point:before{content:"";width:7px;height:7px;flex:none;margin-top:5px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(8,127,145,.1)}
+    .feature-visual{min-width:0}
+    .feature-demo{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:23px;background:linear-gradient(145deg,#192832,#101820 72%,#0B3038);color:#fff;box-shadow:0 28px 65px -42px rgba(7,55,64,.7)}
+    .feature-demo:before{content:"";position:absolute;right:-85px;top:-110px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(20,145,160,.22),transparent 68%);pointer-events:none}
+    .feature-demo-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--dark-line)}
+    .feature-demo-label{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.13em;color:#A7DDE1}
+    .feature-demo-status{display:inline-flex;align-items:center;gap:7px;font:500 9px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.6)}
+    .feature-demo-status i{width:6px;height:6px;border-radius:50%;background:#7BD3B5;box-shadow:0 0 10px rgba(123,211,181,.6)}
+    .voice-command{position:relative;margin-top:18px;padding:17px;border:1px solid rgba(132,211,218,.2);border-radius:14px;background:rgba(8,127,145,.11)}
+    .voice-command-label{font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#91D5DB}
+    .voice-command blockquote{margin:10px 0 0;font:500 19px/1.35 'Fraunces',serif;color:#F4FFFF;letter-spacing:-.015em}
+    .voice-wave{height:49px;display:flex;align-items:center;justify-content:center;gap:5px;margin:17px 0 15px}
+    .voice-wave span{display:block;width:4px;height:var(--bar,15px);border-radius:99px;background:linear-gradient(180deg,#A4E4E8,#278F9A);opacity:.86}
+    .voice-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+    .voice-flow-item{padding:10px 9px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:rgba(255,255,255,.045)}
+    .voice-flow-item strong{display:block;font-size:10px;color:#F1FAFA}
+    .voice-flow-item span{display:block;margin-top:5px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.48)}
+    .feature-preview-note{position:relative;margin:12px 2px 0;text-align:right;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.42);letter-spacing:.04em}
+    .xray-file{position:relative;margin-top:17px;display:grid;grid-template-columns:145px minmax(0,1fr);gap:13px;align-items:stretch}
+    .xray-file-side{padding:13px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.045)}
+    .xray-file-kicker{font:500 8px 'IBM Plex Mono',monospace;color:#91D5DB;letter-spacing:.09em}
+    .xray-file-title{font-size:12px;font-weight:800;margin-top:8px}
+    .xray-file-sub{font-size:9px;line-height:1.55;color:rgba(255,255,255,.5);margin-top:5px}
+    .xray-file-line{height:1px;background:rgba(255,255,255,.12);margin:13px 0 10px}
+    .xray-file-tag{display:inline-block;border:1px solid rgba(132,211,218,.24);border-radius:99px;padding:5px 7px;font:500 8px 'IBM Plex Mono',monospace;color:#B9E8EA}
+    .xray-screen{min-width:0;padding:11px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:#0A1218}
+    .xray-screen-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.55);letter-spacing:.06em}
+    .xray-image{position:relative;min-height:145px;display:flex;align-items:center;justify-content:center;gap:4px;overflow:hidden;border:1px solid rgba(186,226,231,.16);border-radius:8px;background:radial-gradient(ellipse at 50% 48%,rgba(190,225,229,.19),transparent 58%),linear-gradient(135deg,#202C32,#0D171D)}
+    .xray-image:before{content:"";position:absolute;inset:12px 7%;border:1px solid rgba(209,238,240,.13);border-radius:50%;transform:scaleY(.72)}
+    .xray-tooth{position:relative;z-index:1;width:17px;height:39px;border:1px solid rgba(226,246,247,.64);border-radius:7px 7px 8px 8px;background:linear-gradient(180deg,rgba(224,246,247,.16),rgba(224,246,247,.025));box-shadow:0 0 13px rgba(186,226,231,.1);transform:rotate(var(--tilt,0deg))}
+    .xray-tooth:nth-child(2n){height:46px;transform:translateY(-3px) rotate(var(--tilt,0deg))}
+    .xray-tooth:nth-child(3n){height:34px;transform:translateY(3px) rotate(var(--tilt,0deg))}
+    .xray-tooth:after{content:"";position:absolute;left:4px;right:4px;bottom:-12px;height:15px;border-left:1px solid rgba(226,246,247,.55);border-right:1px solid rgba(226,246,247,.55);border-radius:0 0 4px 4px}
+    .xray-image-label{position:absolute;left:9px;bottom:8px;font:500 7px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.42);letter-spacing:.06em}
+    .xray-screen-foot{display:flex;justify-content:space-between;gap:8px;padding-top:9px;font:500 8px 'IBM Plex Mono',monospace;color:rgba(255,255,255,.46)}
     .demo-section{background:var(--ink);color:#fff;position:relative;overflow:hidden}
     .demo-section:before{content:"";position:absolute;width:580px;height:580px;right:-190px;top:-240px;border-radius:50%;background:radial-gradient(circle,rgba(8,127,145,.32),transparent 68%);pointer-events:none}
     .demo-grid{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:75px;align-items:center}
@@ -275,6 +374,8 @@
       .product-explorer{grid-template-columns:1fr}
       .product-tabs{display:grid;grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}
       .product-content{grid-template-columns:1fr 1fr}
+      .signature-intro{grid-template-columns:1fr;gap:18px}
+      .signature-feature-row{gap:38px;grid-template-columns:.9fr 1.1fr;padding:42px 0}
       .demo-grid{grid-template-columns:1fr;gap:30px}
       .demo-grid .section-heading{max-width:700px}
       .people-grid{grid-template-columns:1fr;gap:38px}
@@ -296,6 +397,16 @@
       .hero-actions .button{flex:1;min-width:0;padding-inline:11px;font-size:11px;min-height:49px;gap:6px}
       .hero-note{font-size:11px}
       .journey-board{padding:18px;border-radius:19px}
+      .journey-explorer{padding:21px 19px 18px}
+      .journey-board-title{font-size:21px}
+      .journey-stage{grid-template-columns:minmax(0,1fr) 95px;gap:10px;min-height:190px}
+      .journey-stage h3{font-size:22px}
+      .journey-stage p{font-size:10px}
+      .journey-stage-orbit{width:70px;height:70px;box-shadow:0 0 0 8px rgba(8,127,145,.055),0 0 0 16px rgba(8,127,145,.035)}
+      .journey-stage-orbit span{font-size:19px}
+      .journey-stage-note{font-size:8px}
+      .journey-tab-label{font-size:9px}
+      .journey-explorer-foot>span{font-size:8px}
       .journey-step{grid-template-columns:32px minmax(0,1fr);gap:10px;padding:14px 0}
       .journey-list:before{left:15px}
       .step-index{width:31px;height:31px}
@@ -318,6 +429,20 @@
       .tab-label{font-size:11px}
       .tab-small{font-size:9px}
       .product-content{grid-template-columns:1fr;padding:24px 18px;gap:25px}
+      .signature-feature-row,.signature-feature-row.reverse{grid-template-columns:1fr;gap:23px;padding:34px 0}
+      .signature-feature-row.reverse .feature-copy,.signature-feature-row.reverse .feature-visual{order:initial}
+      .feature-copy h3{font-size:34px}
+      .feature-demo{padding:17px}
+      .xray-file{grid-template-columns:112px minmax(0,1fr);gap:8px}
+      .xray-file-side{padding:10px}
+      .xray-image{min-height:128px;gap:3px}
+      .xray-tooth{width:13px;height:34px}
+      .xray-tooth:nth-child(2n){height:39px}
+      .xray-tooth:nth-child(3n){height:29px}
+      .voice-command blockquote{font-size:17px}
+      .voice-flow{gap:5px}
+      .voice-flow-item{padding:9px 7px}
+      .voice-flow-item strong{font-size:9px}
       .product-copy h3{font-size:34px}
       .product-copy p{font-size:13px}
       .preview-body{padding:17px}
@@ -361,6 +486,7 @@
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
         <a href="#workflow">How it works</a>
         <a href="#product">Platform</a>
+        <a href="#key-features">Key features</a>
         <a href="#demo">Watch demo</a>
         <a href="#team">For your team</a>
       </nav>
@@ -392,39 +518,54 @@
 
         <div class="hero-visual reveal" aria-label="Illustration of a connected patient workflow">
           <div class="orbit"></div>
-          <div class="journey-board">
-            <div class="board-head">
+          <div class="journey-board journey-explorer" aria-label="Interactive CrownOS patient workflow">
+            <div class="journey-explorer-head">
               <div>
-                <div class="board-title">The patient journey</div>
-                <div class="board-kicker">One connected workflow</div>
+                <div class="journey-board-eyebrow">WORKFLOW EXPLORER</div>
+                <div class="journey-board-title">One visit. Four connected steps.</div>
               </div>
-              <div class="board-mark" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5h16v13H4zM8 3v5M16 3v5M4 10h16M8 14h3M8 17h7"/></svg>
+              <div class="journey-counter" aria-live="polite"><strong id="journey-current">01</strong><span>/ 04</span></div>
+            </div>
+
+            <div class="journey-track-wrap">
+              <div class="journey-track" role="tablist" aria-label="Patient journey stages">
+                <span class="journey-track-line" aria-hidden="true"></span>
+                <span class="journey-track-progress" id="journey-track-progress" aria-hidden="true"></span>
+                <button class="journey-tab is-active" type="button" role="tab" id="journey-tab-1" aria-selected="true" aria-controls="journey-stage" tabindex="0" data-stage="0">
+                  <span class="journey-node">01</span><span class="journey-tab-label">Appointment</span>
+                </button>
+                <button class="journey-tab" type="button" role="tab" id="journey-tab-2" aria-selected="false" aria-controls="journey-stage" tabindex="-1" data-stage="1">
+                  <span class="journey-node">02</span><span class="journey-tab-label">Patient file</span>
+                </button>
+                <button class="journey-tab" type="button" role="tab" id="journey-tab-3" aria-selected="false" aria-controls="journey-stage" tabindex="-1" data-stage="2">
+                  <span class="journey-node">03</span><span class="journey-tab-label">Treatment</span>
+                </button>
+                <button class="journey-tab" type="button" role="tab" id="journey-tab-4" aria-selected="false" aria-controls="journey-stage" tabindex="-1" data-stage="3">
+                  <span class="journey-node">04</span><span class="journey-tab-label">Follow-up</span>
+                </button>
+              </div>
+              <div class="journey-hint">SELECT A STEP TO EXPLORE <span aria-hidden="true">↗</span></div>
+            </div>
+
+            <div class="journey-stage" id="journey-stage" role="tabpanel" aria-labelledby="journey-tab-1" aria-live="polite">
+              <div class="journey-stage-copy">
+                <div class="journey-stage-kicker" id="journey-stage-kicker">STEP 01 / APPOINTMENT</div>
+                <h3 id="journey-stage-title">A booking becomes a clear next action.</h3>
+                <p id="journey-stage-description">Bring booking details, schedule and confirmation status together, so the team knows what is coming next.</p>
+                <div class="journey-tags" id="journey-stage-tags">
+                  <span>Booking request</span><span>Confirmation</span><span>Schedule</span>
+                </div>
+              </div>
+              <div class="journey-stage-visual" aria-hidden="true">
+                <div class="journey-stage-orbit"><span id="journey-orbit-number">01</span><i></i></div>
+                <div class="journey-stage-note" id="journey-stage-note">The visit is on the team's radar.</div>
               </div>
             </div>
-            <div class="journey-list">
-              <div class="journey-step">
-                <span class="step-index">01</span>
-                <div><div class="step-name">Appointment</div><div class="step-desc">Booking, schedule and confirmation</div></div>
-                <span class="step-state">ORGANISE</span>
-              </div>
-              <div class="journey-step">
-                <span class="step-index">02</span>
-                <div><div class="step-name">Patient record</div><div class="step-desc">Details, visit history and clinical context</div></div>
-                <span class="step-state">RECORD</span>
-              </div>
-              <div class="journey-step">
-                <span class="step-index">03</span>
-                <div><div class="step-name">Treatment &amp; billing</div><div class="step-desc">Plans, invoices and payment status</div></div>
-                <span class="step-state">TRACK</span>
-              </div>
-              <div class="journey-step">
-                <span class="step-index">04</span>
-                <div><div class="step-name">Communication</div><div class="step-desc">Reminders and the next follow-up</div></div>
-                <span class="step-state">FOLLOW THROUGH</span>
-              </div>
+
+            <div class="journey-explorer-foot">
+              <span>Illustrative workflow · no patient data</span>
+              <button class="journey-next" id="journey-next" type="button">Next step <span aria-hidden="true">→</span></button>
             </div>
-            <div class="board-foot"><span>Illustrative product workflow</span><strong>From first booking to follow-up ↗</strong></div>
           </div>
           <div class="float-note"><strong>Less admin between visits.</strong>More continuity for your team.</div>
         </div>
@@ -570,6 +711,91 @@
                 <div class="preview-row"><div><div class="preview-main">Patient re-engagement</div><div class="preview-sub">Reach out to patients who need a check-in</div></div><span class="preview-pill">FOLLOW UP</span></div>
               </div>
               <div class="workflow-note">Illustrative workflow preview — not a live patient record.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section signature-section" id="key-features">
+      <div class="wrap">
+        <div class="signature-intro reveal">
+          <div class="section-heading">
+            <div class="eyebrow">Two workflows worth seeing</div>
+            <h2 class="display">Less typing. Imaging right beside the patient.</h2>
+          </div>
+          <p>Some clinic tasks should take fewer steps. CrownOS brings voice-enabled record updates and dental imaging into the same patient workflow.</p>
+        </div>
+
+        <div class="signature-feature-row">
+          <div class="feature-copy reveal">
+            <div class="feature-kicker">01 / Voice-enabled records</div>
+            <h3>Speak to create and update patient records.</h3>
+            <p>Use the CrownOS voice assistant to add information to patient records without stopping to type every detail manually.</p>
+            <div class="feature-points">
+              <div class="feature-point">Create patient records using voice input.</div>
+              <div class="feature-point">Add or update information hands-free.</div>
+              <div class="feature-point">Keep the record workflow moving while you work.</div>
+            </div>
+          </div>
+          <div class="feature-visual reveal">
+            <div class="feature-demo">
+              <div class="feature-demo-head">
+                <span class="feature-demo-label">CROWNOS / VOICE ASSISTANT</span>
+                <span class="feature-demo-status"><i></i> VOICE INPUT</span>
+              </div>
+              <div class="voice-command">
+                <div class="voice-command-label">EXAMPLE SPOKEN INSTRUCTION</div>
+                <blockquote>“Create a patient record and add today's visit details.”</blockquote>
+              </div>
+              <div class="voice-wave" aria-hidden="true">
+                <span style="--bar:10px"></span><span style="--bar:19px"></span><span style="--bar:28px"></span><span style="--bar:15px"></span><span style="--bar:36px"></span><span style="--bar:23px"></span><span style="--bar:42px"></span><span style="--bar:26px"></span><span style="--bar:15px"></span><span style="--bar:34px"></span><span style="--bar:20px"></span><span style="--bar:40px"></span><span style="--bar:17px"></span><span style="--bar:30px"></span><span style="--bar:12px"></span><span style="--bar:23px"></span><span style="--bar:35px"></span><span style="--bar:16px"></span><span style="--bar:27px"></span>
+              </div>
+              <div class="voice-flow">
+                <div class="voice-flow-item"><strong>Speak</strong><span>Voice input</span></div>
+                <div class="voice-flow-item"><strong>Update</strong><span>Patient details</span></div>
+                <div class="voice-flow-item"><strong>Save</strong><span>Patient record</span></div>
+              </div>
+              <div class="feature-preview-note">Illustrative feature view — not a live recording.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="signature-feature-row reverse">
+          <div class="feature-copy reveal">
+            <div class="feature-kicker">02 / Dental X-ray workflow</div>
+            <h3>Open dental X-rays alongside the patient record.</h3>
+            <p>Access a patient's dental imaging from within CrownOS, with the images kept close to the clinical history and visit information.</p>
+            <div class="feature-points">
+              <div class="feature-point">Find imaging in the context of the patient file.</div>
+              <div class="feature-point">Open X-rays without searching through separate folders.</div>
+              <div class="feature-point">Keep imaging and patient information together.</div>
+            </div>
+          </div>
+          <div class="feature-visual reveal">
+            <div class="feature-demo">
+              <div class="feature-demo-head">
+                <span class="feature-demo-label">CROWNOS / PATIENT FILE</span>
+                <span class="feature-demo-status"><i></i> IMAGING</span>
+              </div>
+              <div class="xray-file">
+                <div class="xray-file-side">
+                  <div class="xray-file-kicker">PATIENT RECORD</div>
+                  <div class="xray-file-title">Clinical file</div>
+                  <div class="xray-file-sub">Visit history<br>Clinical notes<br>Dental imaging</div>
+                  <div class="xray-file-line"></div>
+                  <span class="xray-file-tag">X-RAY OPEN</span>
+                </div>
+                <div class="xray-screen">
+                  <div class="xray-screen-head"><span>DENTAL IMAGING</span><span>VIEW</span></div>
+                  <div class="xray-image" role="img" aria-label="Illustrative dental X-ray viewer graphic">
+                    <span class="xray-tooth" style="--tilt:-8deg"></span><span class="xray-tooth" style="--tilt:-5deg"></span><span class="xray-tooth" style="--tilt:-2deg"></span><span class="xray-tooth"></span><span class="xray-tooth" style="--tilt:2deg"></span><span class="xray-tooth" style="--tilt:5deg"></span><span class="xray-tooth" style="--tilt:8deg"></span>
+                    <span class="xray-image-label">ILLUSTRATIVE IMAGING VIEW</span>
+                  </div>
+                  <div class="xray-screen-foot"><span>Patient imaging</span><span>Open in record ↗</span></div>
+                </div>
+              </div>
+              <div class="feature-preview-note">Illustrative feature view — not an actual patient image.</div>
             </div>
           </div>
         </div>
@@ -746,6 +972,69 @@
       }
       document.addEventListener('keydown',function(event){
         if(event.key === 'Escape' && dialog && dialog.open) closeDemo();
+      });
+
+      const journeyTabs = Array.from(document.querySelectorAll('.journey-tab'));
+      const journeyCurrent = document.getElementById('journey-current');
+      const journeyProgress = document.getElementById('journey-track-progress');
+      const journeyPanel = document.getElementById('journey-stage');
+      const journeyTitle = document.getElementById('journey-stage-title');
+      const journeyDescription = document.getElementById('journey-stage-description');
+      const journeyKicker = document.getElementById('journey-stage-kicker');
+      const journeyTags = document.getElementById('journey-stage-tags');
+      const journeyOrbitNumber = document.getElementById('journey-orbit-number');
+      const journeyStageNote = document.getElementById('journey-stage-note');
+      const journeyNext = document.getElementById('journey-next');
+      const journeyStages = [
+        {name:'APPOINTMENT',title:'A booking becomes a clear next action.',description:'Bring booking details, schedule and confirmation status together, so the team knows what is coming next.',tags:['Booking request','Confirmation','Schedule'],note:"The visit is on the team's radar."},
+        {name:'PATIENT RECORD',title:'The right context arrives with the patient.',description:'Keep patient details, visit history and clinical information close to the appointment — including access to relevant dental imaging.',tags:['Patient profile','Visit history','Dental X-rays'],note:'The patient story stays in context.'},
+        {name:'TREATMENT & BILLING',title:'Make the plan and payment status easier to follow.',description:'Keep proposed treatment, invoices and paid or pending amounts connected to the same patient journey.',tags:['Treatment plan','Invoices','Payment status'],note:'The next action is easier to see.'},
+        {name:'COMMUNICATION',title:'Keep the conversation moving after the visit.',description:'Bring appointment confirmations, reminders and follow-up activity into the team's everyday workflow.',tags:['Reminders','WhatsApp','Follow-ups'],note:'The next touchpoint has a place.'}
+      ];
+      let activeJourneyStage = 0;
+      function selectJourneyStage(index,moveFocus){
+        if(!journeyTabs.length || !journeyStages[index]) return;
+        activeJourneyStage = index;
+        const stage = journeyStages[index];
+        journeyTabs.forEach(function(tab,i){
+          const active = i === index;
+          tab.classList.toggle('is-active',active);
+          tab.classList.toggle('is-complete',i < index);
+          tab.setAttribute('aria-selected',String(active));
+          tab.tabIndex = active ? 0 : -1;
+          if(active && moveFocus) tab.focus();
+        });
+        if(journeyCurrent) journeyCurrent.textContent = String(index + 1).padStart(2,'0');
+        if(journeyProgress) journeyProgress.style.setProperty('--journey-progress',String(index / 3));
+        if(journeyPanel) journeyPanel.setAttribute('aria-labelledby','journey-tab-' + (index + 1));
+        if(journeyKicker) journeyKicker.textContent = 'STEP ' + String(index + 1).padStart(2,'0') + ' / ' + stage.name;
+        if(journeyTitle) journeyTitle.textContent = stage.title;
+        if(journeyDescription) journeyDescription.textContent = stage.description;
+        if(journeyTags) journeyTags.innerHTML = stage.tags.map(function(tag){return '<span>' + tag + '</span>';}).join('');
+        if(journeyOrbitNumber) journeyOrbitNumber.textContent = String(index + 1).padStart(2,'0');
+        if(journeyStageNote) journeyStageNote.textContent = stage.note;
+        if(journeyPanel){
+          journeyPanel.style.animation = 'none';
+          void journeyPanel.offsetWidth;
+          journeyPanel.style.animation = '';
+        }
+        if(journeyNext) journeyNext.innerHTML = index === journeyStages.length - 1 ? 'Start again <span aria-hidden="true">↺</span>' : 'Next step <span aria-hidden="true">→</span>';
+      }
+      journeyTabs.forEach(function(tab,index){
+        tab.addEventListener('click',function(){selectJourneyStage(index,false);});
+        tab.addEventListener('keydown',function(event){
+          let next = index;
+          if(event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % journeyTabs.length;
+          else if(event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = (index - 1 + journeyTabs.length) % journeyTabs.length;
+          else if(event.key === 'Home') next = 0;
+          else if(event.key === 'End') next = journeyTabs.length - 1;
+          else return;
+          event.preventDefault();
+          selectJourneyStage(next,true);
+        });
+      });
+      if(journeyNext) journeyNext.addEventListener('click',function(){
+        selectJourneyStage((activeJourneyStage + 1) % journeyStages.length,false);
       });
 
       const revealItems = document.querySelectorAll('.reveal');

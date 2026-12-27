@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
-# Ensure Google can see your logo/images
 User-agent: Googlebot-Image
 Allow: /
+
+Sitemap: https://crownosdental.github.io/CrownOs/sitemap.xml
