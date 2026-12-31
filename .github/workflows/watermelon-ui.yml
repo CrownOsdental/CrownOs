@@ -1,0 +1,63 @@
+name: Build Watermelon UI island
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "watermelon-island/**"
+      - ".github/workflows/watermelon-ui.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watermelon-ui-main
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out CrownOS
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: watermelon-island/package-lock.json
+
+      - name: Install React island dependencies
+        working-directory: watermelon-island
+        run: npm install --no-audit --no-fund
+
+      - name: Install the official Watermelon UI component
+        working-directory: watermelon-island
+        run: npx --yes shadcn@latest add https://registry.watermelon.sh/r/continuous-tabs.json --yes
+
+      - name: Build the production React and Tailwind bundle
+        working-directory: watermelon-island
+        run: npm run build
+
+      - name: Verify built assets
+        run: |
+          test -s watermelon-runtime/watermelon-island.js
+          test -s watermelon-runtime/watermelon-island.css
+          echo "Watermelon UI production bundle is present."
+
+      - name: Commit generated assets and installed component source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add watermelon-island/package.json watermelon-island/package-lock.json watermelon-island/src/components/ui/continuous-tabs.tsx watermelon-runtime/
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+          else
+            git commit -m "Build and publish Watermelon UI island"
+            git push origin HEAD:main
+          fi
