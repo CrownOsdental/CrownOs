@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { createRoot } from "react-dom/client";
 import { MotionConfig, motion, useReducedMotion } from "motion/react";
-import { ContinuousTabs } from "@/components/ui/continuous-tabs";
+import { ContinuousTabs } from "@/components/watermelon/continuous-tabs";
 import "./styles.css";
 
 const WORKFLOW_TABS = [
