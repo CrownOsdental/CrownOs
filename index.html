@@ -414,18 +414,18 @@
     .feature-guide:hover .feature-guide-link span,.feature-guide:focus-visible .feature-guide-link span{transform:translate(3px,-3px)}
 
     /* Distinctive clinical workflow section: editorial layout, not a generic card grid. */
-    .clinical-section{position:relative;overflow:hidden;background:#101B22;color:#F7F7F2}
+    .clinical-section{position:relative;overflow:hidden;background:var(--paper);color:var(--ink)}
     .clinical-section:before{content:"";position:absolute;inset:-35% -10% auto auto;width:min(760px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(8,127,145,.19),transparent 68%);pointer-events:none}
     .clinical-grid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(430px,1.1fr);gap:clamp(44px,7vw,92px);align-items:center}
-    .clinical-copy .eyebrow{color:#8BD5DC}
-    .clinical-copy h2{font-size:clamp(38px,4.5vw,58px);line-height:1.04;margin:20px 0 18px;color:#fff;text-wrap:balance}
-    .clinical-copy>p{max-width:520px;margin:0;color:rgba(242,247,245,.68);font-size:14px;line-height:1.85}
-    .clinical-points{margin-top:30px;border-top:1px solid rgba(255,255,255,.15)}
-    .clinical-point{display:grid;grid-template-columns:38px minmax(0,1fr);gap:15px;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.15)}
-    .clinical-index{padding-top:2px;color:#84D1D8;font:500 11px 'IBM Plex Mono',monospace}
-    .clinical-point h3{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:-.015em;color:#F8FAF8}
-    .clinical-point p{margin:0;color:rgba(242,247,245,.61);font-size:12px;line-height:1.7}
-    .clinical-link{display:inline-flex;align-items:center;gap:10px;margin-top:25px;color:#A6E5E8;font-size:12px;font-weight:800}
+    .clinical-copy .eyebrow{color:var(--teal-deep)}
+    .clinical-copy h2{font-size:clamp(38px,4.5vw,58px);line-height:1.04;margin:20px 0 18px;color:var(--ink);text-wrap:balance}
+    .clinical-copy>p{max-width:520px;margin:0;color:var(--muted);font-size:14px;line-height:1.85}
+    .clinical-points{margin-top:30px;border-top:1px solid var(--line)}
+    .clinical-point{display:grid;grid-template-columns:38px minmax(0,1fr);gap:15px;padding:19px 0;border-bottom:1px solid var(--line)}
+    .clinical-index{padding-top:2px;color:var(--teal);font:500 11px 'IBM Plex Mono',monospace}
+    .clinical-point h3{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:-.015em;color:var(--ink)}
+    .clinical-point p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+    .clinical-link{display:inline-flex;align-items:center;gap:10px;margin-top:25px;color:var(--teal-deep);font-size:12px;font-weight:800}
     .clinical-link span{transition:transform .2s var(--ease)}
     .clinical-link:hover span{transform:translate(3px,-3px)}
     .clinical-console{overflow:hidden;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:linear-gradient(145deg,#1B2C35,#14232B 70%,#10232A);box-shadow:0 35px 90px -50px rgba(0,0,0,.9),0 15px 45px -35px rgba(8,127,145,.55)}
