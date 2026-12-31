@@ -407,6 +407,17 @@
     .feature-guide:hover .feature-guide-link{color:var(--teal)}
     .feature-guide:hover .feature-guide-link span,.feature-guide:focus-visible .feature-guide-link span{transform:translate(3px,-3px)}
   </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.3.1",
+    "react/jsx-runtime": "https://esm.sh/react@19.3.1/jsx-runtime",
+    "react-dom": "https://esm.sh/react-dom@19.3.1?external=react",
+    "react-dom/client": "https://esm.sh/react-dom@19.3.1/client?external=react",
+    "motion/react": "https://esm.sh/motion@15.1.0/react?external=react"
+  }
+}
+</script>
 </head>
 <body>
   <header class="site-header">
@@ -435,7 +446,7 @@
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
           <div class="eyebrow">Dental clinic management software · Built around daily clinic work</div>
-          <h1 class="display">Dental clinic management software that keeps every patient journey <em>moving.</em></h1>
+          <h1 class="display" id="hero-title" aria-label="Dental clinic management software that keeps every patient journey moving.">Dental clinic management software that keeps every patient journey <em>moving.</em></h1>
           <p class="hero-lead">Bring appointments, patient records, treatment plans, billing and follow-ups into one connected workspace built around the daily work of Indian dental clinics.</p>
           <div class="hero-actions">
             <button class="button button-primary js-play-demo" type="button">Watch the demo <span class="arrow">▶</span></button>
@@ -888,5 +899,6 @@
       }
     })();
   </script>
+<script type="module" src="motion-island.js"></script>
 </body>
 </html>
