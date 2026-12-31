@@ -504,15 +504,15 @@
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
           <div class="eyebrow">The operating system for modern dental clinics</div>
-          <h1 class="display" id="hero-title" aria-label="One connected workspace for the entire dental patient journey.">One connected workspace for the entire dental patient <em>journey.</em></h1>
-          <p class="hero-lead">Run appointments, patient records, treatment plans, billing and follow-ups in one dental-first workspace—with voice-assisted updates and dental imaging kept close to the patient record.</p>
+          <h1 class="display" id="hero-title" aria-label="Every patient journey, connected from booking to follow-up.">Every patient journey, connected from booking to <em>follow-up.</em></h1>
+          <p class="hero-lead">Connect appointments, digital patient records, treatment plans, billing and follow-ups—with voice-assisted updates and dental imaging kept close to the patient file.</p>
           <div class="hero-actions">
             <button class="button button-primary js-play-demo" type="button">Watch the demo <span class="arrow">▶</span></button>
             <a class="button button-secondary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20CrownOS%20homepage%20and%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
           </div>
           <div class="hero-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
-            Shaped around real dental-clinic workflows.
+            Built and refined through real dental-clinic use.
           </div>
         </div>
 
@@ -993,6 +993,34 @@
         });
       });
 
+      // The animated Watermelon tabs are real buttons too: preserve the same
+      // arrow-key navigation as the static fallback tablist.
+      const watermelonRoot = document.getElementById('watermelon-tabs-root');
+      if(watermelonRoot && 'MutationObserver' in window){
+        const wiredWatermelonTabs = new WeakSet();
+        const wireWatermelonTabs = function(){
+          const buttons = watermelonRoot.querySelectorAll('nav button');
+          buttons.forEach(function(button,index){
+            if(wiredWatermelonTabs.has(button)) return;
+            wiredWatermelonTabs.add(button);
+            button.addEventListener('keydown',function(event){
+              let next = index;
+              if(event.key === 'ArrowRight') next = (index + 1) % buttons.length;
+              else if(event.key === 'ArrowLeft') next = (index - 1 + buttons.length) % buttons.length;
+              else if(event.key === 'Home') next = 0;
+              else if(event.key === 'End') next = buttons.length - 1;
+              else return;
+              event.preventDefault();
+              const target = buttons[next];
+              if(target){target.focus();target.click();}
+            });
+          });
+        };
+        const watermelonObserver = new MutationObserver(wireWatermelonTabs);
+        watermelonObserver.observe(watermelonRoot,{childList:true,subtree:true});
+        wireWatermelonTabs();
+      }
+
       const dialog = document.getElementById('video-dialog');
       const frame = document.getElementById('dialog-frame');
       const closeButton = document.getElementById('dialog-close');
@@ -1031,6 +1059,7 @@
       }
       document.addEventListener('keydown',function(event){
         if(event.key === 'Escape' && dialog && dialog.open) closeDemo();
+        if(event.key === 'Escape' && nav && nav.classList.contains('is-open')) setMenuOpen(false);
       });
 
       const revealItems = document.querySelectorAll('.reveal');
