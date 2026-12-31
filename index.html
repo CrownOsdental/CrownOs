@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -150,8 +151,11 @@
     .product-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:42px}
     .product-head .section-heading{max-width:700px}
     .product-head .section-heading h2{margin-bottom:0}
-    .product-explorer{display:grid;grid-template-columns:290px minmax(0,1fr);border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--white);box-shadow:var(--shadow)}
-    .product-tabs{padding:18px;background:#F0EEE6;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+    .product-explorer{display:grid;grid-template-columns:1fr;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--white);box-shadow:var(--shadow)}
+    .product-tabs{padding:18px 22px;background:#F0EEE6;border:0;border-bottom:1px solid var(--line);display:block;min-width:0}
+    .product-tab-fallback{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+    .product-tab-fallback .product-tab{flex:1;min-width:0;justify-content:center}
+    html[data-watermelon-ready="true"] .product-tab-fallback{display:none}
     .product-tab{border:1px solid transparent;background:transparent;text-align:left;border-radius:14px;padding:17px 15px;cursor:pointer;display:flex;gap:13px;align-items:flex-start;transition:background .2s ease,border-color .2s ease,transform .2s var(--ease)}
     .product-tab:hover{background:rgba(255,255,255,.68)}
     .product-tab[aria-selected="true"]{background:var(--white);border-color:rgba(8,127,145,.28);box-shadow:0 9px 24px -22px rgba(8,127,145,.6)}
@@ -315,7 +319,8 @@
       .feature-guides-grid{grid-template-columns:1fr;gap:0}
       .feature-guide{padding:22px 0}
       .product-explorer{grid-template-columns:1fr}
-      .product-tabs{display:grid;grid-template-columns:repeat(2,1fr);border-right:0;border-bottom:1px solid var(--line)}
+      .product-tabs{display:block;padding:14px 16px;border-right:0;border-bottom:1px solid var(--line)}
+      .product-tab-fallback{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
       .product-content{grid-template-columns:1fr 1fr}
       .demo-grid{grid-template-columns:1fr;gap:30px}
       .demo-grid .section-heading{max-width:700px}
@@ -357,7 +362,8 @@
       .friction-item h3{font-size:14px}
       .friction-item p{font-size:12px}
       .friction-close{font-size:21px}
-      .product-tabs{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:5px}
+      .product-tabs{padding:12px}
+      .product-tab-fallback{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
       .product-tab{padding:13px 10px;gap:8px}
       .tab-label{font-size:11px}
       .tab-small{font-size:9px}
@@ -549,19 +555,22 @@
         </div>
 
         <div class="product-explorer reveal">
-          <div class="product-tabs" role="tablist" aria-label="Explore CrownOS workflows">
-            <button class="product-tab" id="tab-appointments" role="tab" aria-selected="true" aria-controls="panel-appointments" tabindex="0" data-tab="appointments">
-              <span class="tab-number">01</span><span><span class="tab-label">Appointments</span><span class="tab-small">Bookings and confirmations</span></span>
-            </button>
-            <button class="product-tab" id="tab-records" role="tab" aria-selected="false" aria-controls="panel-records" tabindex="-1" data-tab="records">
-              <span class="tab-number">02</span><span><span class="tab-label">Patient records</span><span class="tab-small">History and clinical context</span></span>
-            </button>
-            <button class="product-tab" id="tab-billing" role="tab" aria-selected="false" aria-controls="panel-billing" tabindex="-1" data-tab="billing">
-              <span class="tab-number">03</span><span><span class="tab-label">Treatment &amp; billing</span><span class="tab-small">Plans, invoices and payments</span></span>
-            </button>
-            <button class="product-tab" id="tab-followups" role="tab" aria-selected="false" aria-controls="panel-followups" tabindex="-1" data-tab="followups">
-              <span class="tab-number">04</span><span><span class="tab-label">Communication</span><span class="tab-small">Reminders and follow-through</span></span>
-            </button>
+          <div class="product-tabs">
+            <div id="watermelon-tabs-root"></div>
+            <div class="product-tab-fallback" role="tablist" aria-label="Explore CrownOS workflows">
+              <button class="product-tab" id="tab-appointments" role="tab" aria-selected="true" aria-controls="panel-appointments" tabindex="0" data-tab="appointments">
+                <span class="tab-number">01</span><span><span class="tab-label">Appointments</span><span class="tab-small">Bookings and confirmations</span></span>
+              </button>
+              <button class="product-tab" id="tab-records" role="tab" aria-selected="false" aria-controls="panel-records" tabindex="-1" data-tab="records">
+                <span class="tab-number">02</span><span><span class="tab-label">Patient records</span><span class="tab-small">History and clinical context</span></span>
+              </button>
+              <button class="product-tab" id="tab-billing" role="tab" aria-selected="false" aria-controls="panel-billing" tabindex="-1" data-tab="billing">
+                <span class="tab-number">03</span><span><span class="tab-label">Treatment &amp; billing</span><span class="tab-small">Plans, invoices and payments</span></span>
+              </button>
+              <button class="product-tab" id="tab-followups" role="tab" aria-selected="false" aria-controls="panel-followups" tabindex="-1" data-tab="followups">
+                <span class="tab-number">04</span><span><span class="tab-label">Communication</span><span class="tab-small">Reminders and follow-through</span></span>
+              </button>
+            </div>
           </div>
 
           <div class="product-content">
@@ -899,7 +908,7 @@
       }
     })();
   </script>
-<script type="module" src="motion-island.js"></script>
 <script type="module" src="anime-island.js"></script>
+<script type="module" src="watermelon-runtime/watermelon-island.js"></script>
 </body>
 </html>
