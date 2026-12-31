@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f6f4ee;
+  --color-foreground: #101820;
+  --color-card: #fffefa;
+  --color-border: #dad7cd;
+  --color-muted-foreground: #58636b;
+  --color-ring: #087f91;
+}
+
+.crown-hero-word {
+  display: inline-block;
+  margin-right: 0.22em;
+  will-change: transform, opacity, filter;
+}
+
+.crown-hero-word-accent {
+  color: var(--teal);
+  font-style: italic;
+  margin-right: 0;
+}
+
+#watermelon-tabs-root,
+.watermelon-tabs-shell {
+  width: 100%;
+  min-width: 0;
+}
+
+.watermelon-tabs-shell nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 5px;
+  width: 100%;
+  overflow-x: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  scrollbar-width: thin;
+}
+
+.watermelon-tabs-shell nav button {
+  position: relative;
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 17px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: transparent;
+  color: #58636b;
+  font: 700 12px/1.2 "Plus Jakarta Sans", sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.watermelon-tabs-shell nav button > div {
+  border-radius: 10px;
+  background: #101820 !important;
+}
+
+.watermelon-tabs-shell nav button > span {
+  position: relative;
+  z-index: 1;
+}
+
+.watermelon-tabs-shell nav button:focus-visible {
+  outline: 2px solid #087f91;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .watermelon-tabs-shell nav {
+    gap: 3px;
+    padding-bottom: 3px;
+  }
+
+  .watermelon-tabs-shell nav button {
+    min-height: 42px;
+    padding-inline: 13px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crown-hero-word {
+    will-change: auto;
+  }
+}
