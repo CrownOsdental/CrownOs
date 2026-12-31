@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f4ee">
-  <meta name="description" content="Dental clinic management software for appointments, patient records, treatment plans, billing and follow-ups. Explore CrownOS for your clinic.">
-  <title>Dental Clinic Management Software India | CrownOS</title>
+  <meta name="description" content="CrownOS connects dental appointments, patient records, treatment plans, billing and follow-ups, with voice-assisted updates and dental imaging in one clinic workspace.">
+  <title>Dental Clinic Operating System | CrownOS India</title>
   <link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
   <link rel="icon" type="image/png" sizes="512x512" href="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="icon" type="image/x-icon" href="https://crownosdental.github.io/CrownOs/favicon.ico">
@@ -15,13 +15,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CrownOS">
   <meta property="og:title" content="Dental Clinic Management Software India | CrownOS">
-  <meta property="og:description" content="Manage dental appointments, patient records, treatment plans, billing and follow-ups in one connected workspace.">
+  <meta property="og:description" content="A connected dental clinic workspace for appointments, patient records, treatment plans, billing, voice-assisted updates and imaging.">
   <meta property="og:url" content="https://crownosdental.github.io/CrownOs/">
   <meta property="og:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <meta property="og:image:alt" content="CrownOS dental clinic software">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Dental Clinic Management Software India | CrownOS">
-  <meta name="twitter:description" content="Manage dental appointments, patient records, treatment plans, billing and follow-ups in one connected workspace.">
+  <meta name="twitter:description" content="A connected dental clinic workspace for appointments, patient records, treatment plans, billing, voice-assisted updates and imaging.">
   <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -412,6 +412,57 @@
     .feature-guide-link span{display:inline-block;transition:transform .22s var(--ease)}
     .feature-guide:hover .feature-guide-link{color:var(--teal)}
     .feature-guide:hover .feature-guide-link span,.feature-guide:focus-visible .feature-guide-link span{transform:translate(3px,-3px)}
+
+    /* Distinctive clinical workflow section: editorial layout, not a generic card grid. */
+    .clinical-section{position:relative;overflow:hidden;background:#101B22;color:#F7F7F2}
+    .clinical-section:before{content:"";position:absolute;inset:-35% -10% auto auto;width:min(760px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(8,127,145,.19),transparent 68%);pointer-events:none}
+    .clinical-grid{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(430px,1.1fr);gap:clamp(44px,7vw,92px);align-items:center}
+    .clinical-copy .eyebrow{color:#8BD5DC}
+    .clinical-copy h2{font-size:clamp(38px,4.5vw,58px);line-height:1.04;margin:20px 0 18px;color:#fff;text-wrap:balance}
+    .clinical-copy>p{max-width:520px;margin:0;color:rgba(242,247,245,.68);font-size:14px;line-height:1.85}
+    .clinical-points{margin-top:30px;border-top:1px solid rgba(255,255,255,.15)}
+    .clinical-point{display:grid;grid-template-columns:38px minmax(0,1fr);gap:15px;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+    .clinical-index{padding-top:2px;color:#84D1D8;font:500 11px 'IBM Plex Mono',monospace}
+    .clinical-point h3{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:-.015em;color:#F8FAF8}
+    .clinical-point p{margin:0;color:rgba(242,247,245,.61);font-size:12px;line-height:1.7}
+    .clinical-link{display:inline-flex;align-items:center;gap:10px;margin-top:25px;color:#A6E5E8;font-size:12px;font-weight:800}
+    .clinical-link span{transition:transform .2s var(--ease)}
+    .clinical-link:hover span{transform:translate(3px,-3px)}
+    .clinical-console{overflow:hidden;border:1px solid rgba(255,255,255,.13);border-radius:22px;background:linear-gradient(145deg,#1B2C35,#14232B 70%,#10232A);box-shadow:0 35px 90px -50px rgba(0,0,0,.9),0 15px 45px -35px rgba(8,127,145,.55)}
+    .clinical-console-head{min-height:54px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .clinical-console-brand{display:flex;align-items:center;gap:9px;color:#F3F8F6;font:600 10px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+    .clinical-console-brand i{width:7px;height:7px;border-radius:50%;background:#59C4B0;box-shadow:0 0 0 4px rgba(89,196,176,.1)}
+    .clinical-console-brand span{color:rgba(255,255,255,.43);font-weight:400}
+    .clinical-console-tag,.clinical-overline,.clinical-module-label,.clinical-module-foot{font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.09em}
+    .clinical-console-tag{color:#9DB0B5}
+    .clinical-console-body{padding:23px}
+    .clinical-record-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+    .clinical-record-heading>div{display:grid;gap:6px}
+    .clinical-overline{color:#7EC8D0}
+    .clinical-record-heading strong{font-size:17px;letter-spacing:-.025em;color:#F7FAF8}
+    .clinical-record-status{border:1px solid rgba(89,196,176,.24);border-radius:99px;padding:6px 9px;color:#8ED7C8;background:rgba(89,196,176,.08);font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+    .clinical-module-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .clinical-module{min-width:0;padding:17px 15px 14px;border:1px solid rgba(255,255,255,.1);border-radius:15px;background:rgba(255,255,255,.035)}
+    .clinical-module-top{display:flex;align-items:center;gap:8px;min-height:30px;margin-bottom:17px}
+    .clinical-module-icon{width:29px;height:29px;flex:none;display:grid;place-items:center;border:1px solid rgba(126,200,208,.24);border-radius:9px;background:rgba(8,127,145,.13);color:#9ADDE1}
+    .clinical-module-icon svg{width:16px;height:16px}
+    .clinical-module-label{color:#9BB5B9;font-size:8px}
+    .clinical-module>strong{display:block;color:#F5F8F6;font-size:13px;line-height:1.4}
+    .clinical-module>p{min-height:34px;margin:6px 0 14px;color:rgba(239,246,243,.56);font-size:10px;line-height:1.6}
+    .voice-wave{height:52px;display:flex;align-items:center;gap:4px;padding:0 10px;border:1px solid rgba(126,200,208,.12);border-radius:9px;background:rgba(8,127,145,.08)}
+    .voice-wave i{display:block;width:4px;height:var(--bar,18px);border-radius:8px;background:linear-gradient(180deg,#91D9DE,#3C8992);opacity:.9}
+    .voice-wave i:nth-child(3n){--bar:29px}.voice-wave i:nth-child(4n){--bar:11px}.voice-wave i:nth-child(5n){--bar:36px}.voice-wave i:nth-child(7n){--bar:23px}.voice-wave i:nth-child(2n){--bar:14px}
+    .clinical-module-foot{display:block;margin-top:14px;color:#719198;font-size:8px}
+    .imaging-preview{height:52px;position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(126,200,208,.13);border-radius:9px;background:radial-gradient(ellipse at 50% 40%,rgba(106,164,173,.27),transparent 72%),linear-gradient(135deg,#152B34,#0D1B22)}
+    .imaging-preview:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:14px 14px}
+    .imaging-preview svg{position:relative;width:88%;height:75%;color:#9CCDD0;filter:drop-shadow(0 0 5px rgba(156,205,208,.18))}
+    .imaging-crosshair{position:absolute;width:1px;height:100%;left:50%;background:rgba(255,255,255,.09)}
+    .imaging-preview-label{position:absolute;right:7px;bottom:5px;color:rgba(227,244,242,.5);font:500 7px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+    .clinical-console-foot{display:flex;justify-content:space-between;gap:10px;margin-top:17px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);color:rgba(233,244,241,.48);font:500 8px 'IBM Plex Mono',monospace;letter-spacing:.035em}
+    @media(max-width:980px){.clinical-grid{grid-template-columns:1fr;gap:38px}.clinical-copy{max-width:720px}.clinical-visual{width:min(100%,680px);margin-inline:auto}}
+    @media(max-width:560px){.clinical-section{padding-block:70px}.clinical-copy h2{font-size:clamp(36px,10vw,46px)}.clinical-copy>p{font-size:13px}.clinical-console-head{padding:0 13px;min-height:48px}.clinical-console-brand{font-size:8px;gap:6px}.clinical-console-tag{font-size:7px}.clinical-console-body{padding:15px}.clinical-record-heading strong{font-size:15px}.clinical-module-grid{grid-template-columns:1fr;gap:9px}.clinical-module{padding:14px}.clinical-module-top{margin-bottom:11px}.clinical-module>p{min-height:0;margin-bottom:10px}.clinical-console-foot{font-size:7px;line-height:1.5}.clinical-point{grid-template-columns:30px 1fr;gap:10px}}
+    @media(prefers-reduced-motion:reduce){.clinical-link span{transition:none}}
+
   </style>
 <script type="importmap">
 {
@@ -435,6 +486,7 @@
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
         <a href="#workflow">How it works</a>
         <a href="#product">Platform</a>
+        <a href="#clinical-workflows">Clinical tools</a>
         <a href="#demo">Watch demo</a>
         <a href="#team">For your team</a>
       </nav>
@@ -451,16 +503,16 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow">Dental clinic management software · Built around daily clinic work</div>
-          <h1 class="display" id="hero-title" aria-label="Dental clinic management software that keeps every patient journey moving.">Dental clinic management software that keeps every patient journey <em>moving.</em></h1>
-          <p class="hero-lead">Bring appointments, patient records, treatment plans, billing and follow-ups into one connected workspace built around the daily work of Indian dental clinics.</p>
+          <div class="eyebrow">The operating system for modern dental clinics</div>
+          <h1 class="display" id="hero-title" aria-label="One connected workspace for the entire dental patient journey.">One connected workspace for the entire dental patient <em>journey.</em></h1>
+          <p class="hero-lead">Run appointments, patient records, treatment plans, billing and follow-ups in one dental-first workspace—with voice-assisted updates and dental imaging kept close to the patient record.</p>
           <div class="hero-actions">
             <button class="button button-primary js-play-demo" type="button">Watch the demo <span class="arrow">▶</span></button>
             <a class="button button-secondary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20found%20you%20through%20the%20CrownOS%20homepage%20and%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
           </div>
           <div class="hero-note">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
-            One connected workspace for the people behind every visit.
+            Shaped around real dental-clinic workflows.
           </div>
         </div>
 
@@ -484,7 +536,7 @@
               </div>
               <div class="journey-step">
                 <span class="step-index">02</span>
-                <div><div class="step-name">Patient record</div><div class="step-desc">Details, visit history and clinical context</div></div>
+                <div><div class="step-name">Patient record</div><div class="step-desc">History, voice updates and imaging</div></div>
                 <span class="step-state">RECORD</span>
               </div>
               <div class="journey-step">
@@ -510,8 +562,8 @@
         <div class="cap-item reveal"><span class="cap-dot"></span>Appointments</div>
         <div class="cap-item reveal"><span class="cap-dot"></span>Patient records</div>
         <div class="cap-item reveal"><span class="cap-dot"></span>Treatment &amp; billing</div>
-        <div class="cap-item reveal"><span class="cap-dot"></span>Communication</div>
-        <div class="cap-item reveal"><span class="cap-dot"></span>Follow-ups</div>
+        <div class="cap-item reveal"><span class="cap-dot"></span>Voice &amp; imaging</div>
+        <div class="cap-item reveal"><span class="cap-dot"></span>Communication &amp; follow-ups</div>
       </div>
     </div>
 
@@ -588,10 +640,11 @@
               <div class="product-panel" id="panel-records" role="tabpanel" aria-labelledby="tab-records" hidden>
                 <div class="eyebrow">02 / Patient records</div>
                 <h3>Keep the patient's story close to the visit.</h3>
-                <p>Patient details and digital clinical records stay in context. Relevant dental imaging can be accessed alongside the patient record instead of feeling like a separate task.</p>
+                <p>Patient details and digital clinical records stay in context. The inbuilt voice assistant helps the team record or update information, while dental imaging remains accessible alongside the patient file.</p>
                 <div class="product-points">
                   <div class="product-point"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Patient profiles and visit history</div>
                   <div class="product-point"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Digital clinical information</div>
+                  <div class="product-point"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Voice-assisted record updates</div>
                   <div class="product-point"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>Dental imaging access in patient context</div>
                 </div>
               </div>
@@ -680,6 +733,86 @@
       </div>
     </section>
 
+    <section class="section clinical-section" id="clinical-workflows" aria-labelledby="clinical-title">
+      <div class="wrap clinical-grid">
+        <div class="clinical-copy reveal">
+          <div class="eyebrow">Clinical workflows, connected</div>
+          <h2 class="display" id="clinical-title">Keep clinical context close to the patient.</h2>
+          <p>CrownOS goes beyond front-desk administration. Voice-assisted updates and dental imaging sit alongside the patient workflow, so the team spends less time moving between disconnected tasks.</p>
+          <div class="clinical-points">
+            <div class="clinical-point">
+              <span class="clinical-index">01</span>
+              <div>
+                <h3>Voice-assisted record updates</h3>
+                <p>Use the inbuilt assistant to record or update patient information without navigating every field manually.</p>
+              </div>
+            </div>
+            <div class="clinical-point">
+              <span class="clinical-index">02</span>
+              <div>
+                <h3>Dental imaging in patient context</h3>
+                <p>Open relevant dental images alongside the patient record instead of treating imaging as a separate destination.</p>
+              </div>
+            </div>
+          </div>
+          <a class="clinical-link" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20would%20like%20to%20see%20the%20voice%20and%20dental%20imaging%20workflows.">See these workflows in a walkthrough <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="clinical-visual reveal" aria-label="Illustrative CrownOS patient workspace showing voice-assisted updates and dental imaging">
+          <div class="clinical-console">
+            <div class="clinical-console-head">
+              <span class="clinical-console-brand"><i></i>CROWNOS <span>/ PATIENT WORKSPACE</span></span>
+              <span class="clinical-console-tag">ILLUSTRATIVE VIEW</span>
+            </div>
+            <div class="clinical-console-body">
+              <div class="clinical-record-heading">
+                <div>
+                  <span class="clinical-overline">PATIENT CONTEXT</span>
+                  <strong>Clinical workspace</strong>
+                </div>
+                <span class="clinical-record-status">CONNECTED</span>
+              </div>
+              <div class="clinical-module-grid">
+                <div class="clinical-module voice-module">
+                  <div class="clinical-module-top">
+                    <span class="clinical-module-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-4 0h8"/></svg>
+                    </span>
+                    <span class="clinical-module-label">VOICE ASSISTANT</span>
+                  </div>
+                  <strong>Record an update</strong>
+                  <p>Voice-assisted patient information entry</p>
+                  <div class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  <span class="clinical-module-foot">INBUILT ASSISTANT</span>
+                </div>
+                <div class="clinical-module imaging-module">
+                  <div class="clinical-module-top">
+                    <span class="clinical-module-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9" r="1.5"/><path d="m5 17 5-5 3 3 2-2 4 4"/></svg>
+                    </span>
+                    <span class="clinical-module-label">DENTAL IMAGING</span>
+                  </div>
+                  <div class="imaging-preview" aria-hidden="true">
+                    <span class="imaging-crosshair"></span>
+                    <svg viewBox="0 0 220 76" fill="none">
+                      <path d="M12 40C31 12 55 8 80 19C97 26 105 28 110 28C115 28 123 26 140 19C165 8 189 12 208 40" stroke="currentColor" stroke-width="1.5" opacity=".9"/>
+                      <path d="M18 42C34 54 51 59 68 55C84 51 95 43 110 43C125 43 136 51 152 55C169 59 186 54 202 42" stroke="currentColor" stroke-width="1.2" opacity=".7"/>
+                      <path d="M41 24 45 48M61 18 65 53M82 21 86 49M104 28 105 47M116 28 115 47M138 21 134 49M159 18 155 53M179 24 175 48" stroke="currentColor" stroke-width="1" opacity=".65"/>
+                    </svg>
+                    <span class="imaging-preview-label">IMAGE PREVIEW</span>
+                  </div>
+                  <strong>Open with the patient file</strong>
+                  <p>Dental images accessible in patient context</p>
+                  <span class="clinical-module-foot">PATIENT RECORD</span>
+                </div>
+              </div>
+              <div class="clinical-console-foot"><span>Connected patient workflow</span><span>Conceptual interface · no patient data</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section demo-section" id="demo">
       <div class="wrap demo-grid">
         <div class="section-heading reveal">
@@ -735,6 +868,14 @@
           <details>
             <summary>Does CrownOS include patient communication?</summary>
             <p>CrownOS includes communication workflows for appointment confirmations, reminders, WhatsApp interactions and patient follow-ups.</p>
+          </details>
+          <details>
+            <summary>Can the team use voice to update patient information?</summary>
+            <p>CrownOS includes an inbuilt voice assistant designed to help the team record or update patient information through voice.</p>
+          </details>
+          <details>
+            <summary>Can dental imaging be accessed with patient records?</summary>
+            <p>Yes. The dental imaging workflow keeps relevant images accessible alongside the patient record.</p>
           </details>
           <details>
             <summary>Can the team manage billing and treatment plans together?</summary>
