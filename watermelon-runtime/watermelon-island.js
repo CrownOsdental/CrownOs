@@ -37532,19 +37532,21 @@ const O2 = l6, u6 = [
   { id: "billing", label: "Treatment & billing" },
   { id: "followups", label: "Communication" }
 ], s6 = [
-  "Every",
+  "Dental",
+  "clinic",
+  "management",
+  "software",
+  "that",
+  "keeps",
+  "every",
   "patient",
-  "journey,",
-  "connected",
-  "from",
-  "booking",
-  "to",
-  "follow-up."
+  "journey",
+  "moving."
 ];
 function r6() {
   const r = i6();
-  return /* @__PURE__ */ ul.jsx(ew, { reducedMotion: "user", children: /* @__PURE__ */ ul.jsx("span", { "aria-label": "Every patient journey, connected from booking to follow-up.", children: s6.map((f, y) => {
-    const m = f === "follow-up.";
+  return /* @__PURE__ */ ul.jsx(ew, { reducedMotion: "user", children: /* @__PURE__ */ ul.jsx("span", { "aria-label": "Dental clinic management software that keeps every patient journey moving.", children: s6.map((f, y) => {
+    const m = f === "moving.";
     return /* @__PURE__ */ ul.jsx(
       O2.span,
       {
