@@ -1,51 +1,77 @@
-// CrownOS React island: Motion Primitives Text Effect pattern.
-// Kept isolated so the rest of the public site remains static HTML/CSS/JS.
+// CrownOS React island: a focused Motion Primitives Text Effect pattern.
+// The rest of the public website remains static HTML/CSS/JS.
 
 import React from "react";
 import { createRoot } from "react-dom/client";
 import { motion } from "motion/react";
 
 const heading = document.getElementById("hero-title");
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// The original HTML heading remains visible as a no-JavaScript / CDN-failure fallback.
-if (heading && !prefersReducedMotion) {
+// Preserve the HTML heading for reduced-motion users and browsers with no JS/CDN access.
+if (heading && !reduceMotion && "IntersectionObserver" in window) {
   const headingText =
     "Dental clinic management software that keeps every patient journey moving.";
-  const segments = headingText.split(/(\s+)/);
+
+  const segments = headingText.split(/(\\s+)/);
+  const animatedSegments = [];
   let wordIndex = 0;
 
-  const animatedSegments = segments.map((segment, index) => {
-    if (!segment || /^\s+$/.test(segment)) return segment;
+  segments.forEach((segment, index) => {
+    if (!segment) return;
 
-    const isAccent = segment === "moving.";
-    const delay = Math.min(wordIndex++ * 0.045, 0.7);
+    if (/^\\s+$/.test(segment)) {
+      animatedSegments.push(segment);
+      return;
+    }
 
-    return React.createElement(
-      motion.span,
-      {
-        key: `word-${index}`,
-        "aria-hidden": "true",
-        initial: { opacity: 0, y: 14, filter: "blur(7px)" },
-        animate: { opacity: 1, y: 0, filter: "blur(0px)" },
-        transition: {
-          duration: 0.46,
-          delay,
-          ease: [0.2, 0.72, 0.2, 1]
+    const accent = segment === "moving.";
+    const delay = Math.min(wordIndex++ * 0.075, 0.9);
+
+    animatedSegments.push(
+      React.createElement(
+        motion.span,
+        {
+          key: `word-${index}`,
+          "aria-hidden": "true",
+          initial: { opacity: 0, y: 28, filter: "blur(10px)" },
+          animate: { opacity: 1, y: 0, filter: "blur(0px)" },
+          transition: {
+            duration: 0.72,
+            delay,
+            ease: [0.2, 0.72, 0.2, 1]
+          },
+          style: {
+            display: "inline-block",
+            whiteSpace: "pre",
+            color: accent ? "var(--teal)" : "inherit",
+            willChange: "transform, opacity, filter"
+          }
         },
-        style: {
-          display: "inline-block",
-          whiteSpace: "pre",
-          color: isAccent ? "var(--teal)" : "inherit"
-        }
-      },
-      segment
+        segment
+      )
     );
   });
 
-  function HeroTextEffect() {
-    return React.createElement(React.Fragment, null, ...animatedSegments);
-  }
+  const root = createRoot(heading);
+  let hasAnimated = false;
 
-  createRoot(heading).render(React.createElement(HeroTextEffect));
+  const observer = new IntersectionObserver((entries) => {
+    const entry = entries[0];
+    if (!entry?.isIntersecting || hasAnimated) return;
+
+    hasAnimated = true;
+    observer.disconnect();
+
+    // Start only when the hero is in view, so the motion is not over before it is seen.
+    root.render(
+      React.createElement(
+        "span",
+        { className: "motion-primitives-text-effect" },
+        ...animatedSegments
+      )
+    );
+  }, { threshold: 0.35 });
+
+  observer.observe(heading);
 }
