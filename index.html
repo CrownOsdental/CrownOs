@@ -470,6 +470,36 @@
       .footer-links{gap:13px}
       .footer-links a{font-size:10px}
     }
+
+    /* Functional interaction feedback — restrained, fast and accessible. */
+    .menu-icon{width:18px;height:14px;display:inline-flex;flex-direction:column;justify-content:space-between}
+    .menu-icon i{display:block;width:100%;height:1.8px;border-radius:2px;background:currentColor;transition:transform .18s var(--ease),opacity .18s ease}
+    .menu-toggle.is-open .menu-icon i:first-child{transform:translateY(6px) rotate(45deg)}
+    .menu-toggle.is-open .menu-icon i:nth-child(2){opacity:0;transform:scaleX(.35)}
+    .menu-toggle.is-open .menu-icon i:last-child{transform:translateY(-6px) rotate(-45deg)}
+    .product-panel:not([hidden]),.preview-body:not([hidden]){animation:panelFeedback .2s var(--ease) both}
+    @keyframes panelFeedback{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+    .preview-check{display:inline-flex;align-items:center;gap:8px;min-height:31px;padding:5px 9px;border:1px solid #D4DCD8;border-radius:999px;background:#F2F5F1;color:#536169;font:600 9px 'IBM Plex Mono',monospace;white-space:nowrap;cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease}
+    .preview-check-box{width:15px;height:15px;flex:none;display:grid;place-items:center;border:1px solid #AAB7B3;border-radius:4px;background:#fff;transition:background .18s ease,border-color .18s ease}
+    .preview-check-box:after{content:"";width:4px;height:7px;border:solid #fff;border-width:0 1.7px 1.7px 0;transform:translateY(-1px) rotate(45deg) scale(.45);opacity:0;transition:transform .18s var(--ease),opacity .14s ease}
+    .preview-check[aria-checked="true"]{background:#E4F1EF;border-color:#93C5BE;color:#17675F}
+    .preview-check[aria-checked="true"] .preview-check-box{background:var(--teal);border-color:var(--teal)}
+    .preview-check[aria-checked="true"] .preview-check-box:after{opacity:1;transform:translateY(-1px) rotate(45deg) scale(1)}
+    .preview-check:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+    #site-toast{position:fixed;z-index:120;left:50%;bottom:24px;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);padding:12px 16px;border:1px solid rgba(255,255,255,.12);border-radius:12px;background:#14242B;color:#F7FBFA;box-shadow:0 14px 38px rgba(5,25,30,.24);font-size:12px;font-weight:700;opacity:0;visibility:hidden;transform:translate(-50%,12px);transition:opacity .18s ease,transform .18s var(--ease),visibility .18s}
+    #site-toast:before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:#80D0C3;box-shadow:0 0 0 4px rgba(128,208,195,.12)}
+    #site-toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0)}
+    .dialog-frame{position:relative;display:grid;place-items:center;overflow:hidden}
+    .dialog-frame iframe{position:absolute;inset:0;opacity:0;transition:opacity .2s ease}
+    .dialog-frame.is-loaded iframe{opacity:1}
+    .demo-loading{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;gap:13px;padding:22px;background:#0D171C;color:rgba(255,255,255,.72);font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;transition:opacity .2s ease,visibility .2s}
+    .dialog-frame.is-loaded .demo-loading{opacity:0;visibility:hidden}
+    .demo-loading-preview{width:min(58vw,520px);aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:flex-end;gap:11px;padding:18px;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:linear-gradient(140deg,#1B3038,#111D23);overflow:hidden}
+    .demo-skeleton-line{height:7px;width:34%;border-radius:99px;background:linear-gradient(90deg,rgba(255,255,255,.06),rgba(255,255,255,.18),rgba(255,255,255,.06));background-size:200% 100%;animation:skeletonSweep 1.25s ease-in-out infinite}
+    .demo-skeleton-line.wide{width:68%}
+    .demo-skeleton-line.short{width:22%}
+    @keyframes skeletonSweep{to{background-position:-200% 0}}
+    @media(max-width:560px){#site-toast{bottom:16px;font-size:11px}.demo-loading-preview{width:min(76vw,520px)}}
     @media(prefers-reduced-motion:reduce){
       *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
       .js .reveal{opacity:1;transform:none}
@@ -493,7 +523,7 @@
       <div class="nav-actions">
         <a class="button button-primary" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%27d%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span class="arrow">↗</span></a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
         </button>
       </div>
     </div>
@@ -689,7 +719,7 @@
               <div class="preview-body" id="preview-appointments">
                 <div class="preview-caption">Appointment desk / example view</div>
                 <div class="preview-row"><div><div class="preview-main">Booking request</div><div class="preview-sub">New appointment details received</div></div><span class="preview-pill">REVIEW</span></div>
-                <div class="preview-row"><div><div class="preview-main">Confirmation</div><div class="preview-sub">Patient response and booking status</div></div><span class="preview-pill neutral">STATUS</span></div>
+                <div class="preview-row"><div><div class="preview-main">Confirmation</div><div class="preview-sub">Patient response and booking status</div></div><button class="preview-check" id="sample-confirmation" type="button" role="checkbox" aria-checked="false" aria-label="Mark sample confirmation as complete"><span class="preview-check-box" aria-hidden="true"></span><span id="sample-confirmation-label">Mark complete</span></button></div>
                 <div class="preview-row"><div><div class="preview-main">Next appointment</div><div class="preview-sub">Schedule and reminder activity</div></div><span class="preview-pill">SCHEDULED</span></div>
               </div>
               <div class="preview-body" id="preview-records" hidden>
@@ -710,7 +740,7 @@
                 <div class="preview-row"><div><div class="preview-main">Treatment follow-up</div><div class="preview-sub">Next patient touchpoint</div></div><span class="preview-pill neutral">DUE</span></div>
                 <div class="preview-row"><div><div class="preview-main">Patient re-engagement</div><div class="preview-sub">Reach out to patients who need a check-in</div></div><span class="preview-pill">FOLLOW UP</span></div>
               </div>
-              <div class="workflow-note">Illustrative workflow preview — not a live patient record.</div>
+              <div class="workflow-note">Interactive sample only — no patient data is saved.</div>
             </div>
           </div>
         </div>
@@ -901,23 +931,47 @@
     </div>
     <div class="dialog-frame" id="dialog-frame"></div>
   </dialog>
+  <div id="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
   <script>
     (function(){
+      const toastNode = document.getElementById('site-toast');
+      let toastTimer;
+      function showToast(message){
+        if(!toastNode) return;
+        toastNode.textContent = message;
+        toastNode.classList.add('is-visible');
+        window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(function(){toastNode.classList.remove('is-visible');},2800);
+      }
+
       const menuButton = document.getElementById('menu-toggle');
       const nav = document.getElementById('site-nav');
+      function setMenuOpen(open){
+        if(!menuButton || !nav) return;
+        nav.classList.toggle('is-open',open);
+        menuButton.classList.toggle('is-open',open);
+        menuButton.setAttribute('aria-expanded',String(open));
+        menuButton.setAttribute('aria-label',open ? 'Close navigation' : 'Open navigation');
+      }
       if(menuButton && nav){
         menuButton.addEventListener('click',function(){
-          const open = nav.classList.toggle('is-open');
-          menuButton.setAttribute('aria-expanded',String(open));
-          menuButton.setAttribute('aria-label',open ? 'Close navigation' : 'Open navigation');
+          setMenuOpen(!nav.classList.contains('is-open'));
         });
         nav.querySelectorAll('a').forEach(function(link){
-          link.addEventListener('click',function(){
-            nav.classList.remove('is-open');
-            menuButton.setAttribute('aria-expanded','false');
-            menuButton.setAttribute('aria-label','Open navigation');
-          });
+          link.addEventListener('click',function(){setMenuOpen(false);});
+        });
+      }
+
+      const sampleConfirmation = document.getElementById('sample-confirmation');
+      const sampleConfirmationLabel = document.getElementById('sample-confirmation-label');
+      if(sampleConfirmation){
+        sampleConfirmation.addEventListener('click',function(){
+          const checked = sampleConfirmation.getAttribute('aria-checked') !== 'true';
+          sampleConfirmation.setAttribute('aria-checked',String(checked));
+          sampleConfirmation.setAttribute('aria-label',checked ? 'Reset sample confirmation' : 'Mark sample confirmation as complete');
+          if(sampleConfirmationLabel) sampleConfirmationLabel.textContent = checked ? 'Sample confirmed' : 'Mark complete';
+          showToast(checked ? 'Sample confirmation marked complete' : 'Sample confirmation reset');
         });
       }
 
@@ -951,14 +1005,28 @@
       const dialog = document.getElementById('video-dialog');
       const frame = document.getElementById('dialog-frame');
       const closeButton = document.getElementById('dialog-close');
+      const dialogTitle = dialog ? dialog.querySelector('.dialog-title') : null;
       function openDemo(){
         if(!dialog || !frame) return;
-        frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="CrownOS product demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+        frame.classList.remove('is-loaded');
+        frame.innerHTML = '<div class="demo-loading" role="status"><div class="demo-loading-preview" aria-hidden="true"><span class="demo-skeleton-line short"></span><span class="demo-skeleton-line wide"></span><span class="demo-skeleton-line"></span></div><span>Loading product demo</span></div><iframe src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="CrownOS product demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+        const player = frame.querySelector('iframe');
+        if(player){
+          player.addEventListener('load',function(){
+            frame.classList.add('is-loaded');
+            if(dialogTitle) dialogTitle.textContent = 'CrownOS / Product demo';
+          },{once:true});
+        }
+        if(dialogTitle) dialogTitle.textContent = 'CrownOS / Loading product demo';
         if(typeof dialog.showModal === 'function') dialog.showModal();
         else dialog.setAttribute('open','');
       }
       function closeDemo(){
-        if(frame) frame.innerHTML = '';
+        if(frame){
+          frame.innerHTML = '';
+          frame.classList.remove('is-loaded');
+        }
+        if(dialogTitle) dialogTitle.textContent = 'CrownOS / Product demo';
         if(dialog && dialog.open && typeof dialog.close === 'function') dialog.close();
         else if(dialog) dialog.removeAttribute('open');
       }
@@ -968,7 +1036,7 @@
         dialog.addEventListener('click',function(event){
           if(event.target === dialog) closeDemo();
         });
-        dialog.addEventListener('close',function(){if(frame) frame.innerHTML='';});
+        dialog.addEventListener('close',function(){if(frame){frame.innerHTML='';frame.classList.remove('is-loaded');} if(dialogTitle) dialogTitle.textContent='CrownOS / Product demo';});
       }
       document.addEventListener('keydown',function(event){
         if(event.key === 'Escape' && dialog && dialog.open) closeDemo();
@@ -1034,7 +1102,9 @@
         });
       });
       if(journeyNext) journeyNext.addEventListener('click',function(){
-        selectJourneyStage((activeJourneyStage + 1) % journeyStages.length,false);
+        const nextStage = (activeJourneyStage + 1) % journeyStages.length;
+        selectJourneyStage(nextStage,false);
+        if(nextStage === 0) showToast('Patient journey overview restarted');
       });
 
       const revealItems = document.querySelectorAll('.reveal');
