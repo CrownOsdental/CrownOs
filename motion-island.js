@@ -13,14 +13,15 @@ if (heading && !reduceMotion && "IntersectionObserver" in window) {
   const headingText =
     "Dental clinic management software that keeps every patient journey moving.";
 
-  const segments = headingText.split(/(\\s+)/);
+  // Keep whitespace segments so the animated words retain natural spacing.
+  const segments = headingText.split(/(\s+)/);
   const animatedSegments = [];
   let wordIndex = 0;
 
   segments.forEach((segment, index) => {
     if (!segment) return;
 
-    if (/^\\s+$/.test(segment)) {
+    if (/^\s+$/.test(segment)) {
       animatedSegments.push(segment);
       return;
     }
@@ -32,7 +33,7 @@ if (heading && !reduceMotion && "IntersectionObserver" in window) {
       React.createElement(
         motion.span,
         {
-          key: `word-${index}`,
+          key: \`word-\${index}\`,
           "aria-hidden": "true",
           initial: { opacity: 0, y: 28, filter: "blur(10px)" },
           animate: { opacity: 1, y: 0, filter: "blur(0px)" },
