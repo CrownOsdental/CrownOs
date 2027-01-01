@@ -212,3 +212,209 @@
 }
 
 /* Trigger clean production rebuild for the light CrownOS workspace theme. */
+
+
+/* Soft light finish — shared with the full CrownOS homepage. */
+:root {
+  font-family: "Nunito Sans", sans-serif;
+  color: #40554b;
+}
+.workspace-frame {
+  border: 1px solid #e8eee9;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 20px 58px rgba(51, 83, 65, .065), 0 2px 8px rgba(51,83,65,.025);
+}
+.workspace-window-bar {
+  background: #f8faf8;
+  border-color: #edf2ee;
+  border-radius: 19px 19px 0 0;
+}
+.workspace-window-dots i { background: #d5dfd8; }
+.workspace-window-dots i:first-child { background: #dfc8ad; }
+.workspace-window-dots i:nth-child(2) { background: #c3d2b8; }
+.workspace-location {
+  border-color: #e9efeb;
+  border-radius: 8px;
+  background: #fff;
+  color: #9ba79f;
+}
+.workspace-window-state { color: #8b9990; }
+.workspace-window-state i { background: #76aa9a; box-shadow: none; }
+.workspace-main-head { border-color: #edf2ee; }
+.workspace-brand { color: #4a6053; font-family: "Nunito Sans", sans-serif; font-weight: 800; }
+.workspace-brand-mark {
+  border-radius: 7px;
+  background: #e5f1eb;
+  color: #4d8f89;
+}
+.workspace-brand small,.workspace-main-caption { color: #9aa69e; }
+.workspace-control-row {
+  border-color: #edf2ee;
+  background: #f8faf8;
+  gap: 22px;
+}
+.workspace-current-title span { color: #9aa69e; }
+.workspace-current-title b {
+  color: #52685b;
+  font: 700 15px "Nunito Sans", sans-serif;
+}
+.workspace-tabs nav {
+  border: 1px solid #e7eee9;
+  border-radius: 11px;
+  background: #fff;
+  padding: 4px;
+  box-shadow: none;
+}
+.workspace-tabs nav button {
+  border-radius: 8px;
+  color: #86948b;
+  font: 650 11px "Nunito Sans", sans-serif;
+}
+.workspace-tabs nav button > div {
+  border-radius: 8px !important;
+  background: #eaf4ef !important;
+  box-shadow: none !important;
+}
+.workspace-tabs nav button[aria-selected="true"] { color: #3f766d !important; }
+.workspace-tabs nav button[aria-selected="false"]:hover { color: #4d8f89; }
+.workspace-panel-holder { background: #f8faf8; }
+.workspace-panel {
+  border: 1px solid #edf2ee;
+  border-radius: 15px;
+  background: #fff;
+  padding: 24px 26px 49px;
+}
+.workspace-panel-heading h3 {
+  color: #52675b;
+  font: 750 23px "Nunito Sans", sans-serif;
+  letter-spacing: -.045em;
+}
+.workspace-panel-heading p { color: #8a978f; font: 400 12px "Nunito Sans", sans-serif; }
+.workspace-overline { color: #96a49b; }
+.workspace-status {
+  border-radius: 999px;
+  background: #f2f8f4;
+  border-color: #e1eee5;
+  color: #6f9b7c;
+  font: 650 7px "Nunito Sans", sans-serif;
+  letter-spacing: .03em;
+}
+.workspace-status.amber { background: #fbf7ef; border-color: #f0e8d9; color: #a88a5d; }
+.workspace-status.blue { background: #f0f7f7; border-color: #deebea; color: #649b9b; }
+.workspace-metrics { gap: 10px; }
+.workspace-metrics>div {
+  border: 1px solid #edf2ee;
+  border-radius: 11px;
+  background: #fafcfb;
+  padding: 14px;
+}
+.workspace-metrics span,.workspace-metrics small {
+  color: #91a097;
+  font: 500 9px "Nunito Sans", sans-serif;
+}
+.workspace-metrics b {
+  color: #52675b;
+  font: 750 24px "Nunito Sans", sans-serif;
+}
+.workspace-table {
+  border: 1px solid #edf2ee;
+  border-radius: 11px;
+  overflow: hidden;
+}
+.workspace-table-head {
+  background: #f8faf8;
+  border-color: #edf2ee;
+  color: #9ba79f;
+  font: 600 7px "IBM Plex Mono", monospace;
+}
+.workspace-table-row { border-color: #f1f4f2; }
+.workspace-table-row time { color: #62978b; }
+.workspace-patient-cell b {
+  color: #617269;
+  font: 650 10px "Nunito Sans", sans-serif;
+}
+.workspace-monogram {
+  width: 25px;height:25px;
+  background: #edf5f0;
+  color: #6b9483;
+  font: 650 8px "Nunito Sans", sans-serif;
+}
+.workspace-monogram.rk { background: #f7f3eb; color: #a18c67; }
+.workspace-monogram.ms { background: #eef5f4; color: #6b9994; }
+.workspace-monogram.pd { background: #f4f0f5; color: #9a83a0; }
+.workspace-visit { color: #89968e; font: 500 9px "Nunito Sans", sans-serif; }
+.workspace-panel-foot {
+  color: #a0aba4;
+  font: 600 7px "IBM Plex Mono", monospace;
+}
+.patient-profile {
+  border: 1px solid #edf2ee;
+  border-radius: 12px;
+  background: #fafcfb;
+}
+.patient-avatar {
+  border-radius: 10px;
+  background: #e9f3ed;
+  color: #5e978a;
+  font: 750 13px "Nunito Sans", sans-serif;
+}
+.patient-profile-copy b {
+  color: #596e62;
+  font: 700 13px "Nunito Sans", sans-serif;
+}
+.patient-profile-copy span { color: #96a198; font: 400 10px "Nunito Sans", sans-serif; }
+.patient-profile-id span,.patient-profile-id b { color: #96a39a; }
+.patient-detail-card {
+  border: 1px solid #edf2ee;
+  border-radius: 11px;
+  background: #fbfcfb;
+}
+.patient-detail-card>b { color: #5f7468; font: 700 13px "Nunito Sans", sans-serif; }
+.patient-detail-card>p,.patient-detail-card>small { color: #91a097; font: 400 9px "Nunito Sans", sans-serif; }
+.patient-detail-line { border-radius: 999px; background: #eaf1ec; }
+.patient-detail-line i { border-radius: 999px; background: #8bb9a1; }
+.patient-note-lines i { border-radius: 999px; background: #e9efeb; }
+.billing-items,.billing-summary {
+  border: 1px solid #edf2ee;
+  border-radius: 11px;
+  background: #fbfcfb;
+}
+.billing-table-head { color: #9aa69e; }
+.billing-item { border-color: #edf2ee; }
+.billing-item b { color: #62766a; font: 650 10px "Nunito Sans", sans-serif; }
+.billing-item small { color: #9aa69e; font: 400 8px "Nunito Sans", sans-serif; }
+.billing-summary>b { color: #52685b; font: 750 28px "Nunito Sans", sans-serif; }
+.billing-progress { height: 6px; border-radius: 99px; background: #eaf1ec; overflow:hidden; }
+.billing-progress i { border-radius: 99px; background: #78aa98; }
+.voice-react-capture {
+  border: 1px solid #e8efea;
+  border-radius: 12px;
+  background: radial-gradient(ellipse at center, rgba(153,199,177,.15), transparent 68%), #f8fbf9;
+}
+.voice-react-icon {
+  width: 58px;height:58px;border-radius:19px;
+  background:#fff;border-color:#e2eee7;color:#5b978b;
+  box-shadow:0 7px 20px rgba(62,111,85,.08);
+}
+.voice-react-wave i { background:#82b8a5; border-radius:99px; }
+.voice-react-capture>span { color:#91a097; font:600 7px "IBM Plex Mono",monospace; }
+.voice-react-review {
+  border:1px solid #e9efeb;border-radius:12px;background:#fff;
+}
+.voice-react-review-head {
+  border-color:#edf2ee;color:#5a7063;font:700 11px "Nunito Sans",sans-serif;
+}
+.voice-react-field { border-color:#f0f4f1; font:400 9px "Nunito Sans",sans-serif; }
+.voice-react-field span { color:#96a39a; }
+.voice-react-field b { color:#64796d; font-weight:650; }
+.voice-react-review-note {
+  border-radius:8px;
+  background:#f2f8f4;color:#82978a;
+  font:400 9px/1.6 "Nunito Sans",sans-serif;
+}
+@media(max-width:640px) {
+  .workspace-frame { border-radius:15px; }
+  .workspace-panel { border-radius:11px; padding:16px 12px 43px; }
+  .workspace-panel-heading h3 { font-size:18px; }
+}
