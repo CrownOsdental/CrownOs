@@ -10,20 +10,20 @@ if (!reduceMotion) {
   if (entrance.length) {
     animate(entrance, {
       opacity: [0, 1],
-      translateY: [26, 0],
-      filter: ["blur(7px)", "blur(0px)"],
+      translateY: [14, 0],
+      
       delay: stagger(135, { start: 180 }),
-      duration: 900,
-      ease: "out(4)"
+      duration: 1100,
+      ease: "out(2)"
     });
   }
 
   const tooth = document.querySelector(".hero-tooth");
   if (tooth) {
     animate(tooth, {
-      translateY: [0, -11, 0],
-      scale: [1.015, 1.035, 1.015],
-      duration: 7400,
+      translateY: [0, -5, 0],
+      scale: [1.01, 1.018, 1.01],
+      duration: 9200,
       loop: true,
       ease: "inOutSine"
     });
@@ -33,7 +33,7 @@ if (!reduceMotion) {
   rings.forEach((ring, index) => {
     animate(ring, {
       rotate: index === 0 ? [0, 360] : [0, -360],
-      duration: index === 0 ? 42000 : 56000,
+      duration: index === 0 ? 62000 : 76000,
       loop: true,
       ease: "linear"
     });
@@ -46,10 +46,10 @@ if (!reduceMotion) {
       observer.unobserve(node);
       animate(node, {
         opacity: [0, 1],
-        translateY: [34, 0],
-        filter: ["blur(5px)", "blur(0px)"],
-        duration: 780,
-        ease: "out(3)"
+        translateY: [16, 0],
+        
+        duration: 1050,
+        ease: "out(2)"
       });
     });
   }, { threshold: 0.14, rootMargin: "0px 0px -7% 0px" });
@@ -63,10 +63,10 @@ if (!reduceMotion) {
   const waves = document.querySelectorAll(".voice-waveform i, .voice-react-wave i");
   if (waves.length) {
     animate(waves, {
-      scaleY: [0.34, 1.05, 0.5],
-      opacity: [0.4, 1, 0.55],
-      delay: stagger(42, { from: "center" }),
-      duration: 950,
+      scaleY: [0.5, 0.82, 0.56],
+      opacity: [0.58, 0.82, 0.62],
+      delay: stagger(58, { from: "center" }),
+      duration: 1350,
       alternate: true,
       loop: true,
       ease: "inOutSine"
@@ -81,7 +81,7 @@ if (!reduceMotion) {
       timelineObserver.disconnect();
       animate(timelineFill, {
         width: ["0%", "100%"],
-        duration: 1650,
+        duration: 2200,
         ease: "inOut(3)"
       });
       const points = timeline.querySelectorAll(".timeline-number");
@@ -115,9 +115,9 @@ if (!reduceMotion) {
         const x = (event.clientX - bounds.left) / bounds.width - 0.5;
         const y = (event.clientY - bounds.top) / bounds.height - 0.5;
         if (tooth) animate(tooth, {
-          translateX: x * 12,
-          translateY: y * 9,
-          duration: 520,
+          translateX: x * 6,
+          translateY: y * 4,
+          duration: 850,
           ease: "out(3)"
         });
         frame = 0;
@@ -131,6 +131,6 @@ if (!reduceMotion) {
 
 document.querySelectorAll(".intro-row, .team-role").forEach((item) => {
   if (reduceMotion) return;
-  item.addEventListener("mouseenter", () => animate(item, { translateX: 4, duration: 180, ease: "out(3)" }));
+  item.addEventListener("mouseenter", () => animate(item, { translateX: 2, duration: 360, ease: "out(3)" }));
   item.addEventListener("mouseleave", () => animate(item, { translateX: 0, duration: 260, ease: "out(3)" }));
 });
