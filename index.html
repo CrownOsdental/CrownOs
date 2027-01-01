@@ -517,8 +517,8 @@
     .crown-hero-copy{position:relative;z-index:3;padding:10px 0 24px}
     .crown-hero-eyebrow{display:flex;align-items:center;gap:11px;color:#b8c7c3;font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
     .crown-hero-eyebrow span{width:25px;height:1px;background:var(--crown-lime);box-shadow:0 0 14px rgba(215,245,106,.5)}
-    .crown-display{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(52px,6.1vw,88px);font-weight:700;line-height:.99;letter-spacing:-.075em;color:#f4f6f2;margin:28px 0 24px;max-width:620px;text-wrap:balance}
-    .crown-display em{font-style:normal;color:var(--crown-lime)}
+    .crown-hero .crown-display{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(52px,6.1vw,88px);font-weight:700;line-height:.99;letter-spacing:-.075em;color:#f4f6f2;margin:28px 0 24px;max-width:620px;text-wrap:balance}
+    .crown-hero .crown-display em{font-style:normal;color:var(--crown-lime)}
     .crown-hero-lead{font-size:15px;line-height:1.85;color:#a9b7b7;max-width:510px;margin:0}
     .crown-hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
     .crown-button{min-height:50px;padding:0 19px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:12px;font-weight:800;letter-spacing:-.01em;transition:transform .22s ease,background .22s ease,border-color .22s ease}
@@ -625,7 +625,7 @@
     .crown-stage-label i{width:28px;height:1px;background:#485953}
     @media(max-width:1100px){
       .crown-hero-grid{grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);gap:12px}
-      .crown-display{font-size:clamp(48px,6vw,70px)}
+      .crown-hero .crown-display{font-size:clamp(48px,6vw,70px)}
       .crown-hero-stage{height:550px}
       .crown-panel-main{height:365px;top:19%}
       .crown-app-sidebar{width:100px}
@@ -639,7 +639,7 @@
       .crown-hero{min-height:auto;padding:58px 0 28px}
       .crown-hero-grid{grid-template-columns:1fr;gap:4px}
       .crown-hero-copy{padding:0}
-      .crown-display{font-size:clamp(48px,12vw,72px);margin:22px 0 18px}
+      .crown-hero .crown-display{font-size:clamp(48px,12vw,72px);margin:22px 0 18px}
       .crown-hero-lead{font-size:14px;max-width:600px}
       .crown-hero-actions{margin-top:23px}
       .crown-button{min-height:46px;padding:0 14px;font-size:11px}
