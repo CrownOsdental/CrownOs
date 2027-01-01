@@ -18,6 +18,30 @@ if (!reduceMotion) {
     });
   }
 
+
+  const heroDemoFrame = document.querySelector(".hero-demo-frame");
+  if (heroDemoFrame) {
+    animate(heroDemoFrame, {
+      opacity: [0, 1],
+      translateY: [24, 0],
+      scale: [.985, 1],
+      delay: 430,
+      duration: 1150,
+      ease: "out(2)"
+    });
+    animate(heroDemoFrame, {
+      translateY: [0, -3, 0],
+      duration: 8500,
+      loop: true,
+      ease: "inOutSine"
+    });
+  }
+  const heroDemoSound = document.querySelector(".hero-demo-sound");
+  if (heroDemoSound) {
+    heroDemoSound.addEventListener("mouseenter", () => animate(heroDemoSound, { translateY: -2, duration: 220, ease: "out(2)" }));
+    heroDemoSound.addEventListener("mouseleave", () => animate(heroDemoSound, { translateY: 0, duration: 320, ease: "out(2)" }));
+  }
+
   const tooth = document.querySelector(".hero-tooth");
   if (tooth) {
     animate(tooth, {

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-voice-contrast">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-video-first">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -1019,55 +1019,49 @@
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-art" aria-hidden="true">
-        <svg class="hero-tooth" viewBox="0 0 520 560" role="img" aria-label="Minimal anatomical illustration of a molar">
-          <defs>
-            <linearGradient id="molarShell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".48" stop-color="#e8f3ef"/><stop offset="1" stop-color="#b9d7ce"/></linearGradient>
-            <linearGradient id="molarCore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#77b9b4"/><stop offset="1" stop-color="#2e7c83"/></linearGradient>
-            <filter id="molarShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="14"/></filter>
-          </defs>
-          <ellipse cx="260" cy="487" rx="140" ry="20" fill="#729a91" opacity=".18" filter="url(#molarShadow)"/>
-          <ellipse cx="260" cy="470" rx="158" ry="26" fill="none" stroke="#7abbb5" stroke-width="1.5" opacity=".7"/>
-          <ellipse cx="260" cy="470" rx="120" ry="13" fill="#c5e1d9" opacity=".68"/>
-          <g fill="none" stroke="#8abcb3" opacity=".65">
-            <ellipse cx="260" cy="245" rx="216" ry="90" transform="rotate(-18 260 245)" stroke-width="1.3"/>
-            <ellipse cx="260" cy="245" rx="246" ry="124" transform="rotate(19 260 245)" stroke-width="1"/>
-          </g>
-          <path d="M119 126 C92 93 120 56 170 70 C207 80 226 103 260 103 C294 103 313 80 350 70 C400 56 428 93 401 126 C380 151 384 184 374 230 C362 284 337 368 315 408 C301 434 283 426 274 392 L260 326 L246 392 C237 426 219 434 205 408 C183 368 158 284 146 230 C136 184 140 151 119 126Z" fill="url(#molarShell)" stroke="#9dbeb5" stroke-width="2.2"/>
-          <path d="M158 121 C181 104 211 118 226 132 C241 146 249 153 260 153 C271 153 279 146 294 132 C309 118 339 104 362 121" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity=".8"/>
-          <path d="M260 157 C251 210 252 260 260 326 M211 159 C218 208 229 256 241 303 M309 159 C302 208 291 256 279 303" fill="none" stroke="url(#molarCore)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
-          <path d="M260 323 C252 353 238 389 224 409 M260 323 C268 353 282 389 296 409" fill="none" stroke="#5a9e9a" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-          <path d="M142 124 C157 147 160 177 166 206 M378 124 C363 147 360 177 354 206" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
-          <circle cx="92" cy="246" r="4" fill="#66b4af"/><circle cx="427" cy="309" r="4" fill="#66b4af"/>
-          <path d="M92 246h28M427 309h-28" stroke="#69aaa3" stroke-width="1.2"/>
-        </svg>
-        <span class="hero-art-shade"></span>
-        <span class="hero-scan-ring hero-scan-ring-a"></span>
-        <span class="hero-scan-ring hero-scan-ring-b"></span>
-        <span class="hero-scan-cross"></span>
-      </div>
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow hero-eyebrow" data-enter><span class="eyebrow-line"></span> DENTAL CLINIC OPERATIONS / CROWNOS</div>
-          <h1 id="hero-title" class="hero-title">
-            The work<br>
-            behind every<br>
-            <span class="hero-title-accent">visit, connected.</span>
-          </h1>
-          <p class="hero-lead" data-enter>Appointments, patient records, treatment plans and follow-ups — brought into one clear workspace for your clinic team.</p>
-          <div class="hero-actions" data-enter>
+    <section class="hero hero-demo-first" aria-labelledby="hero-title">
+      <div class="wrap hero-demo-inner">
+        <div class="hero-demo-copy">
+          <div class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> CROWNOS / DENTAL CLINIC OPERATIONS</div>
+          <h1 id="hero-title" class="hero-title">The clinic day,<br>in one connected<br><span class="hero-title-accent">workflow.</span></h1>
+          <p class="hero-lead">See how appointments, patient records, treatment, billing and voice-assisted work move together in CrownOS.</p>
+          <div class="hero-actions">
             <a class="button button-lime" href="#workspace">Explore the workspace <span>↗</span></a>
-            <button class="button button-outline js-play-demo" type="button">Watch product demo <span>▶</span></button>
+            <button class="button button-outline js-play-demo" type="button">Watch with sound <span>▶</span></button>
           </div>
-          <div class="hero-proof" data-enter><span class="status-dot"></span> Built around real dental-clinic workflows.</div>
+          <div class="hero-proof"><span class="status-dot"></span> A real CrownOS product walkthrough · Preview starts muted.</div>
+          <div class="hero-demo-chapters" aria-label="Jump to product areas">
+            <a href="#workspace"><span>01</span> Workspace</a>
+            <a href="#voice"><span>02</span> Voice</a>
+            <a href="#imaging"><span>03</span> Imaging</a>
+          </div>
         </div>
-        <div class="hero-bottom">
-          <div class="hero-index"><b>01</b><span></span> THE CLINIC WORKSPACE</div>
-          <div class="hero-capabilities">PATIENTS <i></i> APPOINTMENTS <i></i> TREATMENT <i></i> FOLLOW-UPS</div>
+        <div class="hero-demo-visual">
+          <div class="hero-demo-frame">
+            <div class="hero-demo-browserbar">
+              <div class="hero-demo-dots"><i></i><i></i><i></i></div>
+              <div class="hero-demo-address"><span></span> crownos / product walkthrough</div>
+              <div class="hero-demo-playing"><i></i> PLAYING PREVIEW</div>
+            </div>
+            <div class="hero-demo-screen">
+              <iframe
+                id="hero-demo-iframe"
+                src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FlCVi_g_LgU&amp;controls=1&amp;modestbranding=1&amp;playsinline=1&amp;rel=0"
+                title="CrownOS product walkthrough — autoplay preview"
+                loading="eager"
+                allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+              <div class="hero-demo-video-tag"><span>CROWNOS / PRODUCT DEMO</span><span>PREVIEW · MUTED</span></div>
+              <button class="hero-demo-sound js-play-demo" type="button"><span>▶</span> Watch with sound</button>
+            </div>
+          </div>
+          <div class="hero-demo-caption">
+            <span>THE PRODUCT, NOT A MOCKUP</span>
+            <span>APPOINTMENTS · RECORDS · BILLING · VOICE</span>
+          </div>
         </div>
       </div>
-      <div class="hero-side-note" aria-hidden="true"><span>FIG. 001</span> PATIENT CARE / OPERATIONS</div>
     </section>
 
     <div class="capability-ribbon" aria-label="CrownOS capabilities">
@@ -1254,23 +1248,20 @@
       </div>
     </section>
 
-    <section class="section demo-section" id="demo">
-      <div class="wrap demo-layout">
-        <div class="demo-copy reveal">
-          <div class="section-index"><span>06 / PRODUCT WALKTHROUGH</span><i></i><span>SEE IT WORK</span></div>
-          <p class="eyebrow">Less explaining. More seeing.</p>
-          <h2>See the product<br><em>in the real workflow.</em></h2>
-          <p class="section-lead">Watch the CrownOS demo to understand how the different parts of a dental clinic can sit together in one workspace.</p>
-          <div class="demo-meta"><span><i></i> Product walkthrough</span><span><i></i> Embedded video</span></div>
-          <button class="button button-lime demo-copy-button js-play-demo" type="button">Play the demo <span>▶</span></button>
+    <section class="section demo-section demo-chapters-section" id="demo">
+      <div class="wrap">
+        <div class="demo-chapters-heading reveal">
+          <div class="section-index"><span>06 / EXPLORE THE WORKFLOW</span><i></i><span>GO DEEPER</span></div>
+          <div>
+            <p class="eyebrow">A closer look at the work.</p>
+            <h2>One clinic day.<br><em>Every detail connected.</em></h2>
+            <p class="section-lead">The walkthrough is only the beginning. Explore the parts of CrownOS that support the team before, during and after a patient visit.</p>
+          </div>
         </div>
-        <div class="video-card reveal">
-          <button class="video-trigger js-play-demo" type="button" aria-label="Play the CrownOS product demo">
-            <img src="https://img.youtube.com/vi/FlCVi_g_LgU/hqdefault.jpg" alt="CrownOS product demo video thumbnail" loading="lazy">
-            <span class="video-overlay"></span>
-            <span class="video-play">▶</span>
-            <span class="video-caption"><b>CROWNOS / PRODUCT DEMO</b><small>Click to play · Opens here</small></span>
-          </button>
+        <div class="demo-chapters-grid">
+          <a class="demo-chapter reveal" href="#workspace"><span class="demo-chapter-number">01</span><div><b>Run the clinic day</b><small>Appointments, patient records, treatment and billing in one workspace.</small></div><i>↗</i></a>
+          <a class="demo-chapter reveal" href="#voice"><span class="demo-chapter-number">02</span><div><b>Speak the workflow</b><small>Capture patient details by voice, then review before saving.</small></div><i>↗</i></a>
+          <a class="demo-chapter reveal" href="#imaging"><span class="demo-chapter-number">03</span><div><b>Keep imaging in context</b><small>Access relevant dental images alongside patient information.</small></div><i>↗</i></a>
         </div>
       </div>
     </section>
@@ -1359,7 +1350,7 @@
       const close=document.getElementById('dialog-close');
       function openDemo(){
         if(!dialog||!frame)return;
-        frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="CrownOS product demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+        frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&controls=1&rel=0&modestbranding=1&playsinline=1" title="CrownOS product demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
         if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');
       }
       function closeDemo(){
@@ -1469,5 +1460,124 @@
   reset?.addEventListener("click",resetDemo);
 })();
 </script>
+<style id="crownos-video-first-hero">
+  body .hero.hero-demo-first{
+    min-height:min(790px,calc(100svh - 78px));
+    height:auto;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    padding:78px 0 67px;
+    background:
+      radial-gradient(ellipse at 73% 42%,rgba(221,239,228,.75),transparent 43%),
+      linear-gradient(135deg,#f8fbf8 0%,#f3f8f4 58%,#edf5f0 100%) !important;
+    color:#42594b !important;
+  }
+  .hero-demo-inner{
+    display:grid;
+    grid-template-columns:minmax(285px,.76fr) minmax(0,1.6fr);
+    align-items:center;
+    gap:clamp(34px,4.6vw,72px);
+    width:min(calc(100% - 72px),1280px);
+    min-height:500px;
+  }
+  .hero-demo-copy{position:relative;z-index:2;max-width:440px}
+  .hero-demo-copy .hero-eyebrow{color:#6f8978!important;font:800 10px 'Nunito Sans',sans-serif!important;letter-spacing:.095em!important}
+  .hero-demo-copy .eyebrow-line{background:#80ad91!important;box-shadow:none!important}
+  body .hero-demo-first .hero-title{
+    margin:22px 0 20px!important;
+    color:#40594a!important;
+    font:800 clamp(45px,5.1vw,70px)/.99 'Nunito Sans',sans-serif!important;
+    letter-spacing:-.075em!important;
+    text-wrap:balance;
+  }
+  body .hero-demo-first .hero-title-accent{color:#679a7d!important}
+  .hero-demo-copy .hero-lead{max-width:410px;color:#718479!important;font:500 15px/1.8 'Nunito Sans',sans-serif!important}
+  .hero-demo-copy .hero-actions{display:flex;gap:10px;margin-top:27px}
+  .hero-demo-copy .button{height:47px;border-radius:12px;padding:0 15px;gap:13px;font:750 11px 'Nunito Sans',sans-serif;white-space:nowrap}
+  .hero-demo-copy .button-lime{background:#648f73!important;border-color:#648f73!important;color:#fff!important}
+  .hero-demo-copy .button-lime:hover{background:#527e62!important;border-color:#527e62!important}
+  .hero-demo-copy .button-outline{background:rgba(255,255,255,.8)!important;border:1px solid #dce8de!important;color:#5f7867!important}
+  .hero-demo-copy .button-outline:hover{background:#fff!important;border-color:#b9d2c0!important;color:#47745a!important}
+  .hero-demo-copy .hero-proof{margin-top:18px;color:#809187!important;font:600 10px/1.6 'Nunito Sans',sans-serif!important}
+  .hero-demo-copy .status-dot{background:#7caf8b!important;box-shadow:0 0 0 4px rgba(124,175,139,.13)!important}
+  .hero-demo-chapters{display:flex;flex-wrap:wrap;gap:18px;margin-top:27px;padding-top:17px;border-top:1px solid #e1ebe3}
+  .hero-demo-chapters a{display:flex;align-items:center;gap:7px;color:#718479;font:750 10px 'Nunito Sans',sans-serif;transition:color .2s ease,transform .2s ease}
+  .hero-demo-chapters a:hover{color:#4d8060;transform:translateY(-2px)}
+  .hero-demo-chapters a span{color:#91b39a;font:800 9px 'IBM Plex Mono',monospace}
+  .hero-demo-visual{position:relative;min-width:0}
+  .hero-demo-frame{
+    position:relative;overflow:hidden;
+    border:1px solid #dbe8de;border-radius:19px;
+    background:#fff;padding:9px;
+    box-shadow:0 28px 74px rgba(49,85,62,.12),0 4px 12px rgba(49,85,62,.045);
+    transform:translateZ(0);
+  }
+  .hero-demo-frame:before{content:"";position:absolute;z-index:5;inset:0;pointer-events:none;border-radius:19px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9)}
+  .hero-demo-browserbar{height:36px;display:flex;align-items:center;gap:12px;padding:0 10px;background:#f8fbf8;border:1px solid #edf2ee;border-bottom:0;border-radius:12px 12px 0 0}
+  .hero-demo-dots{display:flex;gap:5px;flex:none}
+  .hero-demo-dots i{width:6px;height:6px;border-radius:50%;background:#d5e0d7}
+  .hero-demo-dots i:first-child{background:#dfc6aa}.hero-demo-dots i:nth-child(2){background:#c6d8c6}
+  .hero-demo-address{height:22px;display:flex;align-items:center;justify-content:center;gap:7px;width:min(260px,47%);border:1px solid #e7eee8;border-radius:7px;background:#fff;color:#8d9d91;font:650 9px 'Nunito Sans',sans-serif}
+  .hero-demo-address span{width:5px;height:5px;border-radius:50%;background:#7fad8b}
+  .hero-demo-playing{margin-left:auto;display:flex;align-items:center;gap:7px;color:#71917b;font:800 9px 'Nunito Sans',sans-serif;letter-spacing:.04em;white-space:nowrap}
+  .hero-demo-playing i{width:6px;height:6px;border-radius:50%;background:#77ad85;box-shadow:0 0 0 4px #e8f2e9;animation:heroDemoPulse 2.4s ease-in-out infinite}
+  @keyframes heroDemoPulse{0%,100%{box-shadow:0 0 0 3px rgba(119,173,133,.12)}50%{box-shadow:0 0 0 6px rgba(119,173,133,.05)}}
+  .hero-demo-screen{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:0 0 12px 12px;background:#e8efea}
+  .hero-demo-screen iframe{position:absolute;inset:0;width:100%;height:100%;max-width:none;border:0;background:#e8efea}
+  .hero-demo-video-tag{position:absolute;left:15px;bottom:13px;z-index:2;display:flex;gap:9px;align-items:center;padding:7px 10px;border:1px solid rgba(255,255,255,.35);border-radius:99px;background:rgba(34,54,42,.56);color:#fff;font:750 8px 'Nunito Sans',sans-serif;letter-spacing:.05em;pointer-events:none;backdrop-filter:blur(9px)}
+  .hero-demo-video-tag span+span{padding-left:9px;border-left:1px solid rgba(255,255,255,.35);color:rgba(255,255,255,.78)}
+  .hero-demo-sound{position:absolute;right:13px;bottom:12px;z-index:3;display:flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.52);border-radius:99px;background:rgba(255,255,255,.93);color:#4e735a;padding:9px 13px;font:800 10px 'Nunito Sans',sans-serif;box-shadow:0 5px 18px rgba(0,0,0,.12);cursor:pointer;transition:transform .2s ease,background .2s ease}
+  .hero-demo-sound:hover{transform:translateY(-2px);background:#fff}
+  .hero-demo-sound>span{font-size:9px}
+  .hero-demo-caption{display:flex;justify-content:space-between;gap:12px;padding:13px 4px 0;color:#8b9b90;font:750 8px 'Nunito Sans',sans-serif;letter-spacing:.07em}
+  .hero-demo-caption span:last-child{color:#9aaa9f;text-align:right}
+  .demo-chapters-section{padding:95px 0 110px!important;background:#f5f9f6!important}
+  .demo-chapters-heading{display:grid;grid-template-columns:.7fr 1.3fr;gap:36px;align-items:start;margin-bottom:35px}
+  .demo-chapters-heading .section-index{color:#8a9a8f;font:750 9px 'Nunito Sans',sans-serif}
+  .demo-chapters-heading .section-index span:first-child{color:#6e9b7d}
+  .demo-chapters-heading .section-index i{background:#d8e5da}
+  .demo-chapters-heading .eyebrow{color:#789080!important;font:750 11px 'Nunito Sans',sans-serif!important}
+  .demo-chapters-heading h2{margin:10px 0 12px;color:#526b5b!important;font:800 clamp(35px,4vw,51px)/1.05 'Nunito Sans',sans-serif!important;letter-spacing:-.06em!important}
+  .demo-chapters-heading h2 em{color:#74a184!important;font-style:normal}
+  .demo-chapters-heading .section-lead{max-width:640px;color:#829187!important;font:500 13px/1.8 'Nunito Sans',sans-serif!important}
+  .demo-chapters-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #dfe9e1;border-bottom:1px solid #dfe9e1}
+  .demo-chapter{display:grid;grid-template-columns:30px 1fr 20px;gap:12px;align-items:start;padding:22px 20px 22px 0;border-right:1px solid #e3ece5;transition:background .25s ease,transform .25s ease}
+  .demo-chapter:not(:first-child){padding-left:20px}
+  .demo-chapter:last-child{border-right:0}
+  .demo-chapter:hover{background:rgba(255,255,255,.68);transform:translateY(-3px)}
+  .demo-chapter-number{padding-top:3px;color:#78a184;font:800 9px 'IBM Plex Mono',monospace}
+  .demo-chapter b{display:block;color:#5e7665;font:800 15px 'Nunito Sans',sans-serif}
+  .demo-chapter small{display:block;margin-top:6px;color:#87958b;font:600 11px/1.7 'Nunito Sans',sans-serif}
+  .demo-chapter>i{justify-self:end;color:#91ad98;font-style:normal;transition:transform .2s ease}
+  .demo-chapter:hover>i{transform:translate(3px,-3px);color:#5a8c6a}
+  @media(max-width:1050px){
+    .hero-demo-inner{grid-template-columns:minmax(245px,.72fr) minmax(0,1.28fr);gap:28px;width:min(calc(100% - 46px),1280px)}
+    body .hero-demo-first .hero-title{font-size:clamp(43px,5.2vw,61px)!important}
+    .hero-demo-copy .hero-actions{flex-wrap:wrap}
+  }
+  @media(max-width:760px){
+    body .hero.hero-demo-first{min-height:0;padding:105px 0 58px}
+    .hero-demo-inner{width:min(calc(100% - 38px),1280px);grid-template-columns:1fr;gap:28px;min-height:0}
+    .hero-demo-copy{max-width:610px}
+    body .hero-demo-first .hero-title{font-size:clamp(42px,10.5vw,58px)!important;margin:17px 0 14px!important}
+    .hero-demo-copy .hero-lead{font-size:14px!important}
+    .hero-demo-copy .hero-actions{margin-top:20px}
+    .hero-demo-chapters{margin-top:20px}
+    .hero-demo-frame{padding:6px;border-radius:15px}
+    .hero-demo-browserbar{height:32px;padding:0 8px}
+    .hero-demo-address{font-size:8px}
+    .hero-demo-playing{font-size:7px}
+    .hero-demo-caption{font-size:7px;flex-wrap:wrap}
+    .hero-demo-video-tag{left:8px;bottom:8px;font-size:7px;padding:6px 8px}
+    .hero-demo-sound{right:8px;bottom:8px;font-size:8px;padding:7px 9px}
+    .demo-chapters-section{padding:75px 0!important}
+    .demo-chapters-heading{grid-template-columns:1fr;gap:16px}
+    .demo-chapters-grid{grid-template-columns:1fr}
+    .demo-chapter,.demo-chapter:not(:first-child){padding:18px 8px;border-right:0;border-bottom:1px solid #e3ece5}
+    .demo-chapter:last-child{border-bottom:0}
+  }
+  @media(prefers-reduced-motion:reduce){.hero-demo-playing i{animation:none!important}.demo-chapter:hover{transform:none}}
+</style>
 </body>
 </html>
