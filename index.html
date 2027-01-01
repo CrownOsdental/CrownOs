@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-video-sound">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-clean-video">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -1004,6 +1004,61 @@
   .hero-demo-sound.sound-enabled{background:#edf6ef;color:#477454;border-color:#d5e8d8}
   .hero-demo-sound:focus-visible,.hero-demo-enable-sound:focus-visible{outline:3px solid #9fcaaa;outline-offset:3px}
 </style>
+<style id="crownos-clean-autoplay-video">
+  /* The footage is the visual. No fake browser frame, label, border or player overlay. */
+  body .hero-demo-visual{width:100%;min-width:0}
+  body .hero-demo-frame{
+    padding:0!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    overflow:visible!important;
+  }
+  body .hero-demo-frame:before{display:none!important}
+  body .hero-demo-screen{
+    position:relative!important;
+    width:100%!important;
+    aspect-ratio:16/9!important;
+    overflow:hidden!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+  }
+  body .hero-demo-screen iframe{
+    display:block!important;
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    border:0!important;
+    pointer-events:none!important;
+    user-select:none!important;
+  }
+  body .hero-demo-browserbar,
+  body .hero-demo-video-tag,
+  body .hero-demo-sound,
+  body .hero-demo-caption{display:none!important}
+  body .hero-demo-copy .hero-demo-enable-sound{
+    min-width:126px;
+    justify-content:center;
+    border:1px solid #dce8de!important;
+    background:#fff!important;
+    color:#557760!important;
+  }
+  body .hero-demo-copy .hero-demo-enable-sound:disabled{opacity:1!important}
+  body .hero-demo-copy .hero-demo-enable-sound.sound-enabled{
+    background:#edf6ef!important;
+    border-color:#d5e8d8!important;
+    color:#477454!important;
+  }
+  body .hero-demo-screen:after{content:none!important}
+  @media(max-width:760px){
+    body .hero-demo-frame{padding:0!important}
+    body .hero-demo-screen{border-radius:0!important}
+  }
+</style>
 </head>
 <body>
   <header class="site-header" id="top">
@@ -1034,9 +1089,9 @@
           <p class="hero-lead">See how appointments, patient records, treatment, billing and voice-assisted work move together in CrownOS.</p>
           <div class="hero-actions">
             <a class="button button-lime" href="#workspace">Explore the workspace <span>↗</span></a>
-            <button class="button button-outline hero-demo-enable-sound" type="button">Play with sound <span>▶</span></button>
+            <button class="button button-outline hero-demo-enable-sound" type="button">Enable sound <span>↗</span></button>
           </div>
-          <div class="hero-proof"><span class="status-dot"></span> A real CrownOS product walkthrough · Preview starts muted.</div>
+          <div class="hero-proof"><span class="status-dot"></span> Product preview plays automatically. Sound is optional.</div>
           <div class="hero-demo-chapters" aria-label="Jump to product areas">
             <a href="#workspace"><span>01</span> Workspace</a>
             <a href="#voice"><span>02</span> Voice</a>
@@ -1045,27 +1100,16 @@
         </div>
         <div class="hero-demo-visual">
           <div class="hero-demo-frame">
-            <div class="hero-demo-browserbar">
-              <div class="hero-demo-dots"><i></i><i></i><i></i></div>
-              <div class="hero-demo-address"><span></span> crownos / product walkthrough</div>
-              <div class="hero-demo-playing"><i></i> PLAYING PREVIEW</div>
-            </div>
             <div class="hero-demo-screen">
               <iframe
                 id="hero-demo-iframe"
                 src="https://www.youtube-nocookie.com/embed/FlCVi_g_LgU?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=FlCVi_g_LgU&amp;controls=0&amp;modestbranding=1&amp;playsinline=1&amp;rel=0"
-                title="CrownOS product walkthrough — autoplay preview"
+                title="CrownOS product preview"
                 loading="eager"
-                allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                allow="autoplay; encrypted-media"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen></iframe>
-              <div class="hero-demo-video-tag"><span>CROWNOS / PRODUCT DEMO</span><span id="hero-demo-audio-state">PREVIEW · MUTED</span></div>
-              <button class="hero-demo-sound hero-demo-enable-sound" type="button"><span>▶</span> Turn sound on</button>
             </div>
-          </div>
-          <div class="hero-demo-caption">
-            <span>THE PRODUCT, NOT A MOCKUP</span>
-            <span>APPOINTMENTS · RECORDS · BILLING · VOICE</span>
           </div>
         </div>
       </div>
@@ -1602,7 +1646,7 @@
       mute:"0",
       loop:"1",
       playlist:videoId,
-      controls:"1",
+      controls:"0",
       modestbranding:"1",
       playsinline:"1",
       rel:"0"
@@ -1616,7 +1660,7 @@
       button.classList.add("sound-enabled");
     });
     const proof=document.querySelector(".hero-demo-copy .hero-proof");
-    if(proof)proof.innerHTML='<span class="status-dot"></span> Sound is on · Use the video controls to adjust volume.';
+    if(proof)proof.innerHTML='<span class="status-dot"></span> Sound is on for the product preview.';
   }
   buttons.forEach(button=>button.addEventListener("click",playWithSound));
 })();
