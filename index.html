@@ -1509,9 +1509,9 @@
         <svg class="closing-orbit-arc" viewBox="0 0 520 520" role="presentation">
           <defs>
             <linearGradient id="crownos-orbit-gradient" x1="1" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-              <stop offset="0" stop-color="#ddff9a"/>
-              <stop offset=".48" stop-color="#74edb8"/>
-              <stop offset="1" stop-color="#49bba2"/>
+              <stop offset="0" stop-color="#b8d8cc"/>
+              <stop offset=".48" stop-color="#78a99d"/>
+              <stop offset="1" stop-color="#5b9990"/>
             </linearGradient>
             <filter id="crownos-orbit-glow" x="-50%" y="-50%" width="200%" height="200%">
               <feGaussianBlur stdDeviation="6" result="softGlow"/>
@@ -1837,31 +1837,44 @@
 </script>
 
 <style id="crownos-closing-orbit-motion">
-  /* Keep the orbit visible over the soft background, with a real SVG light trail. */
-  .closing-orbit{z-index:0;overflow:visible}
-  .closing-orbit::after{content:none!important}
+  /* Spin the entire orbit disc; the pale sage-teal light remains visible as it turns. */
+  .closing-orbit{
+    z-index:0;overflow:visible;transform-origin:50% 50%;
+    animation:crownos-disc-anticlockwise 32s linear infinite;
+    will-change:transform;
+  }
+  .closing-orbit::after{
+    content:"";position:absolute;inset:-1px;border-radius:50%;pointer-events:none;
+    background:conic-gradient(from 0deg,
+      transparent 0deg 238deg,
+      rgba(91,153,144,.08) 250deg,
+      rgba(113,171,159,.55) 272deg,
+      rgba(164,205,190,.9) 287deg,
+      rgba(91,153,144,.12) 302deg,
+      transparent 318deg 360deg);
+    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+    mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+    filter:drop-shadow(0 0 5px rgba(91,153,144,.28)) drop-shadow(0 0 13px rgba(91,153,144,.16));
+  }
   .closing-orbit-arc{
     position:absolute;inset:0;width:100%;height:100%;overflow:visible;
-    transform-origin:50% 50%;
-    animation:crownos-orbit-anticlockwise 14s linear infinite;
-    pointer-events:none;
-    opacity:1;
+    pointer-events:none;opacity:1;
   }
   .closing-orbit-arc .orbit-halo{
-    fill:none;stroke:#54cfa0;stroke-width:12;stroke-linecap:round;
-    stroke-dasharray:420 1139;filter:url(#crownos-orbit-glow);opacity:.92;
+    fill:none;stroke:#79a99d;stroke-width:10;stroke-linecap:round;
+    stroke-dasharray:420 1139;filter:url(#crownos-orbit-glow);opacity:.72;
   }
   .closing-orbit-arc .orbit-core{
     fill:none;stroke:url(#crownos-orbit-gradient);stroke-width:3.5;
     stroke-linecap:round;stroke-dasharray:420 1139;
-    filter:drop-shadow(0 0 5px rgba(97,238,177,.95));
+    filter:drop-shadow(0 0 5px rgba(91,153,144,.58));
   }
-  @keyframes crownos-orbit-anticlockwise{
+  @keyframes crownos-disc-anticlockwise{
     from{transform:rotate(0deg)}
     to{transform:rotate(-360deg)}
   }
   @media(prefers-reduced-motion:reduce){
-    .closing-orbit-arc{animation:none}
+    .closing-orbit{animation:none}
   }
 </style>
 
