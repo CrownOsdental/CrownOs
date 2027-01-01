@@ -476,217 +476,90 @@
 }
 </script>
 
-  <style id="crownos-dark-hero">
+    <style id="crownos-dark-hero">
     :root{
-      --crown-black:#080d10;
-      --crown-panel:#10191e;
-      --crown-panel-2:#162229;
-      --crown-white:#f2f5ef;
-      --crown-muted:#9daeb0;
-      --crown-lime:#d7f56a;
-      --crown-cyan:#70cbd0;
+      --crown-black:#070b0d;--crown-panel:#10191e;--crown-white:#f3f5ef;
+      --crown-muted:#9eadaa;--crown-lime:#d9f76a;--crown-cyan:#74cbd0;
     }
-    .site-header{background:rgba(8,13,16,.96);border-bottom:1px solid rgba(255,255,255,.09);backdrop-filter:blur(18px)}
-    .site-header .brand-name{color:#f2f5ef}
-    .site-header .nav-links a{color:#b9c5c5}
+    .site-header{background:rgba(7,11,13,.96);border-bottom:1px solid rgba(255,255,255,.09);backdrop-filter:blur(18px)}
+    .site-header .brand-name{color:#f3f5ef}
+    .site-header .nav-links a{color:#b7c2bf}
     .site-header .nav-links a:hover{color:var(--crown-lime)}
-    .site-header .brand img{filter:brightness(1.12)}
-    .site-header .nav-actions .button-primary{background:var(--crown-lime);color:#10150b;box-shadow:none}
-    .site-header .nav-actions .button-primary:hover{background:#e5ff8c}
+    .site-header .nav-actions .button-primary{background:var(--crown-lime);color:#11170a;box-shadow:none}
+    .site-header .nav-actions .button-primary:hover{background:#e7ff8d}
     .site-header .menu-toggle{border-color:rgba(255,255,255,.25);color:#fff}
     .site-header .menu-icon i{background:#fff}
     .crown-hero{
-      position:relative;isolation:isolate;overflow:hidden;min-height:min(850px,calc(100svh - 78px));
-      padding:70px 0 48px;color:var(--crown-white);
-      background:
-        radial-gradient(ellipse at 78% 42%,rgba(37,111,112,.24),transparent 34%),
-        radial-gradient(ellipse at 15% 88%,rgba(86,118,55,.12),transparent 38%),
-        linear-gradient(125deg,#080d10 0%,#0b1216 55%,#0d191d 100%);
+      position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;
+      min-height:min(820px,calc(100svh - 78px));padding:106px 0 90px;
+      color:var(--crown-white);background:#070b0d;
     }
-    .crown-hero:before{
-      content:"";position:absolute;inset:0;z-index:-1;opacity:.23;pointer-events:none;
-      background-image:linear-gradient(rgba(205,230,214,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(205,230,214,.055) 1px,transparent 1px);
-      background-size:68px 68px;mask-image:linear-gradient(90deg,transparent 3%,#000 70%);
+    .crown-hero-art{position:absolute;inset:0;z-index:-2;overflow:hidden;background:#070b0d}
+    .crown-hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:.92}
+    .crown-hero-shade{position:absolute;inset:0;z-index:-1;pointer-events:none;
+      background:linear-gradient(90deg,#070b0d 0%,rgba(7,11,13,.98) 27%,rgba(7,11,13,.83) 43%,rgba(7,11,13,.22) 69%,rgba(7,11,13,.06) 100%),
+      linear-gradient(0deg,rgba(7,11,13,.65),transparent 24%,transparent 78%,rgba(7,11,13,.2));
     }
-    .crown-hero:after{
-      content:"";position:absolute;z-index:-1;width:720px;height:720px;border:1px solid rgba(215,245,106,.09);
-      border-radius:50%;right:-360px;top:10%;box-shadow:0 0 0 46px rgba(215,245,106,.025),0 0 0 105px rgba(112,203,208,.025),0 0 0 175px rgba(112,203,208,.018);
-      pointer-events:none;
-    }
-    .crown-hero-grid{display:grid;grid-template-columns:minmax(300px,.78fr) minmax(0,1.22fr);align-items:center;gap:34px;max-width:1380px}
-    .crown-hero-copy{position:relative;z-index:3;padding:10px 0 24px}
-    .crown-hero-eyebrow{display:flex;align-items:center;gap:11px;color:#b8c7c3;font:600 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
-    .crown-hero-eyebrow span{width:25px;height:1px;background:var(--crown-lime);box-shadow:0 0 14px rgba(215,245,106,.5)}
-    .crown-hero .crown-display{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(52px,6.1vw,88px);font-weight:700;line-height:.99;letter-spacing:-.075em;color:#f4f6f2;margin:28px 0 24px;max-width:620px;text-wrap:balance}
+    .crown-hero-content{position:relative;z-index:1;max-width:1360px;min-height:540px;display:flex;flex-direction:column;justify-content:center}
+    .crown-hero-copy{max-width:700px;padding:8px 0 54px}
+    .crown-hero-eyebrow{display:flex;align-items:center;gap:12px;color:#aab9b3;font:500 10px/1.5 'IBM Plex Mono',monospace;letter-spacing:.19em;text-transform:uppercase}
+    .crown-hero-eyebrow span{width:27px;height:1px;background:var(--crown-lime);box-shadow:0 0 12px rgba(217,247,106,.48)}
+    .crown-hero .crown-display{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(54px,6.7vw,94px);font-weight:700;line-height:.99;letter-spacing:-.078em;color:#f3f5ef;margin:30px 0 25px;max-width:760px;text-wrap:balance}
     .crown-hero .crown-display em{font-style:normal;color:var(--crown-lime)}
-    .crown-hero-lead{font-size:15px;line-height:1.85;color:#a9b7b7;max-width:510px;margin:0}
-    .crown-hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
-    .crown-button{min-height:50px;padding:0 19px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:12px;font-weight:800;letter-spacing:-.01em;transition:transform .22s ease,background .22s ease,border-color .22s ease}
+    .crown-hero-lead{font-size:15px;line-height:1.85;color:#aab6b2;max-width:520px;margin:0}
+    .crown-hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+    .crown-button{min-height:51px;padding:0 19px;border-radius:3px;display:inline-flex;align-items:center;justify-content:center;gap:24px;font-size:12px;font-weight:800;letter-spacing:.005em;transition:transform .2s ease,background .2s ease,border-color .2s ease,color .2s ease}
     .crown-button:hover{transform:translateY(-2px)}
     .crown-button span{font-size:17px;line-height:1}
-    .crown-button-primary{background:var(--crown-lime);color:#12170b;border:1px solid var(--crown-lime)}
-    .crown-button-primary:hover{background:#e5ff8c;border-color:#e5ff8c}
-    .crown-button-quiet{background:transparent;border:1px solid rgba(220,235,227,.24);color:#e4ebe5}
-    .crown-button-quiet:hover{border-color:rgba(215,245,106,.7);color:var(--crown-lime)}
-    .crown-hero-foot{display:flex;align-items:center;gap:10px;margin-top:24px;color:#839493;font-size:11px}
-    .crown-live-dot{width:7px;height:7px;border-radius:50%;background:var(--crown-cyan);box-shadow:0 0 0 4px rgba(112,203,208,.12),0 0 14px rgba(112,203,208,.35)}
-    .crown-hero-index{display:flex;align-items:center;gap:10px;margin-top:55px;color:#627171;font:500 9px 'IBM Plex Mono',monospace;letter-spacing:.15em}
-    .crown-hero-index span:first-child{color:var(--crown-lime)}
-    .crown-hero-index i{height:1px;width:40px;background:#42504e}
-    .crown-hero-stage{position:relative;min-width:0;height:620px;perspective:1300px;isolation:isolate}
-    .crown-stage-grid{position:absolute;inset:8% 0 7% 4%;opacity:.28;transform:perspective(650px) rotateY(-18deg) rotateX(8deg);background-image:linear-gradient(rgba(146,195,178,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(146,195,178,.08) 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(ellipse at center,#000 15%,transparent 72%)}
-    .crown-stage-orbit{position:absolute;left:50%;top:48%;border:1px solid rgba(112,203,208,.19);border-radius:50%;transform:translate(-50%,-50%) rotate(-23deg);pointer-events:none}
-    .crown-stage-orbit-one{width:590px;height:400px}
-    .crown-stage-orbit-two{width:690px;height:500px;border-color:rgba(215,245,106,.1);transform:translate(-50%,-50%) rotate(28deg)}
-    .crown-hero-panel{position:absolute;overflow:hidden;border:1px solid rgba(226,243,237,.16);background:#111a1e;box-shadow:0 35px 80px rgba(0,0,0,.42),0 1px 0 rgba(255,255,255,.07) inset;backface-visibility:hidden}
-    .crown-panel-main{z-index:3;left:6%;top:17%;width:88%;height:400px;border-radius:9px;transform:rotateY(-8deg) rotateZ(-1.8deg);animation:crownPanelIn .9s cubic-bezier(.18,.7,.2,1) both}
-    .crown-panel-xray{z-index:2;left:-1%;top:4%;width:43%;height:210px;border-radius:8px;transform:rotateY(8deg) rotateZ(-8deg);animation:crownPanelIn .85s .12s cubic-bezier(.18,.7,.2,1) both}
-    .crown-panel-voice{z-index:4;right:-1%;bottom:9%;width:43%;height:122px;border-radius:8px;transform:rotateY(-12deg) rotateZ(5deg);animation:crownPanelIn .85s .22s cubic-bezier(.18,.7,.2,1) both}
-    @keyframes crownPanelIn{from{opacity:0;filter:blur(9px);translate:0 25px}to{opacity:1;filter:blur(0);translate:0 0}}
-    .crown-mini-top{height:31px;padding:0 11px;display:flex;align-items:center;justify-content:space-between;background:#1b272b;border-bottom:1px solid rgba(255,255,255,.08);color:#8d9c9c;font:500 7px 'IBM Plex Mono',monospace;letter-spacing:.1em}
-    .crown-mini-dots{display:flex;gap:4px}
-    .crown-mini-dots i{width:5px;height:5px;border-radius:50%;background:#657472}
-    .crown-mini-dots i:first-child{background:#d5a26e}
-    .crown-mini-dots i:nth-child(2){background:#b7c977}
-    .crown-mini-dots i:nth-child(3){background:#70b9b4}
-    .crown-xray-content{display:flex;align-items:center;gap:12px;padding:13px}
-    .crown-xray-art{width:57%;flex:none}
-    .crown-xray-art svg{display:block;width:100%;height:auto;border-radius:6px}
-    .crown-xray-meta{display:grid;gap:7px;color:#e9f0e8}
-    .crown-xray-meta strong{font-size:10px}
-    .crown-xray-meta span{font-size:8px;color:#8fa09e;line-height:1.4}
-    .crown-xray-meta b{font:500 7px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:var(--crown-cyan);margin-top:6px}
-    .crown-voice-body{height:90px;display:flex;align-items:center;gap:11px;padding:0 14px;color:#eef3ec}
-    .crown-voice-body strong{display:block;font-size:9px}
-    .crown-voice-body small{display:block;margin-top:5px;font-size:7px;color:#93a29e}
-    .crown-voice-mark{display:flex;align-items:center;gap:3px;height:30px;padding:0 10px;border-radius:5px;background:#1a3436}
-    .crown-voice-mark span{width:3px;border-radius:5px;background:var(--crown-lime);height:8px;animation:crownWave 1s ease-in-out infinite alternate}
-    .crown-voice-mark span:nth-child(2),.crown-voice-mark span:nth-child(6){height:17px;animation-delay:.2s}
-    .crown-voice-mark span:nth-child(3),.crown-voice-mark span:nth-child(5){height:24px;animation-delay:.4s}
-    .crown-voice-mark span:nth-child(4){height:12px;animation-delay:.1s}
-    @keyframes crownWave{to{transform:scaleY(.45);opacity:.55}}
-    .crown-voice-state{margin-left:auto;font:500 7px 'IBM Plex Mono',monospace;color:#b8d9be;white-space:nowrap}
-    .crown-voice-state i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--crown-lime);margin-right:4px}
-    .crown-browser-bar{height:34px;display:flex;align-items:center;gap:13px;padding:0 12px;background:#1b272b;border-bottom:1px solid rgba(255,255,255,.08)}
-    .crown-browser-address{height:18px;min-width:0;flex:1;max-width:260px;border-radius:3px;background:#111a1e;color:#72817e;text-align:center;padding-top:4px;font:500 7px 'IBM Plex Mono',monospace}
-    .crown-browser-status{font:500 7px 'IBM Plex Mono',monospace;color:#9aa7a3;letter-spacing:.07em}
-    .crown-browser-status i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--crown-lime);margin-right:4px}
-    .crown-app-shell{display:flex;height:calc(100% - 34px);min-height:0}
-    .crown-app-sidebar{position:relative;width:117px;flex:none;background:#10191d;border-right:1px solid rgba(255,255,255,.075);padding:13px 9px;color:#91a09d}
-    .crown-app-brand{display:flex;align-items:center;gap:6px;margin-bottom:23px;color:#eff4ec;font-size:9px}
-    .crown-app-symbol{width:17px;height:17px;border-radius:4px;background:var(--crown-lime);color:#151c10;display:grid;place-items:center;font-size:10px;font-weight:900}
-    .crown-side-label{font:500 6px 'IBM Plex Mono',monospace;letter-spacing:.11em;color:#677674;margin:0 0 8px 4px}
-    .crown-side-link{display:flex;align-items:center;gap:7px;height:27px;padding:0 6px;margin-bottom:3px;border-radius:3px;font-size:7px;color:#9caaa5;white-space:nowrap}
-    .crown-side-link i{width:11px;font-style:normal;color:#83a6a1;text-align:center}
-    .crown-side-link.active{background:#263b37;color:#dff18d}
-    .crown-side-bottom{position:absolute;left:9px;right:9px;bottom:12px;border-top:1px solid rgba(255,255,255,.08);padding-top:10px;display:flex;align-items:center;gap:6px;font-size:7px}
-    .crown-avatar{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#314844;color:#d6efdc;font:500 7px 'IBM Plex Mono',monospace}
-    .crown-side-bottom b,.crown-side-bottom small{display:block}
-    .crown-side-bottom small{margin-top:3px;color:#6f817c;font-size:6px}
-    .crown-app-main{flex:1;min-width:0;padding:16px 17px 10px;background:#f0f3ed;color:#17231f;overflow:hidden}
-    .crown-app-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:13px}
-    .crown-app-heading small{display:block;font:500 6px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#72817b;margin-bottom:5px}
-    .crown-app-heading strong{display:block;font-size:13px;letter-spacing:-.04em}
-    .crown-date-chip{font:500 6px 'IBM Plex Mono',monospace;color:#66746e}
-    .crown-date-chip b{display:inline-block;background:#fff;padding:6px 7px;margin-left:5px;border:1px solid #dce3d9;border-radius:3px;color:#273b34}
-    .crown-stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:10px}
-    .crown-stat{padding:9px 9px 8px;border:1px solid #dfe5dd;background:#fbfcf8;border-radius:4px;min-width:0}
-    .crown-stat span{display:block;font-size:7px;color:#6d7a74}
-    .crown-stat b{display:block;margin-top:6px;font-size:18px;line-height:1;letter-spacing:-.05em}
-    .crown-stat small{display:block;margin-top:7px;font-size:6px;color:#86918a;white-space:nowrap}
-    .crown-stat small i{display:inline-block;width:5px;height:5px;border-radius:50%;background:#6eaa83;margin-right:3px}
-    .crown-stat .crown-stat-warn{color:#aa8554}
-    .crown-app-lower{display:grid;grid-template-columns:1.4fr .8fr;gap:8px;min-height:0}
-    .crown-appointment-card,.crown-patient-card{border:1px solid #dfe5dd;border-radius:4px;background:#fbfcf8;padding:9px;min-width:0}
-    .crown-card-heading{display:flex;justify-content:space-between;align-items:center;gap:5px;margin-bottom:8px;font-size:7px}
-    .crown-card-heading span{font:500 5px 'IBM Plex Mono',monospace;color:#668f85;white-space:nowrap}
-    .crown-appointment-row{display:flex;align-items:center;gap:6px;padding:8px 0;border-top:1px solid #e8ece5;min-width:0}
-    .crown-appointment-row time{font:500 6px 'IBM Plex Mono',monospace;color:#3c766e}
-    .crown-patient-avatar{width:18px;height:18px;flex:none;display:grid;place-items:center;border-radius:50%;background:#dcebe3;color:#376c5b;font:500 6px 'IBM Plex Mono',monospace}
-    .crown-patient-avatar.alt{background:#e8e2d3;color:#88724f}
-    .crown-patient-avatar.third{background:#dfe7ee;color:#58728a}
-    .crown-patient-name{flex:1;min-width:0}
-    .crown-patient-name b,.crown-patient-name small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-    .crown-patient-name b{font-size:6px}
-    .crown-patient-name small{font-size:5px;color:#839087;margin-top:3px}
-    .crown-appointment-row em{font:500 5px 'IBM Plex Mono',monospace;color:#55846b;font-style:normal;white-space:nowrap}
-    .crown-appointment-row em.pending{color:#aa8859}
-    .crown-patient-card{text-align:left}
-    .crown-record-avatar{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;margin:8px 0;background:#dcebe3;color:#487968;font-size:11px}
-    .crown-patient-card>strong{display:block;font-size:7px}
-    .crown-patient-card>small{display:block;margin-top:4px;color:#85918a;font-size:6px}
-    .crown-record-line{height:4px;border-radius:4px;background:#e2e8e0;margin-top:11px}
-    .crown-record-line.short{width:65%;margin-top:5px}
-    .crown-record-tag{display:inline-block;margin-top:12px;padding:4px 5px;border-radius:2px;background:#e5f0e9;color:#4e8068;font:500 5px 'IBM Plex Mono',monospace}
-    .crown-app-note{display:flex;align-items:center;gap:5px;margin-top:9px;color:#84918a;font-size:5px}
-    .crown-app-note span{width:4px;height:4px;border-radius:50%;background:#7fae8c}
-    .crown-stage-label{position:absolute;right:4%;bottom:1%;display:flex;align-items:center;gap:9px;color:#73817c;font:500 8px 'IBM Plex Mono',monospace;letter-spacing:.12em}
-    .crown-stage-label span{color:var(--crown-lime)}
-    .crown-stage-label i{width:28px;height:1px;background:#485953}
+    .crown-button-primary{background:var(--crown-lime);color:#11170a;border:1px solid var(--crown-lime)}
+    .crown-button-primary:hover{background:#e7ff8d;border-color:#e7ff8d}
+    .crown-button-quiet{background:rgba(12,19,21,.2);border:1px solid rgba(222,236,229,.3);color:#e7ede6}
+    .crown-button-quiet:hover{border-color:var(--crown-lime);color:var(--crown-lime)}
+    .crown-hero-foot{display:flex;align-items:center;gap:10px;margin-top:24px;color:#899894;font-size:11px}
+    .crown-live-dot{width:6px;height:6px;border-radius:50%;background:var(--crown-cyan);box-shadow:0 0 0 4px rgba(116,203,208,.12),0 0 12px rgba(116,203,208,.3)}
+    .crown-hero-bottomline{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid rgba(236,246,238,.15);padding-top:17px;color:#82918d;font:500 8px 'IBM Plex Mono',monospace;letter-spacing:.15em}
+    .crown-hero-bottomline b{color:var(--crown-lime);font-weight:500}
+    .crown-hero-bottomline i{display:inline-block;width:3px;height:3px;border-radius:50%;background:#72857e;vertical-align:middle;margin:0 9px}
+    .crown-art-caption{position:absolute;right:0;bottom:78px;color:rgba(207,222,213,.58);font:500 8px 'IBM Plex Mono',monospace;letter-spacing:.18em}
+    .crown-art-caption span{color:var(--crown-lime);margin-right:9px}
+    .cap-strip{background:#0b1215;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.1);color:#e1e9e2}
+    .cap-row{padding:22px 0}
+    .cap-item{color:#c3cfca;font-size:11px;letter-spacing:.01em}
+    .cap-dot{background:var(--crown-lime);box-shadow:0 0 0 4px rgba(217,247,106,.08)}
     @media(max-width:1100px){
-      .crown-hero-grid{grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);gap:12px}
-      .crown-hero .crown-display{font-size:clamp(48px,6vw,70px)}
-      .crown-hero-stage{height:550px}
-      .crown-panel-main{height:365px;top:19%}
-      .crown-app-sidebar{width:100px}
-      .crown-side-link{font-size:6px}
-      .crown-panel-xray{width:46%}
-      .crown-panel-voice{width:46%}
+      .crown-hero{min-height:700px}
+      .crown-hero .crown-display{font-size:clamp(56px,7vw,82px)}
+      .crown-hero-art img{object-position:58% center}
+      .crown-hero-shade{background:linear-gradient(90deg,#070b0d 0%,rgba(7,11,13,.96) 34%,rgba(7,11,13,.55) 67%,rgba(7,11,13,.13) 100%),linear-gradient(0deg,rgba(7,11,13,.55),transparent 28%)}
     }
     @media(max-width:760px){
       .site-header .nav-row{height:68px}
       .site-header .nav-actions .button{min-height:40px;padding-inline:12px;font-size:10px}
-      .crown-hero{min-height:auto;padding:58px 0 28px}
-      .crown-hero-grid{grid-template-columns:1fr;gap:4px}
-      .crown-hero-copy{padding:0}
-      .crown-hero .crown-display{font-size:clamp(48px,12vw,72px);margin:22px 0 18px}
-      .crown-hero-lead{font-size:14px;max-width:600px}
-      .crown-hero-actions{margin-top:23px}
-      .crown-button{min-height:46px;padding:0 14px;font-size:11px}
-      .crown-hero-foot{margin-top:16px}
-      .crown-hero-index{display:none}
-      .crown-hero-stage{height:440px;margin:3px -14px 0;transform:scale(.94);transform-origin:top center}
-      .crown-panel-main{left:7%;top:18%;width:88%;height:330px;transform:rotateZ(-1deg)}
-      .crown-panel-xray{left:1%;top:4%;width:44%;height:170px}
-      .crown-panel-voice{right:0;bottom:7%;width:45%;height:110px}
-      .crown-voice-body{height:79px;padding:0 8px;gap:7px}
-      .crown-voice-mark{padding:0 6px}
-      .crown-stage-orbit-one{width:430px;height:310px}
-      .crown-stage-orbit-two{width:500px;height:370px}
-      .crown-stage-label{right:5%;bottom:0;font-size:7px}
+      .crown-hero{min-height:790px;align-items:flex-start;padding:300px 0 42px}
+      .crown-hero-art{inset:0 0 auto;height:400px}
+      .crown-hero-art img{width:145%;height:100%;max-width:none;object-fit:cover;object-position:76% center;transform:translateX(-12%)}
+      .crown-hero-shade{background:linear-gradient(0deg,#070b0d 0%,rgba(7,11,13,.92) 23%,rgba(7,11,13,.3) 62%,rgba(7,11,13,.04) 100%)}
+      .crown-hero-content{min-height:0;justify-content:flex-start}
+      .crown-hero-copy{padding:0 0 85px}
+      .crown-hero .crown-display{font-size:clamp(48px,11vw,70px);margin:20px 0 18px;letter-spacing:-.07em}
+      .crown-hero-lead{font-size:13px;line-height:1.75}
+      .crown-hero-actions{margin-top:23px;gap:8px}
+      .crown-button{min-height:46px;padding:0 13px;font-size:10px;gap:12px}
+      .crown-hero-foot{font-size:10px;margin-top:17px}
+      .crown-hero-bottomline{bottom:0;align-items:flex-start;flex-direction:column;gap:8px;font-size:7px;padding-top:12px}
+      .crown-art-caption{display:none}
+      .cap-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
     }
-    @media(max-width:480px){
-      .crown-hero-stage{height:350px;margin-inline:-20px;transform:scale(.9)}
-      .crown-panel-main{left:5%;top:23%;width:92%;height:270px}
-      .crown-app-sidebar{width:82px;padding:10px 6px}
-      .crown-app-brand{font-size:7px;margin-bottom:15px}
-      .crown-side-link{height:22px;font-size:5px;gap:4px;padding:0 3px}
-      .crown-side-link i{width:8px}
-      .crown-side-label{font-size:5px}
-      .crown-side-bottom{left:6px;right:6px;bottom:7px}
-      .crown-app-main{padding:11px 9px 7px}
-      .crown-app-heading strong{font-size:10px}
-      .crown-stat{padding:6px}
-      .crown-stat b{font-size:14px}
-      .crown-app-lower{grid-template-columns:1.2fr .8fr;gap:5px}
-      .crown-appointment-card,.crown-patient-card{padding:6px}
-      .crown-appointment-row{gap:3px}
-      .crown-appointment-row time{font-size:5px}
-      .crown-patient-name b{font-size:5px}
-      .crown-appointment-row em{font-size:4px}
-      .crown-panel-xray{height:145px;width:47%}
-      .crown-xray-content{padding:8px;gap:6px}
-      .crown-xray-meta strong{font-size:8px}
-      .crown-xray-meta span{font-size:6px}
-      .crown-panel-voice{height:95px;width:48%}
-      .crown-voice-body{height:64px}
-      .crown-voice-body strong{font-size:7px}
-      .crown-voice-body small{font-size:6px}
-      .crown-voice-state{font-size:5px}
-      .crown-hero-actions{gap:8px}
+    @media(max-width:420px){
+      .crown-hero{min-height:760px;padding-top:275px}
+      .crown-hero-art{height:360px}
+      .crown-hero-art img{width:158%;transform:translateX(-16%)}
+      .crown-hero .crown-display{font-size:47px}
+      .crown-hero-actions{align-items:stretch;flex-direction:column}
+      .crown-button{width:100%;justify-content:space-between}
+      .crown-hero-copy{padding-bottom:88px}
     }
     @media(prefers-reduced-motion:reduce){
-      .crown-hero-panel,.crown-voice-mark span{animation:none!important}
       .crown-button{transition:none}
     }
   </style>
@@ -717,100 +590,26 @@
 
   <main id="top">
     <section class="hero crown-hero" aria-labelledby="hero-title">
-      <div class="wrap crown-hero-grid">
+      <div class="crown-hero-art" aria-hidden="true">
+        <img src="assets/crownos-implant-hero.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="crown-hero-shade" aria-hidden="true"></div>
+      <div class="wrap crown-hero-content">
         <div class="crown-hero-copy">
-          <div class="crown-hero-eyebrow"><span></span> Dental clinic management / India</div>
-          <h1 class="crown-display" id="hero-title">Your clinic's work.<br><em>Under control.</em></h1>
-          <p class="crown-hero-lead">Appointments, patient records, treatment plans, billing and follow-ups — connected in one workspace, with voice-assisted updates and dental imaging close to the patient record.</p>
+          <div class="crown-hero-eyebrow"><span></span> CLINIC OPERATIONS / CROWNOS</div>
+          <h1 class="crown-display" id="hero-title">The work behind<br>every visit, <em>connected.</em></h1>
+          <p class="crown-hero-lead">Appointments, patient records, treatment plans, billing and follow-ups — kept in one workspace for your clinic team.</p>
           <div class="crown-hero-actions">
-            <button class="crown-button crown-button-primary js-play-demo" type="button">Watch product demo <span aria-hidden="true">↗</span></button>
+            <button class="crown-button crown-button-primary js-play-demo" type="button">Explore the product <span aria-hidden="true">↗</span></button>
             <a class="crown-button crown-button-quiet" href="https://wa.me/919264248108?text=Hi%20CrownOS%2C%20I%20would%20like%20to%20book%20a%20product%20walkthrough.">Book a walkthrough <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="crown-hero-foot">
-            <span class="crown-live-dot"></span>
-            <span>Built around the work your clinic team already does.</span>
-          </div>
-          <div class="crown-hero-index"><span>01</span><i></i><span>THE CLINIC WORKSPACE</span></div>
+          <div class="crown-hero-foot"><span class="crown-live-dot"></span> Built around real clinic workflows.</div>
         </div>
-
-        <div class="crown-hero-stage" aria-label="Illustrative CrownOS clinic workspace showing appointments, patient records and dental imaging">
-          <div class="crown-stage-grid" aria-hidden="true"></div>
-          <div class="crown-stage-orbit crown-stage-orbit-one" aria-hidden="true"></div>
-          <div class="crown-stage-orbit crown-stage-orbit-two" aria-hidden="true"></div>
-
-          <div class="crown-hero-panel crown-panel-xray">
-            <div class="crown-mini-top"><span class="crown-mini-dots"><i></i><i></i><i></i></span><span>IMAGING / PATIENT FILE</span></div>
-            <div class="crown-xray-content">
-              <div class="crown-xray-art" aria-hidden="true">
-                <svg viewBox="0 0 180 118" role="img" aria-label="Illustrative dental X-ray">
-                  <defs><radialGradient id="xrayGlow"><stop offset="0" stop-color="#d8f5e8" stop-opacity=".62"/><stop offset="1" stop-color="#8fc9c7" stop-opacity="0"/></radialGradient></defs>
-                  <rect width="180" height="118" rx="7" fill="#132a31"/>
-                  <ellipse cx="90" cy="59" rx="74" ry="53" fill="url(#xrayGlow)"/>
-                  <path d="M52 27 C42 14 57 8 73 17 C83 22 86 26 90 26 C94 26 99 21 109 17 C125 8 139 17 128 32 C121 42 122 50 116 68 C109 88 108 103 99 105 C92 106 94 78 90 68 C86 78 88 106 80 105 C70 103 71 88 64 68 C58 50 59 40 52 27Z" fill="#c5e9dc" fill-opacity=".84" stroke="#effff6" stroke-opacity=".7" stroke-width="1.5"/>
-                  <path d="M90 27 L90 94 M73 33 L80 83 M108 33 L100 83" stroke="#7eaeb0" stroke-width="2" stroke-opacity=".68"/>
-                  <path d="M24 18H38M24 18V30M156 88H144M156 88V76" stroke="#8fc9c7" stroke-width="1" opacity=".7"/>
-                </svg>
-              </div>
-              <div class="crown-xray-meta"><strong>Patient imaging</strong><span>Linked to clinical record</span><b>VIEW FILE ↗</b></div>
-            </div>
-          </div>
-
-          <div class="crown-hero-panel crown-panel-voice">
-            <div class="crown-mini-top"><span class="crown-mini-dots"><i></i><i></i><i></i></span><span>VOICE WORKFLOW</span></div>
-            <div class="crown-voice-body">
-              <div class="crown-voice-mark"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-              <div><strong>Voice assistant</strong><small>Review before saving</small></div>
-              <div class="crown-voice-state"><i></i> READY</div>
-            </div>
-          </div>
-
-          <div class="crown-hero-panel crown-panel-main">
-            <div class="crown-browser-bar">
-              <div class="crown-mini-dots"><i></i><i></i><i></i></div>
-              <div class="crown-browser-address">app.crownos / clinic</div>
-              <span class="crown-browser-status"><i></i> WORKSPACE</span>
-            </div>
-            <div class="crown-app-shell">
-              <aside class="crown-app-sidebar">
-                <div class="crown-app-brand"><span class="crown-app-symbol">C</span><b>CrownOS</b></div>
-                <div class="crown-side-label">WORKSPACE</div>
-                <div class="crown-side-link active"><i>◫</i> Overview</div>
-                <div class="crown-side-link"><i>◉</i> Patients</div>
-                <div class="crown-side-link"><i>▦</i> Appointments</div>
-                <div class="crown-side-link"><i>⌁</i> Treatment plans</div>
-                <div class="crown-side-link"><i>₹</i> Billing</div>
-                <div class="crown-side-link"><i>↗</i> Follow-ups</div>
-                <div class="crown-side-bottom"><span class="crown-avatar">DR</span><span><b>Clinic team</b><small>Workspace</small></span></div>
-              </aside>
-              <div class="crown-app-main">
-                <div class="crown-app-heading"><div><small>MONDAY / CLINIC OVERVIEW</small><strong>Your day, at a glance.</strong></div><span class="crown-date-chip">TODAY <b>01 JAN</b></span></div>
-                <div class="crown-stat-grid">
-                  <div class="crown-stat"><span>Appointments</span><b>16</b><small><i></i> Today's schedule</small></div>
-                  <div class="crown-stat"><span>Patient records</span><b>128</b><small>Clinic workspace</small></div>
-                  <div class="crown-stat"><span>Follow-ups</span><b>09</b><small class="crown-stat-warn">Needs attention</small></div>
-                </div>
-                <div class="crown-app-lower">
-                  <div class="crown-appointment-card">
-                    <div class="crown-card-heading"><b>Today's appointments</b><span>VIEW ALL ↗</span></div>
-                    <div class="crown-appointment-row"><time>09:30</time><span class="crown-patient-avatar">AS</span><span class="crown-patient-name"><b>A. Sharma</b><small>Consultation</small></span><em>CONFIRMED</em></div>
-                    <div class="crown-appointment-row"><time>10:15</time><span class="crown-patient-avatar alt">RK</span><span class="crown-patient-name"><b>R. Kumar</b><small>Review visit</small></span><em class="pending">PENDING</em></div>
-                    <div class="crown-appointment-row"><time>11:00</time><span class="crown-patient-avatar third">MS</span><span class="crown-patient-name"><b>M. Singh</b><small>Cleaning</small></span><em>CONFIRMED</em></div>
-                  </div>
-                  <div class="crown-patient-card">
-                    <div class="crown-card-heading"><b>Patient record</b><span>↗</span></div>
-                    <div class="crown-record-avatar">P</div>
-                    <strong>Patient overview</strong>
-                    <small>History and treatment</small>
-                    <div class="crown-record-line"></div><div class="crown-record-line short"></div>
-                    <div class="crown-record-tag">IMAGING ATTACHED</div>
-                  </div>
-                </div>
-                <div class="crown-app-note"><span></span> Illustrative interface · not live patient data</div>
-              </div>
-            </div>
-          </div>
-          <div class="crown-stage-label"><span>FIG. 01</span><i></i> ONE CONNECTED CLINIC WORKSPACE</div>
+        <div class="crown-hero-bottomline">
+          <span><b>01</b> / THE CLINIC WORKSPACE</span>
+          <span>RECORDS <i></i> APPOINTMENTS <i></i> TREATMENT <i></i> FOLLOW-UPS</span>
         </div>
+        <div class="crown-art-caption"><span>FIG. 01</span> PRECISION IN EVERY DETAIL</div>
       </div>
     </section>
 
