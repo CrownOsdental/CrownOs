@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-clean-video">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-text-contrast">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -1059,6 +1059,160 @@
     body .hero-demo-screen{border-radius:7px!important}
   }
 </style>
+<style id="crownos-sitewide-text-contrast">
+  /* Soft light palette, stronger foreground contrast across all sections. */
+  :root {
+    --crownos-ink:#344b3d;
+    --crownos-body:#526458;
+    --crownos-muted:#65766a;
+    --crownos-caption:#718176;
+    --crownos-accent:#3f7962;
+  }
+  html,body{color:#344b3d!important}
+  body{font-weight:450}
+  body .site-header .nav-links a{color:#53685b!important;font-weight:650!important}
+  body .nav-contact{color:#3e7157!important;border-color:#cfdfd2!important}
+  body .hero-demo-copy .eyebrow,
+  body .eyebrow{color:#536f5d!important}
+  body .hero-demo-copy .hero-title,
+  body .hero-title{color:#344e3c!important}
+  body .hero-demo-copy .hero-title-accent,
+  body .hero-title-accent{color:#3f8064!important}
+  body .hero-demo-copy .hero-lead,
+  body .hero-lead{color:#52675a!important}
+  body .hero-demo-copy .hero-proof{color:#5f7165!important}
+  body .hero-demo-chapters a{color:#526b5a!important}
+  body .hero-demo-chapters a span{color:#4f8062!important}
+  body .section-index{color:#64776a!important}
+  body .section-index span:first-child{color:#3e785b!important}
+  body .intro-copy h2,
+  body .section-head h2,
+  body .voice-copy h2,
+  body .imaging-copy h2,
+  body .demo-copy h2,
+  body .faq-intro h2{color:#405847!important}
+  body .intro-copy h2 em,
+  body .section-head h2 em,
+  body .voice-copy h2 em,
+  body .imaging-copy h2 em,
+  body .demo-copy h2 em,
+  body .faq-intro h2 em{color:#477f65!important}
+  body .section-lead,
+  body .section-description,
+  body .intro-row p,
+  body .team-role p,
+  body .timeline-step p,
+  body .faq-list details p{color:#5f7065!important}
+  body .intro-row h3,
+  body .team-role h3,
+  body .timeline-step h3,
+  body .faq-list summary{color:#435d4b!important}
+  body .row-number,
+  body .team-role>span,
+  body .timeline-step small,
+  body .faq-list summary span{color:#4e7b5d!important}
+  body .text-link,
+  body .footer-contact,
+  body .back-top{color:#3e765b!important}
+  body .workspace-disclaimer{color:#5e7164!important}
+  body .demo-meta{color:#5d7062!important}
+  body .site-footer,
+  body .site-footer p,
+  body .footer-top p,
+  body .footer-bottom,
+  body .footer-bottom nav a{color:#5b6e61!important}
+  body .closing-section .closing-index,
+  body .closing-section .closing-content>p:not(.eyebrow){color:#526d5b!important}
+  body .closing-section .closing-content h2{color:#344e3c!important}
+  body .voice-points p,
+  body .imaging-facts p{color:#52675a!important}
+  body .voice-points span,
+  body .imaging-facts span{color:#3e785e!important}
+  body .imaging-file-meta div span,
+  body .imaging-orbit-caption,
+  body .voice-stage-top,
+  body .voice-stage-foot{color:#5b7062!important}
+  body .transcript-head,
+  body .transcript-line>span{color:#52675a!important}
+  body .transcript-line>b{color:#2f4938!important}
+  body .voice-listening,
+  body .voice-demo-disclaimer,
+  body .voice-demo-result{color:#42664d!important}
+  body .video-dialog,
+  body .dialog-head{color:#425b4a!important}
+  body .product-fallback .fallback-top,
+  body .fallback-body p{color:#5e7064!important}
+  body .fallback-body strong{color:#425b4a!important}
+  body .preview-breadcrumb,
+  body .preview-table-head,
+  body .preview-card-foot,
+  body .preview-footnote,
+  body .preview-date,
+  body .preview-assist-card small,
+  body .preview-stat>small,
+  body .preview-sidebar-bottom small{color:#68796d!important}
+  body .preview-heading small,
+  body .preview-topline,
+  body .preview-appointment,
+  body .preview-visit,
+  body .preview-focus-row{color:#5e7164!important}
+  body .preview-patient b,
+  body .preview-card-heading h4,
+  body .preview-stat>b,
+  body .preview-focus-visual>div:last-child b{color:#3c5946!important}
+  body .clinic-kicker,
+  body .workspace-overline,
+  body .workspace-content-heading>div>span,
+  body .workspace-sample-chip{color:#62776a!important}
+  body .clinic-overview-heading h2,
+  body .clinic-detail-heading h2,
+  body .clinic-card-head h3,
+  body .clinic-stat-card>b{color:#3e5947!important}
+  body .clinic-overview-heading p,
+  body .clinic-detail-heading p,
+  body .clinic-stat-card>span,
+  body .clinic-stat-card>small,
+  body .clinic-visit,
+  body .clinic-demo-disclaimer{color:#5f7265!important}
+  body .clinic-patient b,
+  body .clinic-billing-row b,
+  body .clinic-voice-review b{color:#344d3b!important}
+  body .clinic-voice-review span,
+  body .clinic-voice-demo>p,
+  body .clinic-voice-demo>b{color:#496850!important}
+  body .workspace-showcase-top,
+  body .workspace-sidebar-label,
+  body .workspace-sidebar-link,
+  body .workspace-sidebar-user small,
+  body .workspace-showcase-frame .workspace-overline{color:#5d7264!important}
+  body .workspace-showcase-frame .workspace-panel-heading p,
+  body .workspace-showcase-frame .workspace-table-row time,
+  body .workspace-showcase-frame .workspace-visit{color:#5d7164!important}
+  body .workspace-showcase-frame .workspace-patient-cell b,
+  body .workspace-showcase-frame .patient-detail-card>b,
+  body .workspace-showcase-frame .billing-item b{color:#3e5847!important}
+  body .workspace-showcase-frame .patient-detail-card>p,
+  body .workspace-showcase-frame .patient-detail-card>small,
+  body .workspace-showcase-frame .billing-item small{color:#66796c!important}
+  body .workspace-showcase-frame .voice-react-review-note{color:#4e6b57!important}
+  body .workspace-showcase-frame .voice-react-field span{color:#5f7365!important}
+  body .workspace-showcase-frame .voice-react-field b{color:#344d3b!important}
+  body .workspace-tag{color:#38684b!important}
+  body .workspace-tag.amber{color:#805b26!important}
+  body .workspace-tag.blue{color:#3c6f70!important}
+  body .preview-live,
+  body .clinic-pulse-row,
+  body .clinic-pulse-visual>div:last-child p,
+  body .clinic-quick-note p{color:#5b7062!important}
+  body .hero-demo-caption,
+  body .hero-demo-playing{color:#5b7062!important}
+  @media(max-width:760px){
+    body .nav-links a{color:#435e4b!important}
+    body .preview-appointment,
+    body .preview-patient b,
+    body .preview-visit{color:#4f6556!important}
+  }
+</style>
 </head>
 <body>
   <header class="site-header" id="top">
@@ -1428,8 +1582,8 @@
       },{passive:true});
     })();
   </script>
-  <script type="module" src="watermelon-runtime/watermelon-island.js?v=20270101-workspace-demo"></script>
-  <script type="module" src="anime-island.js?v=20270101-workspace-demo"></script>
+  <script type="module" src="watermelon-runtime/watermelon-island.js?v=20270101-text-contrast"></script>
+  <script type="module" src="anime-island.js?v=20270101-text-contrast"></script>
 <style id="crownos-forced-soft-light">
   html, body { background:#f8faf8 !important; color:#52655b !important; color-scheme:light !important; }
   body, body * { font-family:'Nunito Sans',sans-serif; }

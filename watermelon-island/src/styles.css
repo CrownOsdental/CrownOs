@@ -674,3 +674,62 @@
   color:#5c7464;
   font:700 11px/1.5 "Nunito Sans",sans-serif;
 }
+
+
+/* Site-wide readable type for the interactive React workspace. */
+.workspace-showcase-frame .workspace-window-state,
+.workspace-showcase-frame .workspace-showcase-top,
+.workspace-showcase-frame .workspace-sidebar-label,
+.workspace-showcase-frame .workspace-sidebar-link,
+.workspace-showcase-frame .workspace-sidebar-user small,
+.workspace-showcase-frame .workspace-content-heading>div>span,
+.workspace-showcase-frame .workspace-sample-chip,
+.workspace-showcase-frame .clinic-kicker,
+.workspace-showcase-frame .workspace-overline {
+  color:#526b5b!important;
+}
+.workspace-showcase-frame .workspace-current-title span,
+.workspace-showcase-frame .workspace-panel-heading p,
+.workspace-showcase-frame .workspace-table-head,
+.workspace-showcase-frame .workspace-table-row time,
+.workspace-showcase-frame .workspace-visit,
+.workspace-showcase-frame .clinic-stat-card>span,
+.workspace-showcase-frame .clinic-stat-card>small,
+.workspace-showcase-frame .clinic-overview-heading p,
+.workspace-showcase-frame .clinic-detail-heading p,
+.workspace-showcase-frame .clinic-demo-disclaimer {
+  color:#5c7061!important;
+}
+.workspace-showcase-frame .workspace-current-title b,
+.workspace-showcase-frame .workspace-panel-heading h3,
+.workspace-showcase-frame .workspace-patient-cell b,
+.workspace-showcase-frame .patient-detail-card>b,
+.workspace-showcase-frame .billing-item b,
+.workspace-showcase-frame .clinic-overview-heading h2,
+.workspace-showcase-frame .clinic-detail-heading h2,
+.workspace-showcase-frame .clinic-card-head h3,
+.workspace-showcase-frame .clinic-stat-card>b,
+.workspace-showcase-frame .clinic-patient b,
+.workspace-showcase-frame .clinic-billing-row b {
+  color:#344f3d!important;
+}
+.workspace-showcase-frame .patient-detail-card>p,
+.workspace-showcase-frame .patient-detail-card>small,
+.workspace-showcase-frame .billing-item small,
+.workspace-showcase-frame .clinic-patient-profile>div:nth-child(2) small,
+.workspace-showcase-frame .clinic-patient-cards article>p,
+.workspace-showcase-frame .clinic-billing-row small {
+  color:#617468!important;
+}
+.workspace-showcase-frame .clinic-voice-review span,
+.workspace-showcase-frame .clinic-voice-demo>b,
+.workspace-showcase-frame .clinic-voice-demo>p,
+.workspace-showcase-frame .clinic-demo-disclaimer {
+  color:#42634b!important;
+}
+.workspace-showcase-frame .clinic-voice-review b {
+  color:#294533!important;
+}
+.workspace-showcase-frame .workspace-tag {color:#376849!important}
+.workspace-showcase-frame .workspace-tag.amber {color:#805c27!important}
+.workspace-showcase-frame .workspace-tag.blue {color:#3e6d70!important}
