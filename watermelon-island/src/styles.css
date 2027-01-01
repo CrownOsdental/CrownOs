@@ -210,3 +210,5 @@
   .voice-react-review {padding:11px}
   .voice-react-field {grid-template-columns:74px 1fr;padding:9px 0}
 }
+
+/* Trigger clean production rebuild for the light CrownOS workspace theme. */
