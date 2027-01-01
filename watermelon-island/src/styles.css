@@ -618,3 +618,59 @@
  .clinic-pulse-card{display:block}
  .clinic-pulse-visual{justify-content:flex-start}
 }
+
+
+/* Make every voice workflow label and value easy to read. */
+.workspace-showcase-frame .clinic-voice-demo {
+  border:1px solid #dce9df;
+  background:radial-gradient(ellipse at center,rgba(160,204,177,.2),transparent 66%),#f6faf7;
+}
+.workspace-showcase-frame .clinic-voice-demo>b {
+  color:#365d45;
+  font:850 11px/1.45 "Nunito Sans",sans-serif;
+  letter-spacing:.055em;
+}
+.workspace-showcase-frame .clinic-voice-demo>p {
+  color:#536d5d;
+  font:650 12px/1.55 "Nunito Sans",sans-serif;
+}
+.workspace-showcase-frame .clinic-voice-review {
+  gap:9px;
+}
+.workspace-showcase-frame .clinic-voice-review>div {
+  padding:12px 13px;
+  border:1px solid #dfe9e1;
+  border-radius:10px;
+  background:#fff;
+}
+.workspace-showcase-frame .clinic-voice-review span {
+  color:#607668;
+  font:800 11px/1.4 "Nunito Sans",sans-serif;
+}
+.workspace-showcase-frame .clinic-voice-review b {
+  color:#263f31;
+  font:850 13px/1.5 "Nunito Sans",sans-serif;
+  overflow-wrap:anywhere;
+}
+.workspace-showcase-frame .clinic-voice-actions button {
+  border:1px solid #cfe2d4;
+  border-radius:99px;
+  background:#edf6ef;
+  color:#315e43;
+  padding:10px 16px;
+  font:850 12px/1.4 "Nunito Sans",sans-serif;
+}
+.workspace-showcase-frame .clinic-voice-actions button:first-child {
+  background:#578b6c;
+  color:#fff;
+  border-color:#578b6c;
+}
+.workspace-showcase-frame .clinic-voice-demo.listening,
+.workspace-showcase-frame .clinic-voice-demo.transcribing {
+  border-color:#bcd8c4;
+  box-shadow:0 0 0 4px rgba(116,174,133,.08);
+}
+.workspace-showcase-frame .clinic-demo-disclaimer {
+  color:#5c7464;
+  font:700 11px/1.5 "Nunito Sans",sans-serif;
+}

@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-workspace-demo">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-voice-contrast">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -883,6 +883,119 @@
   @media(max-width:1050px){.preview-app{grid-template-columns:145px minmax(0,1fr)}.preview-content-grid{grid-template-columns:1fr}.preview-right-rail{display:grid;grid-template-columns:1fr 1fr;gap:9px}.preview-assist-card{margin-top:0;align-self:stretch}.preview-float-two{left:130px}}
   @media(max-width:760px){.clinic-preview-fallback{padding:8px;border-radius:17px;min-height:0}.preview-app{grid-template-columns:1fr;min-height:0}.preview-sidebar{display:none}.preview-main{padding:14px 11px 10px}.preview-browserbar{height:34px;padding:0 8px;gap:8px}.preview-browser-address{width:155px;font-size:9px}.preview-sample-label{font-size:8px}.preview-topline{align-items:flex-start;flex-direction:column;gap:6px}.preview-heading{align-items:flex-start}.preview-date{font-size:9px}.preview-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.preview-stat{padding:10px 9px}.preview-content-grid{grid-template-columns:1fr}.preview-right-rail{display:grid;grid-template-columns:1fr}.preview-assist-card{margin-top:0}.preview-table-head,.preview-appointment{grid-template-columns:38px minmax(85px,1.2fr) minmax(55px,.8fr) 61px;gap:3px}.preview-appointment{font-size:8px}.preview-patient{gap:4px}.preview-person{width:19px;height:19px}.preview-appointment em{font-size:7px;padding:4px}.preview-card-foot,.preview-footnote{font-size:7px}.preview-float-note{display:none}.voice-demo-actions{margin-top:9px}}
   @media(prefers-reduced-motion:reduce){.clinic-preview-fallback:before,.preview-stat,.preview-appointment,.preview-scanline,.preview-float-note,.voice-stage.is-listening .voice-waveform i{animation:none!important}}
+</style>
+<style id="crownos-voice-readable-contrast">
+  body .voice-stage .voice-listening,
+  body .voice-stage #voice-demo-status {
+    color:#365c49 !important;
+    font:800 12px/1.45 'Nunito Sans',sans-serif !important;
+    letter-spacing:.055em !important;
+    text-align:center;
+    margin-top:16px;
+    opacity:1 !important;
+    text-shadow:none !important;
+  }
+  body .voice-stage .voice-demo-disclaimer {
+    color:#63796c !important;
+    font:700 11px/1.5 'Nunito Sans',sans-serif !important;
+    letter-spacing:.025em !important;
+    opacity:1 !important;
+  }
+  body .voice-stage .voice-transcript {
+    background:#fff !important;
+    border:1px solid #d7e5da !important;
+    border-radius:16px !important;
+    box-shadow:0 12px 28px rgba(48,83,61,.075) !important;
+    padding:19px 22px !important;
+  }
+  body .voice-stage .transcript-head {
+    display:flex !important;
+    align-items:center !important;
+    justify-content:space-between !important;
+    gap:12px !important;
+    padding:0 0 13px !important;
+    border-bottom:1px solid #e5eee7 !important;
+    color:#3e5949 !important;
+    font:800 11px/1.4 'Nunito Sans',sans-serif !important;
+    letter-spacing:.06em !important;
+  }
+  body .voice-stage .transcript-head>span:first-child {
+    color:#405c4b !important;
+    font-weight:850 !important;
+  }
+  body .voice-stage .transcript-state {
+    display:inline-flex !important;
+    align-items:center !important;
+    gap:7px !important;
+    padding:6px 10px !important;
+    border:1px solid #d5e7d9 !important;
+    border-radius:99px !important;
+    background:#edf6ef !important;
+    color:#386b4d !important;
+    font:800 10px/1.3 'Nunito Sans',sans-serif !important;
+    letter-spacing:.025em !important;
+    white-space:nowrap;
+  }
+  body .voice-stage .transcript-state i {
+    width:6px !important;height:6px !important;
+    border-radius:50% !important;
+    background:#58a474 !important;
+    box-shadow:0 0 0 3px #dcefe1 !important;
+  }
+  body .voice-stage .transcript-line {
+    display:grid !important;
+    grid-template-columns:minmax(100px, .38fr) minmax(0,1fr) !important;
+    align-items:start !important;
+    gap:16px !important;
+    padding:13px 2px !important;
+    border-bottom:1px solid #eaf0eb !important;
+    color:#334d3e !important;
+    font:600 13px/1.5 'Nunito Sans',sans-serif !important;
+    opacity:1 !important;
+  }
+  body .voice-stage .transcript-line:last-child {border-bottom:0 !important;padding-bottom:3px !important}
+  body .voice-stage .transcript-line>span {
+    color:#63786a !important;
+    font:750 12px/1.5 'Nunito Sans',sans-serif !important;
+    opacity:1 !important;
+    text-shadow:none !important;
+  }
+  body .voice-stage .transcript-line>b {
+    color:#263f31 !important;
+    font:800 13px/1.5 'Nunito Sans',sans-serif !important;
+    opacity:1 !important;
+    text-shadow:none !important;
+    overflow-wrap:anywhere;
+  }
+  body .voice-stage .voice-demo-actions button {
+    color:#315e43 !important;
+    background:#f1f7f2 !important;
+    border:1px solid #cfe2d4 !important;
+    font:800 12px/1.4 'Nunito Sans',sans-serif !important;
+    padding:10px 16px !important;
+  }
+  body .voice-stage .voice-demo-actions button:first-child {
+    color:#fff !important;background:#578b6c !important;border-color:#578b6c !important;
+  }
+  body .voice-stage .voice-demo-actions button:disabled {opacity:.7 !important}
+  body .voice-stage .voice-demo-result {
+    color:#426b50 !important;
+    font:700 12px/1.5 'Nunito Sans',sans-serif !important;
+    opacity:1 !important;
+  }
+  body .voice-stage .voice-stage-foot {
+    color:#597364 !important;
+    font:750 9px/1.5 'Nunito Sans',sans-serif !important;
+    letter-spacing:.07em !important;
+  }
+  body .voice-stage .voice-stage-foot span:nth-child(even) {color:#6da17d !important}
+  @media(max-width:600px) {
+    body .voice-stage .voice-transcript {padding:15px !important}
+    body .voice-stage .transcript-line {grid-template-columns:86px minmax(0,1fr) !important;gap:10px !important;padding:12px 1px !important}
+    body .voice-stage .transcript-line>span {font-size:11px !important}
+    body .voice-stage .transcript-line>b {font-size:12px !important}
+    body .voice-stage .voice-demo-disclaimer {font-size:10px !important}
+  }
 </style>
 </head>
 <body>
