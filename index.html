@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-video-first">
+  <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-video-sound">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -997,6 +997,13 @@
     body .voice-stage .voice-demo-disclaimer {font-size:10px !important}
   }
 </style>
+<style id="crownos-hero-audio-style">
+  .hero-demo-enable-sound{cursor:pointer}
+  .hero-demo-enable-sound.sound-enabled{background:#e9f3eb!important;color:#52775c!important;border-color:#d2e5d5!important}
+  .hero-demo-enable-sound:disabled{cursor:default;opacity:1}
+  .hero-demo-sound.sound-enabled{background:#edf6ef;color:#477454;border-color:#d5e8d8}
+  .hero-demo-sound:focus-visible,.hero-demo-enable-sound:focus-visible{outline:3px solid #9fcaaa;outline-offset:3px}
+</style>
 </head>
 <body>
   <header class="site-header" id="top">
@@ -1027,7 +1034,7 @@
           <p class="hero-lead">See how appointments, patient records, treatment, billing and voice-assisted work move together in CrownOS.</p>
           <div class="hero-actions">
             <a class="button button-lime" href="#workspace">Explore the workspace <span>↗</span></a>
-            <button class="button button-outline js-play-demo" type="button">Watch with sound <span>▶</span></button>
+            <button class="button button-outline hero-demo-enable-sound" type="button">Play with sound <span>▶</span></button>
           </div>
           <div class="hero-proof"><span class="status-dot"></span> A real CrownOS product walkthrough · Preview starts muted.</div>
           <div class="hero-demo-chapters" aria-label="Jump to product areas">
@@ -1052,8 +1059,8 @@
                 allow="autoplay; encrypted-media; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen></iframe>
-              <div class="hero-demo-video-tag"><span>CROWNOS / PRODUCT DEMO</span><span>PREVIEW · MUTED</span></div>
-              <button class="hero-demo-sound js-play-demo" type="button"><span>▶</span> Watch with sound</button>
+              <div class="hero-demo-video-tag"><span>CROWNOS / PRODUCT DEMO</span><span id="hero-demo-audio-state">PREVIEW · MUTED</span></div>
+              <button class="hero-demo-sound hero-demo-enable-sound" type="button"><span>▶</span> Turn sound on</button>
             </div>
           </div>
           <div class="hero-demo-caption">
@@ -1579,5 +1586,40 @@
   }
   @media(prefers-reduced-motion:reduce){.hero-demo-playing i{animation:none!important}.demo-chapter:hover{transform:none}}
 </style>
+<script id="crownos-hero-audio-control">
+(function(){
+  const player=document.getElementById("hero-demo-iframe");
+  const buttons=document.querySelectorAll(".hero-demo-enable-sound");
+  const state=document.getElementById("hero-demo-audio-state");
+  if(!player||!buttons.length)return;
+  let soundEnabled=false;
+  function playWithSound(){
+    if(soundEnabled)return;
+    soundEnabled=true;
+    const videoId="FlCVi_g_LgU";
+    const params=new URLSearchParams({
+      autoplay:"1",
+      mute:"0",
+      loop:"1",
+      playlist:videoId,
+      controls:"1",
+      modestbranding:"1",
+      playsinline:"1",
+      rel:"0"
+    });
+    player.src="https://www.youtube-nocookie.com/embed/"+videoId+"?"+params.toString();
+    if(state)state.textContent="PLAYING · SOUND ON";
+    buttons.forEach(button=>{
+      button.disabled=true;
+      button.setAttribute("aria-label","Sound enabled for the CrownOS product walkthrough");
+      button.innerHTML="<span>✓</span> Sound enabled";
+      button.classList.add("sound-enabled");
+    });
+    const proof=document.querySelector(".hero-demo-copy .hero-proof");
+    if(proof)proof.innerHTML='<span class="status-dot"></span> Sound is on · Use the video controls to adjust volume.';
+  }
+  buttons.forEach(button=>button.addEventListener("click",playWithSound));
+})();
+</script>
 </body>
 </html>
