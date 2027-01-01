@@ -1819,5 +1819,19 @@
   buttons.forEach(button=>button.addEventListener("click",playWithSound));
 })();
 </script>
+
+<style id="crownos-closing-orbit-motion">
+  .closing-orbit::after{
+    content:"";position:absolute;inset:-2px;border-radius:50%;
+    background:conic-gradient(from 0deg,transparent 0deg 232deg,rgba(101,190,151,.10) 248deg,rgba(103,214,169,.72) 270deg,#8cefc0 286deg,#d9f76a 298deg,rgba(140,239,192,.18) 310deg,transparent 326deg 360deg);
+    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+    mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+    filter:drop-shadow(0 0 5px rgba(95,211,159,.72)) drop-shadow(0 0 15px rgba(95,211,159,.34));
+    transform-origin:center;animation:crownos-orbit-anticlockwise 22s linear infinite;pointer-events:none;
+  }
+  @keyframes crownos-orbit-anticlockwise{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
+  @media(prefers-reduced-motion:reduce){.closing-orbit::after{animation:none}}
+</style>
+
 </body>
 </html>
