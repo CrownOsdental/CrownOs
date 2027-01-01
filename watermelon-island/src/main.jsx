@@ -5,179 +5,195 @@ import { ContinuousTabs } from "@/components/watermelon/continuous-tabs";
 import "./styles.css";
 
 const TABS = [
-  { id: "schedule", label: "Appointments" },
-  { id: "patient", label: "Patient records" },
-  { id: "billing", label: "Treatment & billing" },
-  { id: "voice", label: "Voice workflow" }
+  { id: "schedule", label: "Overview" },
+  { id: "patient", label: "Patients" },
+  { id: "billing", label: "Billing" },
+  { id: "voice", label: "Voice entry" }
 ];
 
-function Status({ children, tone = "green" }) {
-  return <span className={"workspace-status " + tone}><i />{children}</span>;
+function Tag({ children, tone = "green" }) {
+  return <span className={"workspace-tag " + tone}><i />{children}</span>;
 }
 
-function SchedulePanel() {
+function Appointments() {
   const rows = [
-    ["09:30", "AS", "A. Sharma", "Consultation", "CONFIRMED", "green"],
-    ["10:15", "RK", "R. Kumar", "Review visit", "AWAITING", "amber"],
-    ["11:00", "MS", "M. Singh", "Cleaning", "CONFIRMED", "green"],
-    ["11:45", "PD", "P. Das", "Follow-up", "SCHEDULED", "blue"]
+    ["09:30", "AS", "Ananya Sharma", "Consultation", "Confirmed", "green"],
+    ["10:15", "RK", "Rahul Kumar", "Review visit", "Awaiting", "amber"],
+    ["11:00", "MS", "Meera Singh", "Cleaning", "Confirmed", "green"],
+    ["11:45", "PD", "Priya Das", "Follow-up", "Scheduled", "blue"]
   ];
   return (
-    <div className="workspace-panel schedule-panel">
-      <div className="workspace-panel-heading">
-        <div><span className="workspace-overline">TODAY / DAY VIEW</span><h3>Clinic schedule</h3><p>Appointments and their next actions.</p></div>
-        <div className="workspace-date">01 <small>JAN<br/>2027</small></div>
-      </div>
-      <div className="workspace-metrics">
-        <div><span>Appointments</span><b>16</b><small>Scheduled today</small></div>
-        <div><span>To confirm</span><b>03</b><small>Awaiting a response</small></div>
-        <div><span>Follow-ups</span><b>09</b><small>Need attention</small></div>
-      </div>
-      <div className="workspace-table">
-        <div className="workspace-table-head"><span>TIME</span><span>PATIENT</span><span>VISIT</span><span>STATUS</span></div>
-        {rows.map((row) => (
-          <div className="workspace-table-row" key={row[0]}>
-            <time>{row[0]}</time>
-            <div className="workspace-patient-cell"><span className={"workspace-monogram " + row[1].toLowerCase()}>{row[1]}</span><b>{row[2]}</b></div>
-            <span className="workspace-visit">{row[3]}</span>
-            <Status tone={row[5]}>{row[4]}</Status>
-          </div>
-        ))}
-      </div>
-      <div className="workspace-panel-foot"><span>ILLUSTRATIVE SCHEDULE</span><span>APPOINTMENT DESK / 01</span></div>
+    <div className="clinic-appointments-card">
+      <div className="clinic-card-head"><div><span className="clinic-kicker">YOUR DAY</span><h3>Upcoming appointments</h3></div><button type="button" className="clinic-quiet-action">View schedule ↗</button></div>
+      <div className="clinic-table-head"><span>TIME</span><span>PATIENT</span><span>VISIT</span><span>STATUS</span></div>
+      {rows.map((row) => (
+        <div className="clinic-appointment-row" key={row[0]}>
+          <time>{row[0]}</time>
+          <span className="clinic-patient"><i className={"clinic-initials " + row[1].toLowerCase()}>{row[1]}</i><b>{row[2]}</b></span>
+          <span className="clinic-visit">{row[3]}</span>
+          <Tag tone={row[5]}>{row[4]}</Tag>
+        </div>
+      ))}
+      <div className="clinic-card-foot"><span>ILLUSTRATIVE SAMPLE DATA</span><span>OPEN SCHEDULE ↗</span></div>
     </div>
   );
 }
 
-function PatientPanel() {
+function ClinicPulse() {
   return (
-    <div className="workspace-panel patient-panel">
-      <div className="workspace-panel-heading">
-        <div><span className="workspace-overline">PATIENT FILE / SAMPLE RECORD</span><h3>Patient context, together.</h3><p>Keep the information around a visit close at hand.</p></div>
-        <Status>RECORD VIEW</Status>
+    <div className="clinic-pulse-card">
+      <div className="clinic-card-head"><div><span className="clinic-kicker">CLINIC PULSE</span><h3>Today’s focus</h3></div><span className="clinic-pulse-mark">✳</span></div>
+      <div className="clinic-pulse-visual">
+        <div className="clinic-progress-ring"><div><b>75%</b><small>DAY PLAN</small></div></div>
+        <div><strong>On track</strong><p>12 of 16 appointments confirmed.</p></div>
       </div>
-      <div className="patient-profile">
-        <div className="patient-avatar">SP</div>
-        <div className="patient-profile-copy"><b>Sample patient</b><span>Patient profile · Illustrative details</span></div>
-        <div className="patient-profile-id"><span>RECORD ID</span><b>CR-000128</b></div>
+      <div className="clinic-pulse-divider" />
+      <div className="clinic-pulse-row"><span><i className="clinic-dot teal" />Confirmed</span><b>12</b></div>
+      <div className="clinic-pulse-row"><span><i className="clinic-dot sand" />Needs confirmation</span><b>04</b></div>
+      <div className="clinic-quick-note"><span>✳</span><div><small>QUICK ACTION</small><b>Capture a patient note</b><p>Try the voice workflow below.</p></div><i>↗</i></div>
+    </div>
+  );
+}
+
+function OverviewPanel() {
+  const stats = [
+    ["Appointments today", "16", "12 confirmed · 4 remaining", 75],
+    ["Patients in clinic", "08", "3 checked in · 2 next", 46],
+    ["Pending follow-ups", "09", "4 due today · 5 upcoming", 58],
+    ["Collections today", "₹ 18,400", "₹ 12,000 received · sample figures", 65]
+  ];
+  return (
+    <div className="clinic-overview-panel">
+      <div className="clinic-overview-heading">
+        <div><span className="clinic-kicker">YOUR CLINIC AT A GLANCE</span><h2>Good morning, Dr. Mehta <span>✳</span></h2><p>Here’s what needs your attention today.</p></div>
+        <button type="button" className="clinic-date-chip">Today <span>⌄</span></button>
       </div>
-      <div className="patient-details-grid">
-        <div className="patient-detail-card"><span className="workspace-overline">VISIT HISTORY</span><b>Previous visits</b><p>Consultation · Review · Treatment</p><div className="patient-detail-line"><i style={{width:"72%"}}/></div><small>History kept with the record</small></div>
-        <div className="patient-detail-card"><span className="workspace-overline">CLINICAL NOTES</span><b>Patient information</b><p>Visit notes and clinical details</p><div className="patient-note-lines"><i/><i/><i/></div><small>Review before updating</small></div>
-        <div className="patient-detail-card patient-detail-wide"><span className="workspace-overline">DENTAL IMAGING</span><b>Images attached to the patient file</b><p>Relevant dental images accessible in patient context.</p><Status tone="blue">IMAGING CONNECTED</Status></div>
+      <div className="clinic-stat-grid">
+        {stats.map((s, i) => (
+          <motion.article className={"clinic-stat-card " + (i === 3 ? "highlight" : "")} key={s[0]} initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{delay:i*.07,duration:.45}}>
+            <span>{s[0]} <i>↗</i></span><b>{s[1]}</b><small>{s[2]}</small><div className="clinic-stat-track"><i style={{width:s[3]+"%"}} /></div>
+          </motion.article>
+        ))}
       </div>
-      <div className="workspace-panel-foot"><span>ILLUSTRATIVE PATIENT FILE</span><span>PATIENT MANAGEMENT / 02</span></div>
+      <div className="clinic-overview-grid"><Appointments/><ClinicPulse/></div>
+    </div>
+  );
+}
+
+function PatientsPanel() {
+  return (
+    <div className="clinic-detail-panel">
+      <div className="clinic-detail-heading"><span className="clinic-kicker">PATIENT FILES / SAMPLE VIEW</span><h2>Patient context, together.</h2><p>Visit history, notes and imaging stay close to each patient record.</p></div>
+      <div className="clinic-patient-profile"><div className="clinic-large-avatar">AS</div><div><b>Ananya Sharma</b><small>Sample patient · CR-000128</small></div><Tag>RECORD VIEW</Tag></div>
+      <div className="clinic-patient-cards">
+        <article><span>VISIT HISTORY</span><b>3 previous visits</b><p>Consultation · Review · Treatment</p><div className="clinic-mini-track"><i style={{width:"72%"}}/></div></article>
+        <article><span>CLINICAL NOTES</span><b>Latest visit note</b><p>Tooth sensitivity reported during review.</p><div className="clinic-note-bars"><i/><i/><i/></div></article>
+        <article className="clinic-patient-wide"><span>DENTAL IMAGING</span><b>Images attached to patient file</b><p>Relevant imaging remains accessible alongside patient information.</p><Tag tone="blue">IMAGING CONNECTED</Tag></article>
+      </div>
+      <p className="clinic-demo-disclaimer">Illustrative patient information. No live patient data is shown.</p>
     </div>
   );
 }
 
 function BillingPanel() {
   return (
-    <div className="workspace-panel billing-panel">
-      <div className="workspace-panel-heading">
-        <div><span className="workspace-overline">TREATMENT DESK / SAMPLE VIEW</span><h3>Plan, invoice, payment.</h3><p>Keep the financial side of a treatment visible.</p></div>
-        <Status tone="amber">PAYMENT PENDING</Status>
-      </div>
-      <div className="billing-layout">
-        <div className="billing-items">
-          <div className="billing-table-head"><span>TREATMENT ITEM</span><span>STATUS</span></div>
-          <div className="billing-item"><div><b>Consultation</b><small>Initial visit</small></div><Status>COMPLETED</Status></div>
-          <div className="billing-item"><div><b>Treatment plan</b><small>Proposed care</small></div><Status tone="blue">IN REVIEW</Status></div>
-          <div className="billing-item"><div><b>Follow-up visit</b><small>Next appointment</small></div><Status tone="amber">UPCOMING</Status></div>
-          <div className="billing-item"><div><b>Invoice</b><small>Linked to patient record</small></div><Status>CREATED</Status></div>
+    <div className="clinic-detail-panel">
+      <div className="clinic-detail-heading"><span className="clinic-kicker">TREATMENT DESK / SAMPLE VIEW</span><h2>Plan, invoice, payment.</h2><p>Keep the financial side of a treatment in the same picture.</p></div>
+      <div className="clinic-billing-grid">
+        <div className="clinic-billing-list">
+          {[["Consultation","Initial visit","Completed","green"],["Treatment plan","Proposed care","In review","blue"],["Follow-up visit","Next appointment","Upcoming","amber"],["Invoice","Linked to patient record","Created","green"]].map((x)=> <div className="clinic-billing-row" key={x[0]}><div><b>{x[0]}</b><small>{x[1]}</small></div><Tag tone={x[3]}>{x[2]}</Tag></div>)}
         </div>
-        <div className="billing-summary">
-          <span className="workspace-overline">PAYMENT SUMMARY</span>
-          <small>Illustrative amount</small>
-          <b>₹ 12,000</b>
-          <div className="billing-progress"><i /></div>
-          <div className="billing-legend"><span><i className="paid-dot"/>Received</span><b>₹ 4,000</b></div>
-          <div className="billing-legend"><span><i className="pending-dot"/>Pending</span><b>₹ 8,000</b></div>
-        </div>
+        <div className="clinic-payment-card"><span className="clinic-kicker">PAYMENT SUMMARY</span><small>Illustrative amount</small><strong>₹ 12,000</strong><div className="clinic-payment-track"><i/></div><div><span>Received</span><b>₹ 4,000</b></div><div><span>Pending</span><b>₹ 8,000</b></div></div>
       </div>
-      <div className="workspace-panel-foot"><span>ILLUSTRATIVE BILLING VIEW</span><span>TREATMENT & BILLING / 03</span></div>
+      <p className="clinic-demo-disclaimer">Sample billing figures for interface demonstration only.</p>
     </div>
   );
 }
 
 function VoicePanel() {
+  const [phase,setPhase]=useState("ready");
+  const [message,setMessage]=useState("Tap the microphone to run a sample capture.");
+  function start() {
+    if (phase==="listening"||phase==="transcribing") return;
+    setPhase("listening");setMessage("Listening to a sample entry…");
+    window.setTimeout(()=>{setPhase("transcribing");setMessage("Transcribing and organising the sample details…");},1000);
+    window.setTimeout(()=>{setPhase("review");setMessage("Sample captured. Review the details before saving.");},2400);
+  }
+  function reset(){setPhase("ready");setMessage("Tap the microphone to run a sample capture.");}
   return (
-    <div className="workspace-panel voice-panel-react">
-      <div className="workspace-panel-heading">
-        <div><span className="workspace-overline">VOICE ASSISTANT / SAMPLE FLOW</span><h3>Capture. Review. Save.</h3><p>Voice helps the team record details without typing every field.</p></div>
-        <Status tone="blue">REVIEW STEP</Status>
+    <div className="clinic-detail-panel">
+      <div className="clinic-detail-heading"><span className="clinic-kicker">VOICE ASSISTANT / SAMPLE FLOW</span><h2>Capture. Review. Save.</h2><p>A simulated voice workflow with a review step before the sample record is saved.</p></div>
+      <div className={"clinic-voice-demo " + phase}>
+        <button type="button" className="clinic-voice-mic" onClick={start} disabled={phase==="listening"||phase==="transcribing"} aria-label="Run sample voice capture"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-4 0h8"/></svg></button>
+        <div className="clinic-voice-wave">{Array.from({length:21},(_,i)=><i key={i} style={{"--wave":(8+(i*9)%25)+"px"}}/>)}</div>
+        <b>{phase==="ready"?"TAP TO START":phase==="listening"?"LISTENING TO SAMPLE":phase==="transcribing"?"TRANSCRIBING":"SAMPLE CAPTURED"}</b>
+        <p>{message}</p>
       </div>
-      <div className="voice-react-layout">
-        <div className="voice-react-capture">
-          <div className="voice-react-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-4 0h8"/></svg></div>
-          <div className="voice-react-wave">{Array.from({length:25},(_,i)=><i key={i} style={{"--bar":(8+(i*7)%28)+"px"}}/>)}</div>
-          <span>VOICE INPUT / READY</span>
-        </div>
-        <div className="voice-react-review">
-          <div className="voice-react-review-head"><b>Draft patient update</b><Status tone="amber">NOT SAVED</Status></div>
-          <div className="voice-react-field"><span>Patient</span><b>New patient entry</b></div>
-          <div className="voice-react-field"><span>Age</span><b>Awaiting confirmation</b></div>
-          <div className="voice-react-field"><span>Visit details</span><b>Consultation note captured</b></div>
-          <div className="voice-react-review-note">Review the captured details before saving to the patient record.</div>
-        </div>
+      <div className="clinic-voice-review">
+        <div><span>Patient</span><b>{phase==="review"||phase==="saved"?"Ananya Sharma":"Waiting for sample"}</b></div>
+        <div><span>Age</span><b>{phase==="review"||phase==="saved"?"28 years":"—"}</b></div>
+        <div><span>Visit note</span><b>{phase==="review"||phase==="saved"?"Tooth sensitivity · lower-right molar":"Not captured"}</b></div>
+        <div><span>Next action</span><b>{phase==="review"||phase==="saved"?"Consultation · Review X-ray":"Awaiting sample"}</b></div>
       </div>
-      <div className="workspace-panel-foot"><span>ILLUSTRATIVE VOICE FLOW</span><span>VOICE ASSISTANT / 04</span></div>
+      <div className="clinic-voice-actions">
+        {phase==="ready"&&<button type="button" onClick={start}>Start sample capture</button>}
+        {phase==="review"&&<button type="button" onClick={()=>{setPhase("saved");setMessage("Demo saved on this page only. No real patient record was created.");}}>Save demo record</button>}
+        {phase==="saved"&&<Tag tone="green">DEMO SAVED</Tag>}
+        {(phase==="review"||phase==="saved")&&<button type="button" className="secondary" onClick={reset}>Try again</button>}
+      </div>
+      <p className="clinic-demo-disclaimer">Demo simulation · no microphone audio is recorded · no data is sent or stored.</p>
     </div>
   );
 }
 
 function WorkspaceExplorer() {
-  const [active, setActive] = useState("schedule");
-  const title = {
-    schedule: "The appointment desk",
-    patient: "The patient record",
-    billing: "Treatment and billing",
-    voice: "The voice workflow"
-  }[active];
-
-  const renderPanel = () => {
-    if (active === "patient") return <PatientPanel />;
-    if (active === "billing") return <BillingPanel />;
-    if (active === "voice") return <VoicePanel />;
-    return <SchedulePanel />;
-  };
-
+  const [active,setActive]=useState("schedule");
+  const titles={schedule:"Clinic overview",patient:"Patient records",billing:"Treatment & billing",voice:"Voice workflow"};
+  const panel=active==="patient"?<PatientsPanel/>:active==="billing"?<BillingPanel/>:active==="voice"?<VoicePanel/>:<OverviewPanel/>;
   return (
     <MotionConfig reducedMotion="user">
-      <div className="workspace-frame">
+      <div className="workspace-showcase-frame">
         <div className="workspace-window-bar">
           <div className="workspace-window-dots"><i/><i/><i/></div>
-          <div className="workspace-location">app.crownos / clinic</div>
-          <div className="workspace-window-state"><i/> CLINIC WORKSPACE</div>
+          <div className="workspace-location">app.crownos.in / clinic</div>
+          <div className="workspace-window-state"><i/> SAMPLE WORKSPACE</div>
         </div>
-        <div className="workspace-main-head">
-          <div className="workspace-brand"><span className="workspace-brand-mark">C</span><b>CrownOS</b><small>CLINIC WORKSPACE</small></div>
-          <span className="workspace-main-caption">A SAMPLE VIEW OF THE PRODUCT</span>
+        <div className="workspace-showcase-app">
+          <aside className="workspace-sidebar">
+            <div className="workspace-brand"><span className="workspace-brand-mark">C</span><b>CrownOS</b></div>
+            <small className="workspace-sidebar-label">WORKSPACE</small>
+            {["Overview","Appointments","Patients","Treatment & billing","Follow-ups"].map((name,i)=><div className={"workspace-sidebar-link "+(i===0?"active":"")} key={name}><span>{["⌂","▦","◎","▤","↗"][i]}</span>{name}</div>)}
+            <div className="workspace-sidebar-user"><i>DM</i><span><b>Dr. Mehta</b><small>Clinic owner</small></span><em>···</em></div>
+          </aside>
+          <main className="workspace-showcase-main">
+            <div className="workspace-showcase-top"><span>CLINIC / {active.toUpperCase()}</span><span><i/> All systems ready</span><time>Thursday, 01 January 2027</time></div>
+            <div className="workspace-tabs">
+              <ContinuousTabs tabs={TABS} defaultActiveId="schedule" onChange={setActive}/>
+            </div>
+            <div className="workspace-content-heading"><div><span className="workspace-overline">EXPLORE THE WORKSPACE</span><b>{titles[active]}</b></div><span className="workspace-sample-chip">ILLUSTRATIVE SAMPLE</span></div>
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div key={active} className="workspace-rendered-panel"
+                initial={{opacity:0,y:10}} animate={{opacity:1,y:0}} exit={{opacity:0,y:-6}}
+                transition={{duration:.3,ease:[.22,.68,.25,1]}}>
+                {panel}
+              </motion.div>
+            </AnimatePresence>
+          </main>
         </div>
-        <div className="workspace-control-row">
-          <div className="workspace-current-title"><span>EXPLORE THE WORKSPACE</span><b>{title}</b></div>
-          <div className="workspace-tabs">
-            <ContinuousTabs tabs={TABS} defaultActiveId="schedule" onChange={setActive}/>
-          </div>
-        </div>
-        <div className="workspace-panel-holder">
-          <AnimatePresence mode="wait" initial={false}>
-            <motion.div
-              key={active}
-              className="workspace-transition"
-              initial={{opacity:0,y:14,filter:"blur(6px)"}}
-              animate={{opacity:1,y:0,filter:"blur(0px)"}}
-              exit={{opacity:0,y:-8,filter:"blur(3px)"}}
-              transition={{duration:0.34,ease:[0.2,0.72,0.2,1]}}
-            >
-              {renderPanel()}
-            </motion.div>
-          </AnimatePresence>
-        </div>
+        <div className="workspace-floating-note note-patient"><i>✓</i><span><b>Patient file updated</b><small>Sample workflow complete</small></span></div>
+        <div className="workspace-floating-note note-followup"><i>↗</i><span><b>Follow-up in view</b><small>Next patient touchpoint</small></span></div>
       </div>
     </MotionConfig>
   );
 }
 
-const mount = document.getElementById("product-react-root");
-if (mount) createRoot(mount).render(<WorkspaceExplorer />);
+const mount=document.getElementById("product-react-root");
+if(mount){
+  try{
+    createRoot(mount).render(<WorkspaceExplorer/>);
+    mount.dataset.reactMounted="true";
+  }catch(error){
+    console.error("CrownOS workspace preview failed to mount:",error);
+    mount.dataset.reactMounted="failed";
+  }
+}

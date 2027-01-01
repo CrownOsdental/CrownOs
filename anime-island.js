@@ -134,3 +134,60 @@ document.querySelectorAll(".intro-row, .team-role").forEach((item) => {
   item.addEventListener("mouseenter", () => animate(item, { translateX: 2, duration: 360, ease: "out(3)" }));
   item.addEventListener("mouseleave", () => animate(item, { translateX: 0, duration: 260, ease: "out(3)" }));
 });
+
+
+/* Animated clinic preview + voice interaction feedback */
+if (!reduceMotion) {
+  const previewCards = document.querySelectorAll(
+    ".clinic-preview-fallback .preview-stat, .clinic-preview-fallback .preview-appointment, .clinic-preview-fallback .preview-focus-card, .workspace-showcase-frame .clinic-stat-card"
+  );
+  if (previewCards.length) {
+    animate(previewCards, {
+      opacity: [0, 1],
+      translateY: [12, 0],
+      delay: stagger(75, { start: 180 }),
+      duration: 850,
+      ease: "out(2)"
+    });
+  }
+
+  const floatingNotes = document.querySelectorAll(
+    ".preview-float-note, .workspace-floating-note"
+  );
+  if (floatingNotes.length) {
+    animate(floatingNotes, {
+      opacity: [0, 1],
+      translateY: [10, 0],
+      delay: stagger(180, { start: 420 }),
+      duration: 1050,
+      ease: "out(2)"
+    });
+  }
+
+  const previewFrame = document.querySelector(
+    ".clinic-preview-fallback, .workspace-showcase-frame"
+  );
+  if (previewFrame) {
+    animate(previewFrame, {
+      boxShadow: [
+        "0 24px 66px rgba(53,88,67,.06)",
+        "0 30px 82px rgba(53,88,67,.105)",
+        "0 24px 66px rgba(53,88,67,.06)"
+      ],
+      duration: 6200,
+      loop: true,
+      ease: "inOutSine"
+    });
+  }
+}
+
+const voiceDemoMic = document.getElementById("voice-demo-mic");
+if (voiceDemoMic && !reduceMotion) {
+  voiceDemoMic.addEventListener("click", () => {
+    animate(voiceDemoMic, {
+      scale: [1, .92, 1.04, 1],
+      duration: 520,
+      ease: "out(3)"
+    });
+  });
+}
