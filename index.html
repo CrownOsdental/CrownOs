@@ -25,7 +25,7 @@
   <meta name="twitter:image" content="https://crownosdental.github.io/CrownOs/crownos.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Nunito+Sans:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="watermelon-runtime/watermelon-island.css?v=20270101-full-redesign">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
@@ -569,6 +569,208 @@
     }
     @media(prefers-reduced-motion:reduce){
       .ribbon-track{animation:none}
+    }
+  </style>
+  <style id="crownos-soft-light-finish">
+    :root{
+      color-scheme:light;
+      --bg:#f8faf8;--bg-2:#f2f7f4;--bg-3:#edf4f0;--surface:#ffffff;
+      --text:#344740;--muted:#718078;--dim:#89958e;--line:#e4ece7;
+      --lime:#4d8f89;--cyan:#85bdb4;--sans:'Nunito Sans',sans-serif;
+      --display:'Nunito Sans',sans-serif;--ease:cubic-bezier(.22,.68,.25,1);
+    }
+    html,body{background:#f8faf8;color:#344740;font-family:'Nunito Sans',sans-serif}
+    body{font-size:15px;line-height:1.72;font-weight:400;letter-spacing:.005em}
+    h1,h2,h3,h4,p,a,button,small,summary{font-family:'Nunito Sans',sans-serif}
+    h1,h2,h3,h4{font-weight:650;letter-spacing:-.045em}
+    p{letter-spacing:.005em}
+    .wrap{width:min(calc(100% - 72px),1240px)}
+    .site-header{height:78px;background:rgba(250,252,250,.88);border-bottom:1px solid rgba(57,88,74,.08);box-shadow:0 5px 24px rgba(55,86,70,.035);backdrop-filter:blur(20px)}
+    .brand{font-family:'Nunito Sans',sans-serif;font-size:17px;font-weight:800;letter-spacing:-.04em;color:#40564c}
+    .brand img{width:30px;height:30px}
+    .brand-accent{color:#4d8f89}
+    .nav-links{gap:30px}
+    .nav-links a{font:600 12px 'Nunito Sans',sans-serif;letter-spacing:.01em;color:#74827a}
+    .nav-links a:hover{color:#367e78}
+    .nav-contact{font:650 12px 'Nunito Sans',sans-serif;letter-spacing:0;color:#367e78;border:1px solid #dceae3;border-radius:999px;padding:10px 15px;gap:10px}
+    .nav-contact:hover{gap:13px;background:#f0f7f3}
+    .menu-toggle{border-radius:12px;background:#fff;border-color:#e1eae4}
+    .menu-toggle i{background:#52665c}
+    .hero{min-height:790px;height:min(94svh,900px);padding:128px 0 75px;background:#f5f9f6}
+    .hero-art{background:radial-gradient(ellipse at 76% 43%,#e3f1eb 0%,#edf5f1 44%,#f7faf8 78%)}
+    .hero-tooth{right:6%;width:min(38vw,500px);filter:drop-shadow(0 18px 34px rgba(68,120,99,.1))}
+    .hero-art-shade{background:linear-gradient(90deg,#f7faf8 0%,rgba(247,250,248,.97) 27%,rgba(247,250,248,.83) 43%,rgba(247,250,248,.12) 70%,transparent 100%),linear-gradient(0deg,rgba(247,250,248,.62),transparent 25%,transparent 78%,rgba(247,250,248,.2)}
+    .hero-scan-ring{border-color:rgba(98,164,148,.16)}
+    .hero-scan-ring-b{border-color:rgba(98,164,148,.1)}
+    .hero-scan-cross{border-color:#8dbbb0;box-shadow:0 0 10px rgba(98,164,148,.18)}
+    .hero-inner{min-height:575px}
+    .eyebrow{font:650 11px 'Nunito Sans',sans-serif;letter-spacing:.11em;color:#789087}
+    .eyebrow-line{background:#6aa59a}
+    .hero-title{font:700 clamp(58px,6.7vw,88px)/1.02 'Nunito Sans',sans-serif;letter-spacing:-.065em;color:#394d44;margin:28px 0 22px}
+    .hero-title-accent{color:#4d8f89}
+    .hero-lead{font:400 16px/1.8 'Nunito Sans',sans-serif;color:#76867d;max-width:490px}
+    .hero-actions{gap:13px;margin-top:30px}
+    .button{height:50px;border-radius:12px;padding:0 20px;font:650 13px 'Nunito Sans',sans-serif;letter-spacing:0;gap:18px;box-shadow:0 5px 14px rgba(40,95,77,.04)}
+    .button:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(40,95,77,.09)}
+    .button-lime{background:#4d8f89;border-color:#4d8f89;color:#fff}
+    .button-lime:hover{background:#3c7f79;border-color:#3c7f79}
+    .button-outline{background:rgba(255,255,255,.74);border:1px solid #dce8e1;color:#60746a}
+    .button-outline:hover{background:#fff;border-color:#b8d5cb;color:#397e77}
+    .hero-proof{font:500 12px 'Nunito Sans',sans-serif;color:#89958d}
+    .status-dot{background:#78b5a6;box-shadow:0 0 0 4px rgba(120,181,166,.13)}
+    .hero-bottom{border-color:#e1ebe4;color:#8a9790;font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+    .hero-index b,.hero-capabilities i{color:#4d8f89}
+    .hero-index span{background:#d2dfd7}
+    .hero-capabilities{color:#849189}
+    .hero-side-note{color:#9ba9a0;font:600 8px 'IBM Plex Mono',monospace}
+    .hero-side-note span{color:#4d8f89}
+    .capability-ribbon{height:54px;background:#eef5f1;border-top:1px solid #e4ede7;border-bottom:1px solid #e4ede7}
+    .ribbon-track{font:650 9px 'IBM Plex Mono',monospace;letter-spacing:.1em;color:#87958c;gap:38px}
+    .ribbon-track b{color:#75a99a}
+    .section{padding:126px 0}
+    .section-index{font:600 9px 'IBM Plex Mono',monospace;letter-spacing:.09em;color:#91a097}
+    .section-index span:first-child{color:#60958b}
+    .section-index i{background:#d9e5dd}
+    .eyebrow{letter-spacing:.09em}
+    .intro-section,.team-section{background:#fff}
+    .workspace-section,.timeline-section,.faq-section{background:#f4f8f5}
+    .voice-section{background:#edf5f1;border-color:#e4ece7}
+    .imaging-section,.demo-section{background:#fafcfb}
+    .intro-copy h2,.section-head h2,.voice-copy h2,.imaging-copy h2,.demo-copy h2,.faq-intro h2{
+      font:700 clamp(41px,4.9vw,62px)/1.12 'Nunito Sans',sans-serif;letter-spacing:-.06em;color:#40554b
+    }
+    .intro-copy h2 em,.section-head h2 em,.voice-copy h2 em,.imaging-copy h2 em,.demo-copy h2 em,.faq-intro h2 em{color:#5b9990;font-style:normal}
+    .section-lead,.section-description{font:400 15px/1.85 'Nunito Sans',sans-serif;color:#7d8b83}
+    .intro-layout{column-gap:85px;row-gap:54px}
+    .intro-list{border-color:#e8efea}
+    .intro-row{grid-template-columns:34px 1fr 20px;gap:17px;padding:23px 0;border-color:#edf2ee}
+    .row-number{font:650 11px 'IBM Plex Mono',monospace;color:#7aa79a}
+    .intro-row h3{font:700 19px 'Nunito Sans',sans-serif;letter-spacing:-.03em;color:#4b6055}
+    .intro-row p{font:400 13px/1.8 'Nunito Sans',sans-serif;color:#89968e}
+    .row-arrow{color:#a0b0a6}
+    .row-arrow:hover,.intro-row:hover .row-arrow{color:#4d8f89}
+    .section-head{margin-bottom:48px;gap:32px}
+    .product-fallback{border-radius:20px;background:#fff;border-color:#e4ece7;box-shadow:0 22px 60px rgba(48,84,65,.06)}
+    .fallback-top{border-color:#edf2ee;color:#95a198}
+    .fallback-body strong{font:700 34px 'Nunito Sans',sans-serif;color:#53685c}
+    .fallback-body p{font:400 13px 'Nunito Sans',sans-serif;color:#95a097}
+    .workspace-disclaimer{font:500 11px 'Nunito Sans',sans-serif;color:#98a39b}
+    .workspace-disclaimer span{font:650 9px 'IBM Plex Mono',monospace;color:#60958b}
+    .voice-copy .section-index,.imaging-copy .section-index,.demo-copy .section-index{margin-bottom:45px}
+    .voice-points,.imaging-facts{border-color:#dce9e1}
+    .voice-points>div,.imaging-facts>div{border-color:#dfeae3;padding:16px 0}
+    .voice-points span,.imaging-facts span{font:600 10px 'IBM Plex Mono',monospace;color:#6ca296}
+    .voice-points p,.imaging-facts p{font:400 13px/1.8 'Nunito Sans',sans-serif;color:#6f8177}
+    .text-link{font:650 12px 'Nunito Sans',sans-serif;letter-spacing:0;color:#4d8f89;border-color:#cfe1d8;gap:20px}
+    .text-link:hover{gap:25px}
+    .voice-stage{border:1px solid #e0ebe4;border-radius:22px;background:linear-gradient(145deg,#fff,#f5faf7);box-shadow:0 25px 65px rgba(51,91,70,.07);min-height:545px;padding:22px}
+    .voice-stage:before{opacity:.24;background-image:linear-gradient(rgba(105,156,134,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(105,156,134,.055) 1px,transparent 1px);background-size:42px 42px}
+    .voice-stage-top{color:#829188;font:600 8px 'IBM Plex Mono',monospace;letter-spacing:.08em}
+    .voice-stage-top i{background:#70aa9e;box-shadow:none}
+    .voice-orbit{border-color:rgba(97,166,153,.18)}
+    .voice-orbit-two{border-color:rgba(97,166,153,.11)}
+    .voice-mic{border-color:#c6ddd2;border-radius:24px;color:#4e9489;background:#fff;box-shadow:0 12px 28px rgba(64,123,99,.1)}
+    .voice-waveform i{background:#77b0a2;box-shadow:none;border-radius:4px}
+    .voice-listening{font:600 8px 'IBM Plex Mono',monospace;color:#7d9b8d;letter-spacing:.1em}
+    .voice-transcript{border:1px solid #e4ece7;border-radius:13px;background:rgba(255,255,255,.94);box-shadow:0 9px 25px rgba(45,80,60,.05);padding:18px 20px}
+    .transcript-head{border-color:#edf2ee;color:#7d8d83;font:600 8px 'IBM Plex Mono',monospace}
+    .transcript-state{color:#548f83}
+    .transcript-state i{background:#77b4a6}
+    .transcript-line{border-color:#f0f4f1;font:400 11px 'Nunito Sans',sans-serif}
+    .transcript-line span{color:#9aa59d}
+    .transcript-line b{color:#607268;font-weight:600}
+    .voice-stage-foot{font:600 8px 'IBM Plex Mono',monospace;color:#96a59b;letter-spacing:.08em}
+    .voice-stage-foot span:nth-child(even){color:#6ca296}
+    .imaging-window{border:1px solid #dfe9e3;border-radius:18px;background:#fff;overflow:hidden;box-shadow:0 24px 58px rgba(48,86,66,.08)}
+    .imaging-window-top{background:#f9fbf9;border-color:#edf2ee;color:#87958b;font:600 8px 'IBM Plex Mono',monospace}
+    .imaging-window-top i{background:#c5d5cb}
+    .imaging-window-top i:first-child{background:#d9b58d}
+    .imaging-canvas{background:radial-gradient(ellipse at center,rgba(159,204,186,.2),transparent 70%),#eff6f2}
+    .imaging-canvas:before,.imaging-canvas:after{border-color:rgba(94,159,143,.14)}
+    .imaging-canvas:after{border-color:rgba(94,159,143,.09)}
+    .imaging-crosshair{border-color:rgba(94,159,143,.12)}
+    .imaging-measure{color:#9aa69d;font:600 7px 'IBM Plex Mono',monospace}
+    .imaging-measure b{color:#5b978c}
+    .imaging-file-meta{border-color:#e9efeb}
+    .imaging-file-meta div span{font:600 7px 'IBM Plex Mono',monospace;color:#9aa69d}
+    .imaging-file-meta div b{font:600 11px 'Nunito Sans',sans-serif;color:#65776d}
+    .image-status{border:1px solid #d5e8df;border-radius:999px;color:#5b9287;background:#f5faf7;font:600 7px 'IBM Plex Mono',monospace}
+    .imaging-orbit-caption{font:600 8px 'IBM Plex Mono',monospace;color:#9aa69d}
+    .imaging-orbit-caption span{color:#5d978c}
+    .timeline-section{background:#f2f7f4;border-color:#e7eee9}
+    .timeline-line{background:#dfe9e2}
+    .timeline-line-fill{background:#76a99b;box-shadow:none}
+    .timeline-number{width:48px;height:48px;border:1px solid #cbded3;background:#f2f7f4;color:#65978a;font:600 10px 'IBM Plex Mono',monospace}
+    .timeline-symbol{color:#91b1a3;font-size:20px}
+    .timeline-step h3{font:700 21px 'Nunito Sans',sans-serif;color:#52695c;letter-spacing:-.035em}
+    .timeline-step p{font:400 13px/1.8 'Nunito Sans',sans-serif;color:#839087}
+    .timeline-step small{font:600 8px 'IBM Plex Mono',monospace;color:#9aa79e;letter-spacing:.09em}
+    .demo-meta{font:600 9px 'IBM Plex Mono',monospace;color:#91a097;letter-spacing:.04em}
+    .video-card{border:1px solid #dce8e0;border-radius:20px;overflow:hidden;box-shadow:0 23px 56px rgba(43,83,63,.09)}
+    .video-trigger img{filter:saturate(.72);opacity:.72}
+    .video-overlay{background:linear-gradient(90deg,rgba(47,76,64,.19),transparent 65%),linear-gradient(0deg,rgba(47,76,64,.42),transparent 65%)}
+    .video-play{width:60px;height:60px;border:0;border-radius:50%;background:#fff;color:#4d8f89;box-shadow:0 8px 24px rgba(29,71,54,.13)}
+    .video-trigger:hover .video-play{background:#f3faf6}
+    .team-roles{border-color:#e6eee8}
+    .team-role{padding:30px 32px 36px 0;border-color:#e6eee8}
+    .team-role:not(:first-child){padding-left:32px}
+    .team-role>span{font:600 8px 'IBM Plex Mono',monospace;color:#6e9b8c;letter-spacing:.09em}
+    .team-role h3{font:700 22px 'Nunito Sans',sans-serif;color:#52675b;letter-spacing:-.045em}
+    .team-role p{font:400 13px/1.8 'Nunito Sans',sans-serif;color:#859188}
+    .team-role i{color:#a3b1a8}
+    .faq-list{border-color:#e4ece7}
+    .faq-list details{border-color:#e6eee9}
+    .faq-list summary{padding:21px 0;font:650 15px 'Nunito Sans',sans-serif;color:#53685c;letter-spacing:-.01em}
+    .faq-list summary span{color:#65998d;font:400 20px 'Nunito Sans',sans-serif}
+    .faq-list details p{font:400 13px/1.85 'Nunito Sans',sans-serif;color:#839087}
+    .closing-section{background:#eaf4ef;color:#40594c;padding:94px 0 28px}
+    .closing-section:before{opacity:.16;background-image:linear-gradient(rgba(71,116,92,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(71,116,92,.08) 1px,transparent 1px);background-size:52px 52px}
+    .closing-orbit{border-color:rgba(74,141,115,.13);box-shadow:0 0 0 36px rgba(74,141,115,.025),0 0 0 90px rgba(74,141,115,.02),0 0 0 150px rgba(74,141,115,.015)}
+    .closing-index{font:600 8px 'IBM Plex Mono',monospace;color:#89a197;letter-spacing:.1em}
+    .closing-section .eyebrow{color:#769286}
+    .closing-section .eyebrow-line{background:#6da297}
+    .closing-content h2{font:700 clamp(48px,6.1vw,76px)/1.03 'Nunito Sans',sans-serif;color:#40594c;letter-spacing:-.065em}
+    .closing-content>p:not(.eyebrow){font:400 15px 'Nunito Sans',sans-serif;color:#7b9083}
+    .closing-bottom{border-color:#d5e5da;color:#879b8e;font:600 7px 'IBM Plex Mono',monospace}
+    .site-footer{background:#fff;border-top:1px solid #e6eee9;color:#829087;padding:43px 0 20px}
+    .footer-top{border-color:#e7eee9}
+    .footer-brand{color:#4d6256}
+    .footer-top p{font:500 15px/1.7 'Nunito Sans',sans-serif;color:#809087;letter-spacing:0}
+    .footer-contact{font:650 11px 'Nunito Sans',sans-serif;color:#4d8f89}
+    .footer-bottom{font:600 8px 'IBM Plex Mono',monospace;color:#a0aaa3;letter-spacing:.06em}
+    .footer-bottom nav{gap:20px}
+    .footer-bottom nav a:hover,.back-top:hover{color:#4d8f89}
+    .back-top{color:#75867c}
+    .video-dialog{border:1px solid #e0e9e2;border-radius:18px;background:#fff;color:#42574b;box-shadow:0 30px 100px rgba(55,83,65,.2);overflow:hidden}
+    .video-dialog::backdrop{background:rgba(51,74,61,.28);backdrop-filter:blur(7px)}
+    .dialog-head{border-color:#e8efea;color:#819087;font:600 8px 'IBM Plex Mono',monospace}
+    .dialog-close{border-color:#e4ece7;border-radius:9px;color:#61766a;background:#f8fbf9}
+    .scroll-progress{background:#79b1a2;height:2px}
+    .workspace-disclaimer{font-size:11px}
+    @media(max-width:760px){
+      .wrap{width:min(calc(100% - 38px),1240px)}
+      .site-header{height:68px}
+      .nav-links{background:rgba(250,252,250,.98);border-color:#e6eee9;box-shadow:0 18px 40px rgba(58,86,70,.07)}
+      .nav-links a{font:600 13px 'Nunito Sans',sans-serif;color:#6f8177;border-color:#edf2ee}
+      .hero{min-height:760px;padding:115px 0 78px}
+      .hero-art{background:radial-gradient(ellipse at 72% 28%,#e2f0e9,#f5f9f6 72%)}
+      .hero-tooth{right:-5%;top:4%;width:min(77vw,360px);height:340px;max-height:none;transform:none;opacity:.82}
+      .hero-art-shade{background:linear-gradient(0deg,#f7faf8 0%,rgba(247,250,248,.96) 20%,rgba(247,250,248,.15) 72%,rgba(247,250,248,.02) 100%)}
+      .hero-copy{padding-top:240px}
+      .hero-title{font-size:clamp(47px,11vw,68px);line-height:1.04;margin:20px 0 17px;letter-spacing:-.065em}
+      .hero-lead{font-size:14px;line-height:1.8}
+      .hero-actions{margin-top:22px}
+      .section{padding:86px 0}
+      .intro-copy h2,.section-head h2,.voice-copy h2,.imaging-copy h2,.demo-copy h2,.faq-intro h2{font-size:clamp(38px,8.8vw,54px);line-height:1.12}
+      .voice-stage{border-radius:18px;min-height:510px}
+      .imaging-window,.video-card{border-radius:16px}
+      .closing-content h2{font-size:clamp(44px,10vw,64px)}
+      .footer-top p{font-size:14px}
+    }
+    @media(max-width:430px){
+      .hero-title{font-size:46px}
+      .button{border-radius:11px}
+      .closing-bottom{font-size:6px}
     }
   </style>
 </head>
