@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b0c">
+  <meta name="theme-color" content="#f5f8f6">
   <meta name="description" content="CrownOS connects appointments, digital patient records, treatment plans, billing, voice-assisted updates and dental imaging for dental clinics.">
   <title>Dental Clinic Management Software | CrownOS</title>
   <link rel="canonical" href="https://crownosdental.github.io/CrownOs/">
@@ -399,6 +399,178 @@
       .ribbon-track{animation:none}
     }
   </style>
+  <style id="crownos-light-theme">
+    :root{
+      color-scheme:light;
+      --bg:#f5f8f6;--bg-2:#edf3f0;--bg-3:#e6efeb;--surface:#fff;
+      --text:#1c2c28;--muted:#687770;--dim:#7c8982;--line:rgba(34,57,49,.14);
+      --lime:#0d7881;--cyan:#5aa9a5;--mono:'IBM Plex Mono',monospace;
+    }
+    html,body{background:#f5f8f6;color:#1c2c28}
+    body{color:#1c2c28}
+    .site-header{background:rgba(250,252,250,.91);border-bottom:1px solid rgba(33,57,48,.1);box-shadow:0 3px 18px rgba(35,61,51,.035)}
+    .brand{color:#20322d}
+    .brand-accent{color:#0d7881}
+    .nav-links a{color:#56665f}
+    .nav-links a:hover{color:#0d7881}
+    .nav-contact{color:#0d7881;border-color:rgba(13,120,129,.35)}
+    .menu-toggle{border-color:rgba(33,57,48,.2)}
+    .menu-toggle i{background:#243b34}
+    .hero{background:#f5f8f6}
+    .hero-art{background:radial-gradient(ellipse at 75% 45%,#e2f0eb 0%,#edf5f1 42%,#f5f8f6 75%)}
+    .hero-tooth{display:block;position:absolute;right:7%;top:50%;width:min(39vw,530px);height:auto;max-height:88%;object-fit:contain;transform:translateY(-50%);opacity:.97;filter:drop-shadow(0 22px 30px rgba(45,91,76,.12));will-change:transform}
+    .hero-art-shade{background:linear-gradient(90deg,#f5f8f6 0%,rgba(245,248,246,.99) 23%,rgba(245,248,246,.89) 40%,rgba(245,248,246,.24) 68%,rgba(245,248,246,0) 100%),linear-gradient(0deg,rgba(245,248,246,.68),transparent 28%,transparent 78%,rgba(245,248,246,.18)}
+    .hero-scan-ring{border-color:rgba(47,139,135,.2)}
+    .hero-scan-ring-b{border-color:rgba(47,139,135,.12)}
+    .hero-scan-cross{border-color:#4e9d98;box-shadow:0 0 12px rgba(78,157,152,.25)}
+    .eyebrow{color:#58736a}
+    .eyebrow-line{background:#0d7881;box-shadow:none}
+    .hero-title{color:#1a2d28}
+    .hero-title-accent{color:#0d7881}
+    .hero-lead{color:#65746c}
+    .button-lime{background:#0d7881;color:#fff;border-color:#0d7881}
+    .button-lime:hover{background:#095e67;border-color:#095e67}
+    .button-outline{background:rgba(255,255,255,.65);border-color:rgba(27,61,51,.22);color:#243a33}
+    .button-outline:hover{border-color:#0d7881;color:#0d7881;background:#fff}
+    .hero-proof{color:#65766d}
+    .status-dot{background:#4b9f98;box-shadow:0 0 0 4px rgba(75,159,152,.12)}
+    .hero-bottom{border-color:rgba(37,68,57,.16);color:#75847c}
+    .hero-index b{color:#0d7881}
+    .hero-index span{background:#becdc5}
+    .hero-capabilities{color:#6a7b72}
+    .hero-capabilities i{background:#0d7881}
+    .hero-side-note{color:rgba(63,88,77,.56)}
+    .hero-side-note span{color:#0d7881}
+    .capability-ribbon{background:#eaf2ee;border-color:rgba(36,67,55,.1)}
+    .ribbon-track{color:#61736a}
+    .ribbon-track b{color:#0d7881}
+    .section-index{color:#75837b}
+    .section-index span:first-child{color:#0d7881}
+    .section-index i{background:#c5d2ca}
+    .intro-section{background:#fff}
+    .intro-copy h2,.section-head h2,.voice-copy h2,.imaging-copy h2,.demo-copy h2,.faq-intro h2{color:#1b2d28}
+    .intro-copy h2 em,.section-head h2 em,.voice-copy h2 em,.imaging-copy h2 em,.demo-copy h2 em,.faq-intro h2 em{color:#0d7881}
+    .section-lead{color:#68776f}
+    .intro-list{border-color:rgba(34,57,49,.14)}
+    .intro-row{border-color:rgba(34,57,49,.12)}
+    .row-number{color:#0d7881}
+    .intro-row h3{color:#243a32}
+    .intro-row p{color:#718078}
+    .row-arrow{color:#87968e}
+    .intro-row:hover .row-arrow{color:#0d7881}
+    .workspace-section{background:#f1f6f3}
+    .section-description{color:#697970}
+    .product-fallback{background:#fff;border-color:rgba(37,65,53,.15)}
+    .fallback-top{border-color:rgba(37,65,53,.12);color:#738178}
+    .fallback-body strong{color:#263b33}
+    .fallback-body p{color:#76847d}
+    .workspace-disclaimer{color:#738179}
+    .workspace-disclaimer span{color:#0d7881}
+    .voice-section{background:#eaf2ee;border-color:rgba(37,65,53,.1)}
+    .voice-points,.imaging-facts{border-color:rgba(37,65,53,.14)}
+    .voice-points>div,.imaging-facts>div{border-color:rgba(37,65,53,.12)}
+    .voice-points span,.imaging-facts span{color:#0d7881}
+    .voice-points p,.imaging-facts p{color:#53665d}
+    .text-link{color:#0d7881;border-color:rgba(13,120,129,.32)}
+    .voice-stage{border-color:rgba(37,65,53,.13);background:radial-gradient(ellipse at 50% 38%,rgba(119,181,165,.18),transparent 54%),linear-gradient(145deg,#fff,#f4f8f5 72%);box-shadow:0 24px 65px rgba(46,78,64,.09)}
+    .voice-stage:before{opacity:.36;background-image:linear-gradient(rgba(69,117,99,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(69,117,99,.06) 1px,transparent 1px)}
+    .voice-stage-top{color:#718179}
+    .voice-stage-top i{background:#0d7881;box-shadow:none}
+    .voice-orbit{border-color:rgba(70,157,149,.24)}
+    .voice-orbit-two{border-color:rgba(13,120,129,.15)}
+    .voice-mic{border-color:rgba(13,120,129,.4);color:#0d7881;background:rgba(13,120,129,.06);box-shadow:0 0 50px rgba(76,157,149,.1),inset 0 0 18px rgba(13,120,129,.05)}
+    .voice-waveform i{background:#29938f;box-shadow:none}
+    .voice-listening{color:#668078}
+    .voice-transcript{border-color:rgba(37,65,53,.14);background:rgba(255,255,255,.91);box-shadow:0 12px 30px rgba(44,74,60,.06)}
+    .transcript-head{border-color:rgba(37,65,53,.13);color:#5d7167}
+    .transcript-state{color:#0d7881}
+    .transcript-state i{background:#0d7881}
+    .transcript-line{border-color:rgba(37,65,53,.09)}
+    .transcript-line span{color:#78877e}
+    .transcript-line b{color:#2b4138}
+    .voice-stage-foot{color:#77867d}
+    .voice-stage-foot span:nth-child(even){color:#0d7881}
+    .imaging-section{background:#fff}
+    .imaging-window{border-color:rgba(37,65,53,.16);background:#f8fbf9;box-shadow:0 28px 70px rgba(41,75,60,.1)}
+    .imaging-window-top{border-color:rgba(37,65,53,.12);color:#63766c}
+    .imaging-window-top i{background:#9aafa3}
+    .imaging-window-top i:first-child{background:#d4a86f}
+    .imaging-window-top small{color:#0d7881}
+    .imaging-canvas{background:radial-gradient(ellipse at center,rgba(111,169,150,.13),transparent 68%),#eaf2ee}
+    .imaging-canvas:before,.imaging-canvas:after{border-color:rgba(65,143,132,.2)}
+    .imaging-canvas:after{border-color:rgba(13,120,129,.12)}
+    .imaging-crosshair{border-color:rgba(13,120,129,.16)}
+    .imaging-measure{color:#73827a}
+    .imaging-measure b{color:#0d7881}
+    .imaging-file-meta{border-color:rgba(37,65,53,.12)}
+    .imaging-file-meta div span{color:#7a8980}
+    .imaging-file-meta div b{color:#30463d}
+    .image-status{border-color:rgba(13,120,129,.25);color:#0d7881}
+    .imaging-orbit-caption{color:#728178}
+    .imaging-orbit-caption span{color:#0d7881}
+    .timeline-section{background:#edf3f0;border-color:rgba(37,65,53,.1)}
+    .timeline-line{background:rgba(54,91,73,.18)}
+    .timeline-line-fill{background:#0d7881;box-shadow:none}
+    .timeline-number{background:#edf3f0;border-color:rgba(13,120,129,.4);color:#0d7881}
+    .timeline-symbol{color:#729087}
+    .timeline-step h3{color:#223a31}
+    .timeline-step p{color:#697970}
+    .timeline-step small{color:#7b8980}
+    .demo-section{background:#f5f8f6}
+    .demo-meta{color:#75837b}
+    .demo-meta i{background:#4b9f98}
+    .video-card{border-color:rgba(37,65,53,.18);box-shadow:0 22px 55px rgba(35,65,51,.13)}
+    .video-overlay{background:linear-gradient(90deg,rgba(17,38,31,.38),transparent 65%),linear-gradient(0deg,rgba(17,38,31,.58),transparent 65%)}
+    .video-play{border-color:rgba(255,255,255,.8);background:#0d7881;color:#fff}
+    .video-trigger:hover .video-play{background:#095e67}
+    .team-section{background:#fff}
+    .team-roles{border-color:rgba(37,65,53,.14)}
+    .team-role{border-color:rgba(37,65,53,.13)}
+    .team-role>span{color:#0d7881}
+    .team-role h3{color:#263b32}
+    .team-role p{color:#6b7971}
+    .team-role i{color:#71847a}
+    .team-role:hover i{color:#0d7881}
+    .faq-section{background:#f2f6f3}
+    .faq-list{border-color:rgba(37,65,53,.14)}
+    .faq-list details{border-color:rgba(37,65,53,.13)}
+    .faq-list summary{color:#243930}
+    .faq-list summary span{color:#0d7881}
+    .faq-list details p{color:#687870}
+    .closing-section{background:#dfeee8;color:#1c342d}
+    .closing-section:before{opacity:.24;background-image:linear-gradient(rgba(24,66,49,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(24,66,49,.09) 1px,transparent 1px)}
+    .closing-orbit{border-color:rgba(30,104,83,.18);box-shadow:0 0 0 36px rgba(30,104,83,.035),0 0 0 90px rgba(30,104,83,.03),0 0 0 150px rgba(30,104,83,.02)}
+    .closing-index{color:#648075}
+    .closing-section .eyebrow{color:#58776b}
+    .closing-section .eyebrow-line{background:#0d7881}
+    .closing-content h2{color:#1c342d}
+    .closing-content>p:not(.eyebrow){color:#5e786b}
+    .closing-bottom{border-color:rgba(30,75,56,.18);color:#6c8577}
+    .site-footer{background:#fff;color:#687870;border-top:1px solid rgba(37,65,53,.13)}
+    .footer-top{border-color:rgba(37,65,53,.13)}
+    .footer-brand{color:#243a31}
+    .footer-top p{color:#62736a}
+    .footer-contact{color:#0d7881}
+    .footer-bottom{color:#7a8980}
+    .footer-bottom nav a:hover,.back-top:hover{color:#0d7881}
+    .back-top{color:#52675d}
+    .video-dialog{background:#f9fbf9;color:#20342b;border-color:rgba(37,65,53,.18);box-shadow:0 30px 120px rgba(28,53,40,.25)}
+    .video-dialog::backdrop{background:rgba(28,45,37,.46);backdrop-filter:blur(8px)}
+    .dialog-head{border-color:rgba(37,65,53,.14);color:#52675d}
+    .dialog-close{border-color:rgba(37,65,53,.2);color:#20342b}
+    .dialog-frame{background:#e8efeb}
+    .scroll-progress{background:#0d7881}
+    @media(max-width:760px){
+      .hero{background:#f3f7f4}
+      .hero-art{background:radial-gradient(ellipse at 70% 35%,#dceee9,#f3f7f4 73%)}
+      .hero-tooth{right:-8%;top:5%;width:min(80vw,390px);height:360px;max-height:none;transform:none;opacity:.72}
+      .hero-art-shade{background:linear-gradient(0deg,#f5f8f6 0%,rgba(245,248,246,.96) 20%,rgba(245,248,246,.2) 72%,rgba(245,248,246,.05) 100%)}
+      .timeline-number{background:#edf3f0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .ribbon-track{animation:none}
+    }
+  </style>
 </head>
 <body>
   <header class="site-header" id="top">
@@ -423,7 +595,27 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-art" aria-hidden="true">
-        <img class="hero-tooth" src="assets/crownos-tooth-scan-hero.webp" alt="" fetchpriority="high">
+        <svg class="hero-tooth" viewBox="0 0 520 560" role="img" aria-label="Minimal anatomical illustration of a molar">
+          <defs>
+            <linearGradient id="molarShell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".48" stop-color="#e8f3ef"/><stop offset="1" stop-color="#b9d7ce"/></linearGradient>
+            <linearGradient id="molarCore" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#77b9b4"/><stop offset="1" stop-color="#2e7c83"/></linearGradient>
+            <filter id="molarShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <ellipse cx="260" cy="487" rx="140" ry="20" fill="#729a91" opacity=".18" filter="url(#molarShadow)"/>
+          <ellipse cx="260" cy="470" rx="158" ry="26" fill="none" stroke="#7abbb5" stroke-width="1.5" opacity=".7"/>
+          <ellipse cx="260" cy="470" rx="120" ry="13" fill="#c5e1d9" opacity=".68"/>
+          <g fill="none" stroke="#8abcb3" opacity=".65">
+            <ellipse cx="260" cy="245" rx="216" ry="90" transform="rotate(-18 260 245)" stroke-width="1.3"/>
+            <ellipse cx="260" cy="245" rx="246" ry="124" transform="rotate(19 260 245)" stroke-width="1"/>
+          </g>
+          <path d="M119 126 C92 93 120 56 170 70 C207 80 226 103 260 103 C294 103 313 80 350 70 C400 56 428 93 401 126 C380 151 384 184 374 230 C362 284 337 368 315 408 C301 434 283 426 274 392 L260 326 L246 392 C237 426 219 434 205 408 C183 368 158 284 146 230 C136 184 140 151 119 126Z" fill="url(#molarShell)" stroke="#9dbeb5" stroke-width="2.2"/>
+          <path d="M158 121 C181 104 211 118 226 132 C241 146 249 153 260 153 C271 153 279 146 294 132 C309 118 339 104 362 121" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity=".8"/>
+          <path d="M260 157 C251 210 252 260 260 326 M211 159 C218 208 229 256 241 303 M309 159 C302 208 291 256 279 303" fill="none" stroke="url(#molarCore)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+          <path d="M260 323 C252 353 238 389 224 409 M260 323 C268 353 282 389 296 409" fill="none" stroke="#5a9e9a" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+          <path d="M142 124 C157 147 160 177 166 206 M378 124 C363 147 360 177 354 206" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+          <circle cx="92" cy="246" r="4" fill="#66b4af"/><circle cx="427" cy="309" r="4" fill="#66b4af"/>
+          <path d="M92 246h28M427 309h-28" stroke="#69aaa3" stroke-width="1.2"/>
+        </svg>
         <span class="hero-art-shade"></span>
         <span class="hero-scan-ring hero-scan-ring-a"></span>
         <span class="hero-scan-ring hero-scan-ring-b"></span>
@@ -731,7 +923,7 @@
       },{passive:true});
     })();
   </script>
-  <script type="module" src="watermelon-runtime/watermelon-island.js?v=20270101-full-redesign"></script>
-  <script type="module" src="anime-island.js?v=20270101-full-redesign"></script>
+  <script type="module" src="watermelon-runtime/watermelon-island.js?v=20270101-light"></script>
+  <script type="module" src="anime-island.js?v=20270101-light"></script>
 </body>
 </html>
