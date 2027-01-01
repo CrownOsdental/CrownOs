@@ -1505,7 +1505,23 @@
     </section>
 
     <section class="closing-section">
-      <div class="closing-orbit" aria-hidden="true"></div>
+      <div class="closing-orbit" aria-hidden="true">
+        <svg class="closing-orbit-arc" viewBox="0 0 520 520" role="presentation">
+          <defs>
+            <linearGradient id="crownos-orbit-gradient" x1="1" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop offset="0" stop-color="#ddff9a"/>
+              <stop offset=".48" stop-color="#74edb8"/>
+              <stop offset="1" stop-color="#49bba2"/>
+            </linearGradient>
+            <filter id="crownos-orbit-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6" result="softGlow"/>
+              <feMerge><feMergeNode in="softGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <circle class="orbit-halo" cx="260" cy="260" r="247"/>
+          <circle class="orbit-core" cx="260" cy="260" r="247"/>
+        </svg>
+      </div>
       <div class="wrap closing-content reveal">
         <div class="closing-index">CROWNOS / NEXT STEP</div>
         <p class="eyebrow">Make the day easier to manage.</p>
@@ -1821,16 +1837,32 @@
 </script>
 
 <style id="crownos-closing-orbit-motion">
-  .closing-orbit::after{
-    content:"";position:absolute;inset:-2px;border-radius:50%;
-    background:conic-gradient(from 0deg,transparent 0deg 232deg,rgba(101,190,151,.10) 248deg,rgba(103,214,169,.72) 270deg,#8cefc0 286deg,#d9f76a 298deg,rgba(140,239,192,.18) 310deg,transparent 326deg 360deg);
-    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
-    mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
-    filter:drop-shadow(0 0 5px rgba(95,211,159,.72)) drop-shadow(0 0 15px rgba(95,211,159,.34));
-    transform-origin:center;animation:crownos-orbit-anticlockwise 22s linear infinite;pointer-events:none;
+  /* Keep the orbit visible over the soft background, with a real SVG light trail. */
+  .closing-orbit{z-index:0;overflow:visible}
+  .closing-orbit::after{content:none!important}
+  .closing-orbit-arc{
+    position:absolute;inset:0;width:100%;height:100%;overflow:visible;
+    transform-origin:50% 50%;
+    animation:crownos-orbit-anticlockwise 14s linear infinite;
+    pointer-events:none;
+    opacity:1;
   }
-  @keyframes crownos-orbit-anticlockwise{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
-  @media(prefers-reduced-motion:reduce){.closing-orbit::after{animation:none}}
+  .closing-orbit-arc .orbit-halo{
+    fill:none;stroke:#54cfa0;stroke-width:12;stroke-linecap:round;
+    stroke-dasharray:420 1139;filter:url(#crownos-orbit-glow);opacity:.92;
+  }
+  .closing-orbit-arc .orbit-core{
+    fill:none;stroke:url(#crownos-orbit-gradient);stroke-width:3.5;
+    stroke-linecap:round;stroke-dasharray:420 1139;
+    filter:drop-shadow(0 0 5px rgba(97,238,177,.95));
+  }
+  @keyframes crownos-orbit-anticlockwise{
+    from{transform:rotate(0deg)}
+    to{transform:rotate(-360deg)}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .closing-orbit-arc{animation:none}
+  }
 </style>
 
 </body>
