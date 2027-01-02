@@ -1878,5 +1878,22 @@
   }
 </style>
 
+
+<style id="crownos-larger-hero-demo">
+  /* Give the product preview more of the first-screen canvas. */
+  @media(min-width:761px){
+    .hero-demo-inner{
+      width:min(calc(100% - 56px),1400px)!important;
+      grid-template-columns:minmax(270px,.72fr) minmax(0,1.75fr)!important;
+      gap:clamp(28px,3.2vw,52px)!important;
+    }
+    .hero-demo-visual{width:100%;min-width:0}
+    .hero-demo-frame{width:100%}
+  }
+  @media(max-width:760px){
+    .hero-demo-inner{width:calc(100% - 36px)!important}
+  }
+</style>
+
 </body>
 </html>
