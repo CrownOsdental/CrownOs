@@ -1895,5 +1895,67 @@
   }
 </style>
 
+
+<style id="crownos-full-width-video-stack">
+  /* Lead with the product itself: full-width video, then the message beneath it. */
+  body .hero.hero-demo-first{
+    display:block!important;
+    height:auto!important;
+    min-height:0!important;
+    padding:104px 0 58px!important;
+    overflow:visible!important;
+  }
+  body .hero-demo-first .hero-demo-inner{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:30px!important;
+    width:min(calc(100% - 48px),1480px)!important;
+    min-height:0!important;
+    margin-inline:auto!important;
+  }
+  body .hero-demo-first .hero-demo-visual{
+    order:0!important;
+    width:100%!important;
+    min-width:0!important;
+  }
+  body .hero-demo-first .hero-demo-frame{
+    width:100%!important;
+    border-radius:10px!important;
+  }
+  body .hero-demo-first .hero-demo-screen{
+    width:100%!important;
+    aspect-ratio:16/9!important;
+  }
+  body .hero-demo-first .hero-demo-copy{
+    order:1!important;
+    width:100%!important;
+    max-width:920px!important;
+    padding:0!important;
+  }
+  body .hero-demo-first .hero-title{
+    max-width:900px!important;
+    margin:14px 0 12px!important;
+    font-size:clamp(42px,5.4vw,72px)!important;
+    line-height:1.02!important;
+  }
+  body .hero-demo-first .hero-lead{max-width:720px!important}
+  body .hero-demo-first .hero-actions{margin-top:20px!important}
+  body .hero-demo-first .hero-demo-chapters{margin-top:20px!important}
+  @media(max-width:760px){
+    body .hero.hero-demo-first{padding:92px 0 46px!important}
+    body .hero-demo-first .hero-demo-inner{
+      width:calc(100% - 28px)!important;
+      gap:22px!important;
+    }
+    body .hero-demo-first .hero-demo-frame{border-radius:7px!important}
+    body .hero-demo-first .hero-title{
+      font-size:clamp(38px,10vw,54px)!important;
+      line-height:1.02!important;
+    }
+  }
+</style>
+
 </body>
 </html>
